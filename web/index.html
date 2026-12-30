@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slide heatmap: where you look, what you score</title>
+<meta name="description" content="Drop microscope fields on a whole Ki-67 slide and compare your score with the score of the entire slide.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.mjs"></script>
+</head>
+<body>
+<header class="top">
+  <div>
+    <h1>Where you look, what you score</h1>
+    <p>Drop fields on a whole Ki-67 slide. See how far your score lands from the slide's.</p>
+  </div>
+  <p class="notice">Research and teaching demo. Not a medical device, not for diagnosis.</p>
+</header>
+
+<nav class="tabs" role="tablist" aria-label="Sections">
+  <button role="tab" id="tab-slide" aria-controls="panel-slide" aria-selected="true">Score a slide</button>
+  <button role="tab" id="tab-results" aria-controls="panel-results" aria-selected="false" tabindex="-1">What we measured</button>
+  <button role="tab" id="tab-about" aria-controls="panel-about" aria-selected="false" tabindex="-1">How it works</button>
+</nav>
+
+<noscript><p class="fail">This page needs JavaScript.</p></noscript>
+<p id="fail" class="fail" role="alert" hidden></p>
+
+<main>
+  <div id="panel-slide" class="desk" role="tabpanel" aria-labelledby="tab-slide">
+    <section aria-label="Slide">
+      <div class="row">
+        <label>Slide <select id="slide"></select></label>
+        <label>Field size <select id="radius">
+          <option value="150">0.3 mm across</option>
+          <option value="250" selected>0.5 mm across</option>
+          <option value="400">0.8 mm across</option>
+        </select></label>
+        <span class="spacer"></span>
+        <label class="check"><input type="checkbox" id="heat" checked> Heat map</label>
+        <label class="check"><input type="checkbox" id="dots" checked> Cells when zoomed in</label>
+      </div>
+      <div class="stage">
+        <canvas id="canvas" tabindex="0" role="application" aria-label="Whole slide. Click to drop a field." aria-describedby="keys"></canvas>
+        <div class="zoom"><button id="zoom-in" aria-label="Zoom in">+</button><button id="zoom-out" aria-label="Zoom out">&minus;</button><button id="zoom-fit">Fit</button></div>
+        <div class="ramp" id="ramp"><span id="ramp-lo">0%</span><i></i><span id="ramp-hi"></span></div>
+      </div>
+      <p id="keys" class="muted">Click the tissue to drop a field. Drag to move, scroll or pinch to zoom. Keyboard: arrows move, + and &minus; zoom, 0 fits, Enter drops a field at the cross.</p>
+      <ul class="legend" aria-label="Circles when zoomed in"><li><i class="k-brown"></i>Tumour-like, brown</li><li><i class="k-blue"></i>Tumour-like, not brown</li><li>No circle: not counted</li></ul>
+      <p id="slide-note" class="muted"></p>
+    </section>
+
+    <section class="side" aria-label="Scores">
+      <div class="tiles" aria-live="polite">
+        <div class="tile you"><h2>Your fields</h2><p class="num" id="you">&ndash;</p><p class="muted" id="you-sub">No field yet</p></div>
+        <div class="tile"><h2>Whole slide</h2><p class="num" id="whole"></p><p class="muted" id="whole-sub"></p></div>
+        <div class="tile"><h2>Hottest field</h2><p class="num" id="hot"></p><p class="muted" id="hot-sub"></p></div>
+      </div>
+      <p id="say" class="say" aria-live="polite"></p>
+      <div class="row">
+        <button id="add-one" class="main" disabled>Drop a random field</button>
+        <button id="add-five" disabled>Drop five</button>
+        <button id="add-hot" disabled>Go to the hottest</button>
+      </div>
+      <div class="row">
+        <button id="undo" disabled>Undo</button>
+        <button id="clear" disabled>Clear</button>
+        <button id="blind" aria-pressed="false" disabled>Try it blind</button>
+      </div>
+
+      <h2>Every field you could have picked</h2>
+      <div id="strip" class="chart"></div>
+
+      <div id="intervals" hidden>
+        <h2>How sure can you be?</h2>
+        <div id="interval-chart" class="chart"></div>
+        <p class="muted">Both are 95% intervals. The first trusts every cell and is usually too narrow. The second looks at how much your fields disagree. With few fields it can still miss.</p>
+      </div>
+
+      <div id="list-box" hidden>
+        <h2>Your fields</h2>
+        <div class="scroll"><table><thead><tr><th>Field</th><th>Tumour-like cells</th><th>Brown</th><th>Index</th><th></th></tr></thead><tbody id="list"></tbody></table></div>
+      </div>
+    </section>
+  </div>
+
+  <div id="panel-results" class="page" role="tabpanel" aria-labelledby="tab-results" hidden></div>
+
+  <div id="panel-about" class="page text" role="tabpanel" aria-labelledby="tab-about" hidden>
+    <article>
+      <h2>What the score is</h2>
+      <p>Ki-67 is a protein found in cells that are dividing or preparing to. In this stain those nuclei are brown and the rest are blue. The <strong>Ki-67 index</strong> is the share of tumour nuclei that are brown.</p>
+      <p>Nobody counts a whole slide by eye. A reader picks a few fields, so part of the score is the slide and part is the picking. This page separates the two.</p>
+    </article>
+    <article>
+      <h2>How the computer counts</h2>
+      <ol>
+        <li>It finds the tissue and cuts it into tiles.</li>
+        <li>InstanSeg, a published open network, outlines each nucleus it can find.</li>
+        <li>Colour is split into a blue dye and a brown dye. A nucleus counts as brown when its brown part is above a fixed limit.</li>
+        <li>Places that are brown all over, between the cells too, are left out.</li>
+        <li>A shape filter keeps nuclei that look like tumour: large, fairly round, among similar ones.</li>
+        <li>Your field counts the cells inside its circle. The heat map shows that same number for a circle centred on every point of a fine grid.</li>
+      </ol>
+    </article>
+    <article>
+      <h2>What is not known</h2>
+      <ul>
+        <li>The slides came with no pathologist score and no tumour outline. "Whole slide" here means this counter over all the tissue, not the truth.</li>
+        <li>The counter misses pale nuclei, and may miss more of them in one area than in another. That was not measured inside a slide.</li>
+        <li>The shape filter was learned on another stain. It cannot tell cancer from normal gland cells.</li>
+        <li>These are needle biopsies from one hospital. A large surgical piece may behave differently.</li>
+      </ul>
+    </article>
+    <article>
+      <h2>Sources and licences</h2>
+      <ul>
+        <li>Slides: Naghshineh Kani and others, <a href="https://doi.org/10.5281/zenodo.14131968">Digital Pathology Dataset for Breast Cancer Diagnosis</a>, CC BY 4.0. Shown here smaller, cut into tiles and recompressed.</li>
+        <li>Cut-offs: Nielsen and others, <a href="https://doi.org/10.1093/jnci/djaa201">Ki67 working group recommendations</a>, 2021.</li>
+        <li>Nucleus finder: Goldsborough and others, <a href="https://doi.org/10.48550/arXiv.2408.15954">InstanSeg</a>, Apache 2.0.</li>
+        <li>Labels behind the shape filter: Amgad and others, <a href="https://doi.org/10.1093/gigascience/giac037">NuCLS</a>, CC0.</li>
+      </ul>
+    </article>
+  </div>
+</main>
+</body>
+</html>

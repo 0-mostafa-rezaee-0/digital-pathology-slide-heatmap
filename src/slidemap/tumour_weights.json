@@ -1,0 +1,39 @@
+{
+ "names": [
+  "log area",
+  "eccentricity",
+  "log area squared",
+  "neighbours: log area",
+  "neighbours: eccentricity",
+  "neighbours: spread of log area",
+  "log distance to neighbours"
+ ],
+ "mean": [
+  3.300745,
+  0.6892,
+  11.265779,
+  3.18657,
+  0.696564,
+  0.395603,
+  2.480453
+ ],
+ "sd": [
+  0.608984,
+  0.162214,
+  4.176891,
+  0.461904,
+  0.080947,
+  0.178093,
+  0.357956
+ ],
+ "coef": [
+  0.458617,
+  -0.147012,
+  0.617079,
+  1.927423,
+  -0.018386,
+  0.489755,
+  -0.187564
+ ],
+ "intercept": -0.725228
+}

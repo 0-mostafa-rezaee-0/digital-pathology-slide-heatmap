@@ -1,0 +1,2655 @@
+{
+ "counted": "all",
+ "positive_dab": 0.25,
+ "repeats": {
+  "one field, reader hotspot, one from each level": 2000,
+  "3 to 10 fields": 500,
+  "intervals": 1000,
+  "part of the tissue": 200,
+  "shuffles": 40
+ },
+ "no_tissue": [],
+ "rules": {
+  "min_cells": 2000,
+  "min_fields": 20,
+  "min_nuclear_share": 0.35
+ },
+ "slides": [
+  {
+   "slide": "bau-01",
+   "tissue_mm2": 6.36,
+   "nuclei": 11578,
+   "counted": 11578,
+   "left_out_as_hazy": 0.0,
+   "nuclear_share": 0.02,
+   "index": 0.04,
+   "index_all_nuclei": 0.04,
+   "fields": 2660,
+   "used": true,
+   "group": 0,
+   "hottest": 0.74,
+   "hottest_cells": 135,
+   "typical_field_cells": 198,
+   "hottest_group": 0,
+   "one_field": {
+    "mean": 0.02,
+    "low": 0.0,
+    "median": 0.0,
+    "high": 0.3,
+    "sd": 0.08,
+    "typical_error": 0.04,
+    "within_5": 1.0,
+    "other_group": 0.0
+   },
+   "reader_hotspot": {
+    "mean": 0.29,
+    "low": 0.0,
+    "median": 0.3,
+    "high": 0.59,
+    "sd": 0.18,
+    "typical_error": 0.26,
+    "within_5": 1.0,
+    "other_group": 0.0
+   },
+   "stratified_4": {
+    "mean": 0.01,
+    "low": 0.0,
+    "median": 0.0,
+    "high": 0.12,
+    "sd": 0.04,
+    "typical_error": 0.04,
+    "within_5": 1.0,
+    "other_group": 0.0
+   },
+   "random_3": {
+    "mean": 0.02,
+    "low": 0.0,
+    "median": 0.0,
+    "high": 0.25,
+    "sd": 0.06,
+    "typical_error": 0.04,
+    "within_5": 1.0,
+    "other_group": 0.0,
+    "crowded": 0.0
+   },
+   "random_4": {
+    "mean": 0.02,
+    "low": 0.0,
+    "median": 0.0,
+    "high": 0.18,
+    "sd": 0.05,
+    "typical_error": 0.04,
+    "within_5": 1.0,
+    "other_group": 0.0,
+    "crowded": 0.0
+   },
+   "random_5": {
+    "mean": 0.02,
+    "low": 0.0,
+    "median": 0.0,
+    "high": 0.16,
+    "sd": 0.05,
+    "typical_error": 0.04,
+    "within_5": 1.0,
+    "other_group": 0.0,
+    "crowded": 0.0
+   },
+   "random_10": {
+    "mean": 0.02,
+    "low": 0.0,
+    "median": 0.0,
+    "high": 0.09,
+    "sd": 0.03,
+    "typical_error": 0.04,
+    "within_5": 1.0,
+    "other_group": 0.0,
+    "crowded": 0.0
+   },
+   "hottest_shifted": [
+    0.63,
+    0.78
+   ],
+   "hottest_by_radius": {
+    "150": 0.98,
+    "250": 0.74,
+    "400": 0.33
+   },
+   "hottest_if_even": {
+    "mean": 1.04,
+    "high": 1.84
+   },
+   "winners_luck": 0.4,
+   "hottest_300_cells": 0.59,
+   "hottest_300_cells_if_even": 0.43,
+   "part_0.5": {
+    "hottest": 0.42,
+    "average_off_by": 0.04
+   },
+   "part_0.25": {
+    "hottest": 0.33,
+    "average_off_by": 0.04
+   },
+   "coverage": {
+    "scattered 100": {
+     "covered": 0.96,
+     "width": 3.7,
+     "sd": 0.21
+    },
+    "one spot 100": {
+     "covered": 0.98,
+     "width": 3.7,
+     "sd": 0.16,
+     "design_effect": 0.62
+    },
+    "five spots 100": {
+     "covered": 0.98,
+     "width": 3.7,
+     "sd": 0.16
+    },
+    "scattered 200": {
+     "covered": 0.91,
+     "width": 1.88,
+     "sd": 0.15
+    },
+    "one spot 200": {
+     "covered": 0.96,
+     "width": 1.88,
+     "sd": 0.12,
+     "design_effect": 0.62
+    },
+    "five spots 200": {
+     "covered": 0.96,
+     "width": 1.88,
+     "sd": 0.12
+    },
+    "scattered 500": {
+     "covered": 0.98,
+     "width": 0.76,
+     "sd": 0.09
+    },
+    "one spot 500": {
+     "covered": 0.96,
+     "width": 0.76,
+     "sd": 0.09,
+     "design_effect": 0.91
+    },
+    "five spots 500": {
+     "covered": 0.98,
+     "width": 0.76,
+     "sd": 0.09
+    },
+    "scattered 1000": {
+     "covered": 0.95,
+     "width": 0.38,
+     "sd": 0.06
+    },
+    "one spot 1000": {
+     "covered": 0.88,
+     "width": 0.38,
+     "sd": 0.08,
+     "design_effect": 1.32
+    },
+    "five spots 1000": {
+     "covered": 0.98,
+     "width": 0.38,
+     "sd": 0.04
+    },
+    "3 fields of 100, fields as evidence": {
+     "covered": 1.0,
+     "width": 1.26,
+     "sd": 0.1
+    },
+    "3 fields of 100, cells as evidence": {
+     "covered": 0.93,
+     "width": 1.26,
+     "sd": 0.11
+    },
+    "5 fields of 100, fields as evidence": {
+     "covered": 1.0,
+     "width": 0.76,
+     "sd": 0.07
+    },
+    "5 fields of 100, cells as evidence": {
+     "covered": 0.98,
+     "width": 0.76,
+     "sd": 0.08
+    },
+    "10 fields of 100, fields as evidence": {
+     "covered": 1.0,
+     "width": 0.38,
+     "sd": 0.06
+    },
+    "10 fields of 100, cells as evidence": {
+     "covered": 0.96,
+     "width": 0.38,
+     "sd": 0.06
+    }
+   }
+  },
+  {
+   "slide": "bau-03",
+   "tissue_mm2": 25.49,
+   "nuclei": 55353,
+   "counted": 55036,
+   "left_out_as_hazy": 0.01,
+   "nuclear_share": 0.32,
+   "index": 5.51,
+   "index_all_nuclei": 5.51,
+   "fields": 9958,
+   "used": false,
+   "reason": "brown mostly outside nuclei"
+  },
+  {
+   "slide": "bau-05",
+   "tissue_mm2": 13.93,
+   "nuclei": 31706,
+   "counted": 31706,
+   "left_out_as_hazy": 0.0,
+   "nuclear_share": 0.62,
+   "index": 11.68,
+   "index_all_nuclei": 11.68,
+   "fields": 5851,
+   "used": true,
+   "group": 1,
+   "hottest": 58.14,
+   "hottest_cells": 301,
+   "typical_field_cells": 348,
+   "hottest_group": 2,
+   "one_field": {
+    "mean": 9.36,
+    "low": 0.0,
+    "median": 5.02,
+    "high": 33.78,
+    "sd": 10.17,
+    "typical_error": 9.43,
+    "within_5": 0.2,
+    "other_group": 0.55
+   },
+   "reader_hotspot": {
+    "mean": 35.85,
+    "low": 30.56,
+    "median": 34.69,
+    "high": 51.03,
+    "sd": 5.11,
+    "typical_error": 23.01,
+    "within_5": 0.0,
+    "other_group": 1.0
+   },
+   "stratified_4": {
+    "mean": 9.3,
+    "low": 6.29,
+    "median": 8.97,
+    "high": 14.01,
+    "sd": 2.04,
+    "typical_error": 2.79,
+    "within_5": 0.93,
+    "other_group": 0.0
+   },
+   "random_3": {
+    "mean": 11.13,
+    "low": 1.13,
+    "median": 10.84,
+    "high": 24.82,
+    "sd": 6.79,
+    "typical_error": 4.99,
+    "within_5": 0.5,
+    "other_group": 0.23,
+    "crowded": 0.0
+   },
+   "random_4": {
+    "mean": 11.32,
+    "low": 1.55,
+    "median": 11.03,
+    "high": 22.73,
+    "sd": 6.06,
+    "typical_error": 4.59,
+    "within_5": 0.54,
+    "other_group": 0.18,
+    "crowded": 0.0
+   },
+   "random_5": {
+    "mean": 11.33,
+    "low": 2.11,
+    "median": 11.03,
+    "high": 21.3,
+    "sd": 5.09,
+    "typical_error": 3.66,
+    "within_5": 0.65,
+    "other_group": 0.11,
+    "crowded": 0.0
+   },
+   "random_10": {
+    "mean": 12.01,
+    "low": 5.6,
+    "median": 12.11,
+    "high": 18.59,
+    "sd": 3.43,
+    "typical_error": 2.44,
+    "within_5": 0.86,
+    "other_group": 0.02,
+    "crowded": 0.0
+   },
+   "hottest_shifted": [
+    53.82,
+    60.43
+   ],
+   "hottest_by_radius": {
+    "150": 66.24,
+    "250": 58.14,
+    "400": 40.56
+   },
+   "hottest_if_even": {
+    "mean": 20.33,
+    "high": 22.81
+   },
+   "winners_luck": 0.85,
+   "hottest_300_cells": 58.14,
+   "hottest_300_cells_if_even": 17.21,
+   "part_0.5": {
+    "hottest": 49.55,
+    "average_off_by": 2.21
+   },
+   "part_0.25": {
+    "hottest": 45.26,
+    "average_off_by": 2.99
+   },
+   "coverage": {
+    "scattered 100": {
+     "covered": 0.94,
+     "width": 12.81,
+     "sd": 3.21
+    },
+    "one spot 100": {
+     "covered": 0.22,
+     "width": 10.32,
+     "sd": 13.42,
+     "design_effect": 17.45
+    },
+    "five spots 100": {
+     "covered": 0.6,
+     "width": 12.38,
+     "sd": 7.21
+    },
+    "scattered 200": {
+     "covered": 0.96,
+     "width": 8.88,
+     "sd": 2.18
+    },
+    "one spot 200": {
+     "covered": 0.21,
+     "width": 7.41,
+     "sd": 11.74,
+     "design_effect": 26.73
+    },
+    "five spots 200": {
+     "covered": 0.51,
+     "width": 8.72,
+     "sd": 6.21
+    },
+    "scattered 500": {
+     "covered": 0.96,
+     "width": 5.66,
+     "sd": 1.39
+    },
+    "one spot 500": {
+     "covered": 0.12,
+     "width": 5.2,
+     "sd": 11.01,
+     "design_effect": 58.79
+    },
+    "five spots 500": {
+     "covered": 0.36,
+     "width": 5.62,
+     "sd": 6.01
+    },
+    "scattered 1000": {
+     "covered": 0.95,
+     "width": 3.99,
+     "sd": 0.99
+    },
+    "one spot 1000": {
+     "covered": 0.1,
+     "width": 3.94,
+     "sd": 9.79,
+     "design_effect": 92.85
+    },
+    "five spots 1000": {
+     "covered": 0.29,
+     "width": 3.94,
+     "sd": 5.42
+    },
+    "3 fields of 100, fields as evidence": {
+     "covered": 0.86,
+     "width": 39.11,
+     "sd": 7.4
+    },
+    "3 fields of 100, cells as evidence": {
+     "covered": 0.34,
+     "width": 7.2,
+     "sd": 7.56
+    },
+    "5 fields of 100, fields as evidence": {
+     "covered": 0.89,
+     "width": 26.27,
+     "sd": 5.84
+    },
+    "5 fields of 100, cells as evidence": {
+     "covered": 0.37,
+     "width": 5.58,
+     "sd": 5.79
+    },
+    "10 fields of 100, fields as evidence": {
+     "covered": 0.94,
+     "width": 18.28,
+     "sd": 4.01
+    },
+    "10 fields of 100, cells as evidence": {
+     "covered": 0.38,
+     "width": 3.99,
+     "sd": 4.17
+    }
+   }
+  },
+  {
+   "slide": "bau-06",
+   "tissue_mm2": 14.62,
+   "nuclei": 45980,
+   "counted": 45980,
+   "left_out_as_hazy": 0.0,
+   "nuclear_share": 0.67,
+   "index": 2.55,
+   "index_all_nuclei": 2.55,
+   "fields": 5938,
+   "used": true,
+   "group": 0,
+   "hottest": 14.56,
+   "hottest_cells": 206,
+   "typical_field_cells": 545,
+   "hottest_group": 1,
+   "one_field": {
+    "mean": 2.36,
+    "low": 0.0,
+    "median": 1.9,
+    "high": 7.73,
+    "sd": 2.11,
+    "typical_error": 1.54,
+    "within_5": 0.97,
+    "other_group": 0.11
+   },
+   "reader_hotspot": {
+    "mean": 8.29,
+    "low": 6.4,
+    "median": 7.82,
+    "high": 11.91,
+    "sd": 1.62,
+    "typical_error": 5.26,
+    "within_5": 0.43,
+    "other_group": 1.0
+   },
+   "stratified_4": {
+    "mean": 2.34,
+    "low": 1.75,
+    "median": 2.23,
+    "high": 3.66,
+    "sd": 0.47,
+    "typical_error": 0.41,
+    "within_5": 1.0,
+    "other_group": 0.0
+   },
+   "random_3": {
+    "mean": 2.45,
+    "low": 0.44,
+    "median": 2.37,
+    "high": 5.3,
+    "sd": 1.21,
+    "typical_error": 0.86,
+    "within_5": 1.0,
+    "other_group": 0.04,
+    "crowded": 0.0
+   },
+   "random_4": {
+    "mean": 2.51,
+    "low": 0.83,
+    "median": 2.46,
+    "high": 4.57,
+    "sd": 0.97,
+    "typical_error": 0.69,
+    "within_5": 1.0,
+    "other_group": 0.01,
+    "crowded": 0.0
+   },
+   "random_5": {
+    "mean": 2.52,
+    "low": 0.99,
+    "median": 2.48,
+    "high": 4.31,
+    "sd": 0.84,
+    "typical_error": 0.57,
+    "within_5": 1.0,
+    "other_group": 0.01,
+    "crowded": 0.0
+   },
+   "random_10": {
+    "mean": 2.54,
+    "low": 1.55,
+    "median": 2.53,
+    "high": 3.66,
+    "sd": 0.56,
+    "typical_error": 0.39,
+    "within_5": 1.0,
+    "other_group": 0.0,
+    "crowded": 0.0
+   },
+   "hottest_shifted": [
+    13.54,
+    15.03
+   ],
+   "hottest_by_radius": {
+    "150": 19.4,
+    "250": 14.56,
+    "400": 9.21
+   },
+   "hottest_if_even": {
+    "mean": 5.87,
+    "high": 7.15
+   },
+   "winners_luck": 1.77,
+   "hottest_300_cells": 11.9,
+   "hottest_300_cells_if_even": 5.52,
+   "part_0.5": {
+    "hottest": 11.12,
+    "average_off_by": 1.01
+   },
+   "part_0.25": {
+    "hottest": 9.76,
+    "average_off_by": 0.97
+   },
+   "coverage": {
+    "scattered 100": {
+     "covered": 0.97,
+     "width": 6.45,
+     "sd": 1.51
+    },
+    "one spot 100": {
+     "covered": 0.86,
+     "width": 6.45,
+     "sd": 3.44,
+     "design_effect": 4.75
+    },
+    "five spots 100": {
+     "covered": 0.9,
+     "width": 6.45,
+     "sd": 2.1
+    },
+    "scattered 200": {
+     "covered": 0.95,
+     "width": 4.65,
+     "sd": 1.15
+    },
+    "one spot 200": {
+     "covered": 0.69,
+     "width": 4.25,
+     "sd": 2.37,
+     "design_effect": 4.52
+    },
+    "five spots 200": {
+     "covered": 0.86,
+     "width": 4.65,
+     "sd": 1.67
+    },
+    "scattered 500": {
+     "covered": 0.96,
+     "width": 2.87,
+     "sd": 0.69
+    },
+    "one spot 500": {
+     "covered": 0.52,
+     "width": 2.55,
+     "sd": 1.88,
+     "design_effect": 7.08
+    },
+    "five spots 500": {
+     "covered": 0.72,
+     "width": 2.77,
+     "sd": 1.32
+    },
+    "scattered 1000": {
+     "covered": 0.95,
+     "width": 2.0,
+     "sd": 0.49
+    },
+    "one spot 1000": {
+     "covered": 0.39,
+     "width": 1.89,
+     "sd": 1.79,
+     "design_effect": 12.84
+    },
+    "five spots 1000": {
+     "covered": 0.6,
+     "width": 1.97,
+     "sd": 1.16
+    },
+    "3 fields of 100, fields as evidence": {
+     "covered": 0.89,
+     "width": 7.5,
+     "sd": 1.76
+    },
+    "3 fields of 100, cells as evidence": {
+     "covered": 0.74,
+     "width": 3.6,
+     "sd": 1.75
+    },
+    "5 fields of 100, fields as evidence": {
+     "covered": 0.91,
+     "width": 5.39,
+     "sd": 1.36
+    },
+    "5 fields of 100, cells as evidence": {
+     "covered": 0.73,
+     "width": 2.77,
+     "sd": 1.32
+    },
+    "10 fields of 100, fields as evidence": {
+     "covered": 0.93,
+     "width": 3.77,
+     "sd": 0.95
+    },
+    "10 fields of 100, cells as evidence": {
+     "covered": 0.71,
+     "width": 1.97,
+     "sd": 0.98
+    }
+   }
+  },
+  {
+   "slide": "bau-07",
+   "tissue_mm2": 44.46,
+   "nuclei": 86140,
+   "counted": 86118,
+   "left_out_as_hazy": 0.0,
+   "nuclear_share": 0.21,
+   "index": 5.51,
+   "index_all_nuclei": 5.51,
+   "fields": 15192,
+   "used": false,
+   "reason": "brown mostly outside nuclei"
+  },
+  {
+   "slide": "bau-09a",
+   "tissue_mm2": 9.05,
+   "nuclei": 25941,
+   "counted": 25941,
+   "left_out_as_hazy": 0.0,
+   "nuclear_share": 0.51,
+   "index": 6.65,
+   "index_all_nuclei": 6.65,
+   "fields": 3547,
+   "used": true,
+   "group": 1,
+   "hottest": 30.5,
+   "hottest_cells": 436,
+   "typical_field_cells": 443,
+   "hottest_group": 2,
+   "one_field": {
+    "mean": 5.77,
+    "low": 0.0,
+    "median": 4.45,
+    "high": 18.78,
+    "sd": 4.77,
+    "typical_error": 3.45,
+    "within_5": 0.74,
+    "other_group": 0.56
+   },
+   "reader_hotspot": {
+    "mean": 19.15,
+    "low": 14.23,
+    "median": 17.99,
+    "high": 28.74,
+    "sd": 4.07,
+    "typical_error": 11.34,
+    "within_5": 0.0,
+    "other_group": 0.01
+   },
+   "stratified_4": {
+    "mean": 5.75,
+    "low": 4.35,
+    "median": 5.48,
+    "high": 8.9,
+    "sd": 1.11,
+    "typical_error": 1.28,
+    "within_5": 1.0,
+    "other_group": 0.24
+   },
+   "random_3": {
+    "mean": 6.83,
+    "low": 2.19,
+    "median": 6.36,
+    "high": 14.2,
+    "sd": 3.18,
+    "typical_error": 2.1,
+    "within_5": 0.92,
+    "other_group": 0.3,
+    "crowded": 0.0
+   },
+   "random_4": {
+    "mean": 6.7,
+    "low": 2.67,
+    "median": 6.39,
+    "high": 12.46,
+    "sd": 2.56,
+    "typical_error": 1.73,
+    "within_5": 0.95,
+    "other_group": 0.29,
+    "crowded": 0.0
+   },
+   "random_5": {
+    "mean": 6.92,
+    "low": 3.06,
+    "median": 6.67,
+    "high": 12.18,
+    "sd": 2.35,
+    "typical_error": 1.6,
+    "within_5": 0.96,
+    "other_group": 0.22,
+    "crowded": 0.0
+   },
+   "random_10": {
+    "mean": 6.78,
+    "low": 4.14,
+    "median": 6.69,
+    "high": 9.56,
+    "sd": 1.45,
+    "typical_error": 1.04,
+    "within_5": 1.0,
+    "other_group": 0.12,
+    "crowded": 0.0
+   },
+   "hottest_shifted": [
+    29.63,
+    31.37
+   ],
+   "hottest_by_radius": {
+    "150": 35.87,
+    "250": 30.5,
+    "400": 25.62
+   },
+   "hottest_if_even": {
+    "mean": 13.15,
+    "high": 15.25
+   },
+   "winners_luck": 0.72,
+   "hottest_300_cells": 30.5,
+   "hottest_300_cells_if_even": 10.58,
+   "part_0.5": {
+    "hottest": 23.89,
+    "average_off_by": 1.18
+   },
+   "part_0.25": {
+    "hottest": 21.36,
+    "average_off_by": 1.06
+   },
+   "coverage": {
+    "scattered 100": {
+     "covered": 0.96,
+     "width": 10.32,
+     "sd": 2.49
+    },
+    "one spot 100": {
+     "covered": 0.66,
+     "width": 8.27,
+     "sd": 6.73,
+     "design_effect": 7.3
+    },
+    "five spots 100": {
+     "covered": 0.83,
+     "width": 9.7,
+     "sd": 4.01
+    },
+    "scattered 200": {
+     "covered": 0.97,
+     "width": 6.96,
+     "sd": 1.68
+    },
+    "one spot 200": {
+     "covered": 0.52,
+     "width": 6.22,
+     "sd": 6.18,
+     "design_effect": 12.3
+    },
+    "five spots 200": {
+     "covered": 0.68,
+     "width": 6.73,
+     "sd": 3.5
+    },
+    "scattered 500": {
+     "covered": 0.95,
+     "width": 4.39,
+     "sd": 1.12
+    },
+    "one spot 500": {
+     "covered": 0.32,
+     "width": 3.94,
+     "sd": 5.27,
+     "design_effect": 22.41
+    },
+    "five spots 500": {
+     "covered": 0.54,
+     "width": 4.26,
+     "sd": 3.03
+    },
+    "scattered 1000": {
+     "covered": 0.96,
+     "width": 3.09,
+     "sd": 0.76
+    },
+    "one spot 1000": {
+     "covered": 0.21,
+     "width": 2.82,
+     "sd": 4.65,
+     "design_effect": 34.83
+    },
+    "five spots 1000": {
+     "covered": 0.41,
+     "width": 3.05,
+     "sd": 2.93
+    },
+    "3 fields of 100, fields as evidence": {
+     "covered": 0.89,
+     "width": 15.16,
+     "sd": 3.82
+    },
+    "3 fields of 100, cells as evidence": {
+     "covered": 0.51,
+     "width": 5.32,
+     "sd": 3.88
+    },
+    "5 fields of 100, fields as evidence": {
+     "covered": 0.89,
+     "width": 11.58,
+     "sd": 3.09
+    },
+    "5 fields of 100, cells as evidence": {
+     "covered": 0.56,
+     "width": 4.26,
+     "sd": 3.11
+    },
+    "10 fields of 100, fields as evidence": {
+     "covered": 0.88,
+     "width": 8.33,
+     "sd": 2.35
+    },
+    "10 fields of 100, cells as evidence": {
+     "covered": 0.51,
+     "width": 3.05,
+     "sd": 2.12
+    }
+   }
+  },
+  {
+   "slide": "bau-11",
+   "tissue_mm2": 9.21,
+   "nuclei": 28941,
+   "counted": 28938,
+   "left_out_as_hazy": 0.0,
+   "nuclear_share": 0.61,
+   "index": 7.13,
+   "index_all_nuclei": 7.13,
+   "fields": 3067,
+   "used": true,
+   "group": 1,
+   "hottest": 26.98,
+   "hottest_cells": 882,
+   "typical_field_cells": 449,
+   "hottest_group": 1,
+   "one_field": {
+    "mean": 5.76,
+    "low": 0.0,
+    "median": 3.18,
+    "high": 21.28,
+    "sd": 6.44,
+    "typical_error": 5.91,
+    "within_5": 0.39,
+    "other_group": 0.6
+   },
+   "reader_hotspot": {
+    "mean": 22.58,
+    "low": 19.51,
+    "median": 22.43,
+    "high": 26.45,
+    "sd": 2.15,
+    "typical_error": 15.3,
+    "within_5": 0.0,
+    "other_group": 0.0
+   },
+   "stratified_4": {
+    "mean": 5.97,
+    "low": 4.12,
+    "median": 5.87,
+    "high": 8.33,
+    "sd": 1.12,
+    "typical_error": 1.32,
+    "within_5": 1.0,
+    "other_group": 0.21
+   },
+   "random_3": {
+    "mean": 7.33,
+    "low": 0.5,
+    "median": 6.71,
+    "high": 17.09,
+    "sd": 4.57,
+    "typical_error": 3.31,
+    "within_5": 0.7,
+    "other_group": 0.34,
+    "crowded": 0.0
+   },
+   "random_4": {
+    "mean": 7.74,
+    "low": 1.29,
+    "median": 7.46,
+    "high": 16.35,
+    "sd": 4.13,
+    "typical_error": 2.93,
+    "within_5": 0.78,
+    "other_group": 0.3,
+    "crowded": 0.0
+   },
+   "random_5": {
+    "mean": 7.8,
+    "low": 2.06,
+    "median": 7.33,
+    "high": 16.2,
+    "sd": 3.73,
+    "typical_error": 2.66,
+    "within_5": 0.84,
+    "other_group": 0.26,
+    "crowded": 0.0
+   },
+   "random_10": {
+    "mean": 7.77,
+    "low": 3.6,
+    "median": 7.64,
+    "high": 12.18,
+    "sd": 2.3,
+    "typical_error": 1.6,
+    "within_5": 0.97,
+    "other_group": 0.14,
+    "crowded": 0.0
+   },
+   "hottest_shifted": [
+    26.98,
+    27.71
+   ],
+   "hottest_by_radius": {
+    "150": 30.48,
+    "250": 26.98,
+    "400": 22.63
+   },
+   "hottest_if_even": {
+    "mean": 14.11,
+    "high": 17.02
+   },
+   "winners_luck": 1.64,
+   "hottest_300_cells": 26.98,
+   "hottest_300_cells_if_even": 10.91,
+   "part_0.5": {
+    "hottest": 26.07,
+    "average_off_by": 0.7
+   },
+   "part_0.25": {
+    "hottest": 25.87,
+    "average_off_by": 1.62
+   },
+   "coverage": {
+    "scattered 100": {
+     "covered": 0.95,
+     "width": 10.32,
+     "sd": 2.61
+    },
+    "one spot 100": {
+     "covered": 0.38,
+     "width": 7.85,
+     "sd": 8.6,
+     "design_effect": 11.18
+    },
+    "five spots 100": {
+     "covered": 0.64,
+     "width": 9.7,
+     "sd": 5.36
+    },
+    "scattered 200": {
+     "covered": 0.96,
+     "width": 7.19,
+     "sd": 1.76
+    },
+    "one spot 200": {
+     "covered": 0.27,
+     "width": 5.65,
+     "sd": 8.51,
+     "design_effect": 21.87
+    },
+    "five spots 200": {
+     "covered": 0.51,
+     "width": 6.96,
+     "sd": 4.7
+    },
+    "scattered 500": {
+     "covered": 0.93,
+     "width": 4.56,
+     "sd": 1.18
+    },
+    "one spot 500": {
+     "covered": 0.17,
+     "width": 3.87,
+     "sd": 7.67,
+     "design_effect": 44.4
+    },
+    "five spots 500": {
+     "covered": 0.41,
+     "width": 4.45,
+     "sd": 4.07
+    },
+    "scattered 1000": {
+     "covered": 0.94,
+     "width": 3.19,
+     "sd": 0.83
+    },
+    "one spot 1000": {
+     "covered": 0.17,
+     "width": 2.9,
+     "sd": 6.65,
+     "design_effect": 66.83
+    },
+    "five spots 1000": {
+     "covered": 0.31,
+     "width": 3.23,
+     "sd": 3.81
+    },
+    "3 fields of 100, fields as evidence": {
+     "covered": 0.83,
+     "width": 22.87,
+     "sd": 5.15
+    },
+    "3 fields of 100, cells as evidence": {
+     "covered": 0.41,
+     "width": 5.59,
+     "sd": 5.31
+    },
+    "5 fields of 100, fields as evidence": {
+     "covered": 0.83,
+     "width": 16.23,
+     "sd": 4.11
+    },
+    "5 fields of 100, cells as evidence": {
+     "covered": 0.39,
+     "width": 4.45,
+     "sd": 3.93
+    },
+    "10 fields of 100, fields as evidence": {
+     "covered": 0.9,
+     "width": 12.26,
+     "sd": 2.81
+    },
+    "10 fields of 100, cells as evidence": {
+     "covered": 0.4,
+     "width": 3.17,
+     "sd": 2.92
+    }
+   }
+  },
+  {
+   "slide": "bau-13",
+   "tissue_mm2": 8.58,
+   "nuclei": 26166,
+   "counted": 26166,
+   "left_out_as_hazy": 0.0,
+   "nuclear_share": 0.65,
+   "index": 9.14,
+   "index_all_nuclei": 9.14,
+   "fields": 3992,
+   "used": true,
+   "group": 1,
+   "hottest": 31.4,
+   "hottest_cells": 293,
+   "typical_field_cells": 366,
+   "hottest_group": 2,
+   "one_field": {
+    "mean": 8.72,
+    "low": 0.68,
+    "median": 7.17,
+    "high": 24.94,
+    "sd": 6.31,
+    "typical_error": 4.76,
+    "within_5": 0.53,
+    "other_group": 0.33
+   },
+   "reader_hotspot": {
+    "mean": 24.02,
+    "low": 21.16,
+    "median": 23.76,
+    "high": 28.64,
+    "sd": 1.95,
+    "typical_error": 14.63,
+    "within_5": 0.0,
+    "other_group": 0.0
+   },
+   "stratified_4": {
+    "mean": 8.5,
+    "low": 6.79,
+    "median": 8.28,
+    "high": 11.06,
+    "sd": 1.15,
+    "typical_error": 1.1,
+    "within_5": 1.0,
+    "other_group": 0.0
+   },
+   "random_3": {
+    "mean": 9.16,
+    "low": 2.79,
+    "median": 8.82,
+    "high": 17.65,
+    "sd": 3.75,
+    "typical_error": 2.65,
+    "within_5": 0.82,
+    "other_group": 0.12,
+    "crowded": 0.0
+   },
+   "random_4": {
+    "mean": 9.11,
+    "low": 3.65,
+    "median": 8.72,
+    "high": 16.01,
+    "sd": 3.35,
+    "typical_error": 2.51,
+    "within_5": 0.87,
+    "other_group": 0.1,
+    "crowded": 0.0
+   },
+   "random_5": {
+    "mean": 9.13,
+    "low": 3.82,
+    "median": 8.88,
+    "high": 15.83,
+    "sd": 2.96,
+    "typical_error": 1.98,
+    "within_5": 0.92,
+    "other_group": 0.08,
+    "crowded": 0.0
+   },
+   "random_10": {
+    "mean": 9.23,
+    "low": 5.52,
+    "median": 9.32,
+    "high": 12.88,
+    "sd": 1.98,
+    "typical_error": 1.41,
+    "within_5": 0.99,
+    "other_group": 0.01,
+    "crowded": 0.0
+   },
+   "hottest_shifted": [
+    30.06,
+    31.51
+   ],
+   "hottest_by_radius": {
+    "150": 37.58,
+    "250": 31.4,
+    "400": 25.16
+   },
+   "hottest_if_even": {
+    "mean": 16.09,
+    "high": 18.18
+   },
+   "winners_luck": 1.4,
+   "hottest_300_cells": 29.81,
+   "hottest_300_cells_if_even": 13.87,
+   "part_0.5": {
+    "hottest": 26.01,
+    "average_off_by": 2.11
+   },
+   "part_0.25": {
+    "hottest": 24.56,
+    "average_off_by": 3.6
+   },
+   "coverage": {
+    "scattered 100": {
+     "covered": 0.95,
+     "width": 11.42,
+     "sd": 2.9
+    },
+    "one spot 100": {
+     "covered": 0.48,
+     "width": 10.89,
+     "sd": 7.89,
+     "design_effect": 7.5
+    },
+    "five spots 100": {
+     "covered": 0.75,
+     "width": 11.42,
+     "sd": 5.0
+    },
+    "scattered 200": {
+     "covered": 0.96,
+     "width": 8.01,
+     "sd": 2.0
+    },
+    "one spot 200": {
+     "covered": 0.39,
+     "width": 7.41,
+     "sd": 7.2,
+     "design_effect": 12.49
+    },
+    "five spots 200": {
+     "covered": 0.65,
+     "width": 7.82,
+     "sd": 4.22
+    },
+    "scattered 500": {
+     "covered": 0.95,
+     "width": 5.09,
+     "sd": 1.26
+    },
+    "one spot 500": {
+     "covered": 0.28,
+     "width": 4.67,
+     "sd": 6.18,
+     "design_effect": 23.03
+    },
+    "five spots 500": {
+     "covered": 0.52,
+     "width": 5.09,
+     "sd": 3.59
+    },
+    "scattered 1000": {
+     "covered": 0.96,
+     "width": 3.57,
+     "sd": 0.89
+    },
+    "one spot 1000": {
+     "covered": 0.19,
+     "width": 3.39,
+     "sd": 5.86,
+     "design_effect": 41.32
+    },
+    "five spots 1000": {
+     "covered": 0.4,
+     "width": 3.59,
+     "sd": 3.33
+    },
+    "3 fields of 100, fields as evidence": {
+     "covered": 0.91,
+     "width": 23.5,
+     "sd": 4.77
+    },
+    "3 fields of 100, cells as evidence": {
+     "covered": 0.52,
+     "width": 6.41,
+     "sd": 4.75
+    },
+    "5 fields of 100, fields as evidence": {
+     "covered": 0.92,
+     "width": 16.83,
+     "sd": 3.49
+    },
+    "5 fields of 100, cells as evidence": {
+     "covered": 0.49,
+     "width": 5.04,
+     "sd": 3.64
+    },
+    "10 fields of 100, fields as evidence": {
+     "covered": 0.93,
+     "width": 10.46,
+     "sd": 2.52
+    },
+    "10 fields of 100, cells as evidence": {
+     "covered": 0.53,
+     "width": 3.59,
+     "sd": 2.58
+    }
+   }
+  },
+  {
+   "slide": "bau-19",
+   "tissue_mm2": 13.88,
+   "nuclei": 28280,
+   "counted": 28258,
+   "left_out_as_hazy": 0.0,
+   "nuclear_share": 0.32,
+   "index": 3.8,
+   "index_all_nuclei": 3.8,
+   "fields": 5235,
+   "used": false,
+   "reason": "brown mostly outside nuclei"
+  },
+  {
+   "slide": "bau-23",
+   "tissue_mm2": 27.39,
+   "nuclei": 115762,
+   "counted": 115734,
+   "left_out_as_hazy": 0.0,
+   "nuclear_share": 0.56,
+   "index": 8.71,
+   "index_all_nuclei": 8.71,
+   "fields": 11312,
+   "used": true,
+   "group": 1,
+   "hottest": 27.49,
+   "hottest_cells": 462,
+   "typical_field_cells": 666,
+   "hottest_group": 1,
+   "one_field": {
+    "mean": 8.37,
+    "low": 0.99,
+    "median": 8.22,
+    "high": 17.48,
+    "sd": 4.37,
+    "typical_error": 2.95,
+    "within_5": 0.73,
+    "other_group": 0.23
+   },
+   "reader_hotspot": {
+    "mean": 18.73,
+    "low": 16.31,
+    "median": 18.12,
+    "high": 25.43,
+    "sd": 2.31,
+    "typical_error": 9.41,
+    "within_5": 0.0,
+    "other_group": 0.0
+   },
+   "stratified_4": {
+    "mean": 8.27,
+    "low": 6.93,
+    "median": 8.17,
+    "high": 10.21,
+    "sd": 0.84,
+    "typical_error": 0.71,
+    "within_5": 1.0,
+    "other_group": 0.0
+   },
+   "random_3": {
+    "mean": 8.54,
+    "low": 3.79,
+    "median": 8.45,
+    "high": 13.82,
+    "sd": 2.54,
+    "typical_error": 1.69,
+    "within_5": 0.95,
+    "other_group": 0.08,
+    "crowded": 0.0
+   },
+   "random_4": {
+    "mean": 8.8,
+    "low": 4.38,
+    "median": 8.8,
+    "high": 13.56,
+    "sd": 2.32,
+    "typical_error": 1.6,
+    "within_5": 0.97,
+    "other_group": 0.06,
+    "crowded": 0.0
+   },
+   "random_5": {
+    "mean": 8.75,
+    "low": 4.8,
+    "median": 8.64,
+    "high": 12.94,
+    "sd": 2.08,
+    "typical_error": 1.34,
+    "within_5": 0.99,
+    "other_group": 0.04,
+    "crowded": 0.0
+   },
+   "random_10": {
+    "mean": 8.73,
+    "low": 6.32,
+    "median": 8.78,
+    "high": 11.6,
+    "sd": 1.32,
+    "typical_error": 0.82,
+    "within_5": 1.0,
+    "other_group": 0.0,
+    "crowded": 0.0
+   },
+   "hottest_shifted": [
+    27.49,
+    28.18
+   ],
+   "hottest_by_radius": {
+    "150": 35.29,
+    "250": 27.49,
+    "400": 22.67
+   },
+   "hottest_if_even": {
+    "mean": 15.3,
+    "high": 17.59
+   },
+   "winners_luck": 1.64,
+   "hottest_300_cells": 27.49,
+   "hottest_300_cells_if_even": 13.77,
+   "part_0.5": {
+    "hottest": 24.67,
+    "average_off_by": 0.72
+   },
+   "part_0.25": {
+    "hottest": 23.28,
+    "average_off_by": 0.67
+   },
+   "coverage": {
+    "scattered 100": {
+     "covered": 0.95,
+     "width": 11.42,
+     "sd": 2.87
+    },
+    "one spot 100": {
+     "covered": 0.6,
+     "width": 10.89,
+     "sd": 6.67,
+     "design_effect": 5.59
+    },
+    "five spots 100": {
+     "covered": 0.81,
+     "width": 10.89,
+     "sd": 4.23
+    },
+    "scattered 200": {
+     "covered": 0.95,
+     "width": 7.82,
+     "sd": 1.98
+    },
+    "one spot 200": {
+     "covered": 0.56,
+     "width": 7.71,
+     "sd": 5.52,
+     "design_effect": 7.67
+    },
+    "five spots 200": {
+     "covered": 0.74,
+     "width": 7.82,
+     "sd": 3.58
+    },
+    "scattered 500": {
+     "covered": 0.95,
+     "width": 4.94,
+     "sd": 1.26
+    },
+    "one spot 500": {
+     "covered": 0.37,
+     "width": 4.94,
+     "sd": 5.02,
+     "design_effect": 15.83
+    },
+    "five spots 500": {
+     "covered": 0.61,
+     "width": 4.86,
+     "sd": 2.82
+    },
+    "scattered 1000": {
+     "covered": 0.95,
+     "width": 3.5,
+     "sd": 0.91
+    },
+    "one spot 1000": {
+     "covered": 0.33,
+     "width": 3.5,
+     "sd": 4.04,
+     "design_effect": 20.53
+    },
+    "five spots 1000": {
+     "covered": 0.54,
+     "width": 3.5,
+     "sd": 2.42
+    },
+    "3 fields of 100, fields as evidence": {
+     "covered": 0.93,
+     "width": 20.82,
+     "sd": 3.66
+    },
+    "3 fields of 100, cells as evidence": {
+     "covered": 0.6,
+     "width": 6.41,
+     "sd": 3.84
+    },
+    "5 fields of 100, fields as evidence": {
+     "covered": 0.94,
+     "width": 13.42,
+     "sd": 2.84
+    },
+    "5 fields of 100, cells as evidence": {
+     "covered": 0.59,
+     "width": 4.94,
+     "sd": 2.83
+    },
+    "10 fields of 100, fields as evidence": {
+     "covered": 0.93,
+     "width": 8.6,
+     "sd": 2.11
+    },
+    "10 fields of 100, cells as evidence": {
+     "covered": 0.61,
+     "width": 3.48,
+     "sd": 2.06
+    }
+   }
+  },
+  {
+   "slide": "bau-25",
+   "tissue_mm2": 19.88,
+   "nuclei": 71903,
+   "counted": 60994,
+   "left_out_as_hazy": 0.15,
+   "nuclear_share": 0.36,
+   "index": 24.37,
+   "index_all_nuclei": 24.37,
+   "fields": 6456,
+   "used": true,
+   "group": 1,
+   "hottest": 54.61,
+   "hottest_cells": 152,
+   "typical_field_cells": 584,
+   "hottest_group": 2,
+   "one_field": {
+    "mean": 24.47,
+    "low": 5.95,
+    "median": 24.04,
+    "high": 43.22,
+    "sd": 9.71,
+    "typical_error": 6.65,
+    "within_5": 0.38,
+    "other_group": 0.29
+   },
+   "reader_hotspot": {
+    "mean": 44.11,
+    "low": 41.41,
+    "median": 43.19,
+    "high": 51.72,
+    "sd": 2.75,
+    "typical_error": 18.82,
+    "within_5": 0.0,
+    "other_group": 1.0
+   },
+   "stratified_4": {
+    "mean": 24.67,
+    "low": 21.05,
+    "median": 24.72,
+    "high": 27.92,
+    "sd": 1.73,
+    "typical_error": 1.18,
+    "within_5": 1.0,
+    "other_group": 0.0
+   },
+   "random_3": {
+    "mean": 24.23,
+    "low": 15.72,
+    "median": 24.19,
+    "high": 33.85,
+    "sd": 4.9,
+    "typical_error": 3.34,
+    "within_5": 0.68,
+    "other_group": 0.13,
+    "crowded": 0.0
+   },
+   "random_4": {
+    "mean": 24.78,
+    "low": 16.77,
+    "median": 24.71,
+    "high": 33.98,
+    "sd": 4.57,
+    "typical_error": 3.2,
+    "within_5": 0.71,
+    "other_group": 0.13,
+    "crowded": 0.0
+   },
+   "random_5": {
+    "mean": 24.55,
+    "low": 17.05,
+    "median": 24.43,
+    "high": 31.91,
+    "sd": 4.05,
+    "typical_error": 3.0,
+    "within_5": 0.78,
+    "other_group": 0.09,
+    "crowded": 0.0
+   },
+   "random_10": {
+    "mean": 24.53,
+    "low": 19.38,
+    "median": 24.44,
+    "high": 29.18,
+    "sd": 2.49,
+    "typical_error": 1.64,
+    "within_5": 0.96,
+    "other_group": 0.01,
+    "crowded": 0.0
+   },
+   "hottest_shifted": [
+    52.07,
+    56.49
+   ],
+   "hottest_by_radius": {
+    "150": 62.96,
+    "250": 54.61,
+    "400": 43.65
+   },
+   "hottest_if_even": {
+    "mean": 33.6,
+    "high": 36.57
+   },
+   "winners_luck": 4.32,
+   "hottest_300_cells": 50.3,
+   "hottest_300_cells_if_even": 31.28,
+   "part_0.5": {
+    "hottest": 53.38,
+    "average_off_by": 2.71
+   },
+   "part_0.25": {
+    "hottest": 51.11,
+    "average_off_by": 4.1
+   },
+   "coverage": {
+    "scattered 100": {
+     "covered": 0.96,
+     "width": 16.54,
+     "sd": 4.26
+    },
+    "one spot 100": {
+     "covered": 0.5,
+     "width": 16.31,
+     "sd": 12.04,
+     "design_effect": 7.86
+    },
+    "five spots 100": {
+     "covered": 0.75,
+     "width": 16.54,
+     "sd": 7.35
+    },
+    "scattered 200": {
+     "covered": 0.94,
+     "width": 11.85,
+     "sd": 3.08
+    },
+    "one spot 200": {
+     "covered": 0.44,
+     "width": 11.68,
+     "sd": 10.48,
+     "design_effect": 11.91
+    },
+    "five spots 200": {
+     "covered": 0.65,
+     "width": 11.77,
+     "sd": 6.13
+    },
+    "scattered 500": {
+     "covered": 0.94,
+     "width": 7.49,
+     "sd": 1.96
+    },
+    "one spot 500": {
+     "covered": 0.29,
+     "width": 7.51,
+     "sd": 9.52,
+     "design_effect": 24.59
+    },
+    "five spots 500": {
+     "covered": 0.52,
+     "width": 7.51,
+     "sd": 5.19
+    },
+    "scattered 1000": {
+     "covered": 0.95,
+     "width": 5.32,
+     "sd": 1.37
+    },
+    "one spot 1000": {
+     "covered": 0.21,
+     "width": 5.3,
+     "sd": 8.75,
+     "design_effect": 41.5
+    },
+    "five spots 1000": {
+     "covered": 0.45,
+     "width": 5.3,
+     "sd": 4.66
+    },
+    "3 fields of 100, fields as evidence": {
+     "covered": 0.95,
+     "width": 44.77,
+     "sd": 6.76
+    },
+    "3 fields of 100, cells as evidence": {
+     "covered": 0.53,
+     "width": 9.63,
+     "sd": 6.78
+    },
+    "5 fields of 100, fields as evidence": {
+     "covered": 0.95,
+     "width": 27.03,
+     "sd": 5.11
+    },
+    "5 fields of 100, cells as evidence": {
+     "covered": 0.5,
+     "width": 7.47,
+     "sd": 5.36
+    },
+    "10 fields of 100, fields as evidence": {
+     "covered": 0.95,
+     "width": 16.21,
+     "sd": 3.65
+    },
+    "10 fields of 100, cells as evidence": {
+     "covered": 0.53,
+     "width": 5.3,
+     "sd": 3.63
+    }
+   }
+  },
+  {
+   "slide": "bau-29",
+   "tissue_mm2": 20.79,
+   "nuclei": 52549,
+   "counted": 52549,
+   "left_out_as_hazy": 0.0,
+   "nuclear_share": 0.14,
+   "index": 0.23,
+   "index_all_nuclei": 0.23,
+   "fields": 10028,
+   "used": true,
+   "group": 0,
+   "hottest": 4.6,
+   "hottest_cells": 174,
+   "typical_field_cells": 305,
+   "hottest_group": 0,
+   "one_field": {
+    "mean": 0.17,
+    "low": 0.0,
+    "median": 0.0,
+    "high": 1.71,
+    "sd": 0.43,
+    "typical_error": 0.23,
+    "within_5": 1.0,
+    "other_group": 0.0
+   },
+   "reader_hotspot": {
+    "mean": 1.72,
+    "low": 1.08,
+    "median": 1.57,
+    "high": 3.03,
+    "sd": 0.57,
+    "typical_error": 1.33,
+    "within_5": 1.0,
+    "other_group": 0.0
+   },
+   "stratified_4": {
+    "mean": 0.16,
+    "low": 0.0,
+    "median": 0.11,
+    "high": 0.59,
+    "sd": 0.16,
+    "typical_error": 0.15,
+    "within_5": 1.0,
+    "other_group": 0.0
+   },
+   "random_3": {
+    "mean": 0.2,
+    "low": 0.0,
+    "median": 0.07,
+    "high": 1.33,
+    "sd": 0.35,
+    "typical_error": 0.23,
+    "within_5": 1.0,
+    "other_group": 0.0,
+    "crowded": 0.0
+   },
+   "random_4": {
+    "mean": 0.22,
+    "low": 0.0,
+    "median": 0.08,
+    "high": 1.13,
+    "sd": 0.32,
+    "typical_error": 0.23,
+    "within_5": 1.0,
+    "other_group": 0.0,
+    "crowded": 0.0
+   },
+   "random_5": {
+    "mean": 0.23,
+    "low": 0.0,
+    "median": 0.11,
+    "high": 1.18,
+    "sd": 0.32,
+    "typical_error": 0.22,
+    "within_5": 1.0,
+    "other_group": 0.0,
+    "crowded": 0.0
+   },
+   "random_10": {
+    "mean": 0.22,
+    "low": 0.0,
+    "median": 0.14,
+    "high": 0.81,
+    "sd": 0.22,
+    "typical_error": 0.16,
+    "within_5": 1.0,
+    "other_group": 0.0,
+    "crowded": 0.0
+   },
+   "hottest_shifted": [
+    4.27,
+    5.08
+   ],
+   "hottest_by_radius": {
+    "150": 5.0,
+    "250": 4.6,
+    "400": 2.88
+   },
+   "hottest_if_even": {
+    "mean": 2.35,
+    "high": 2.99
+   },
+   "winners_luck": 1.69,
+   "hottest_300_cells": 3.51,
+   "hottest_300_cells_if_even": 1.36,
+   "part_0.5": {
+    "hottest": 4.01,
+    "average_off_by": 0.11
+   },
+   "part_0.25": {
+    "hottest": 3.21,
+    "average_off_by": 0.21
+   },
+   "coverage": {
+    "scattered 100": {
+     "covered": 0.97,
+     "width": 3.7,
+     "sd": 0.51
+    },
+    "one spot 100": {
+     "covered": 0.96,
+     "width": 3.7,
+     "sd": 0.75,
+     "design_effect": 2.44
+    },
+    "five spots 100": {
+     "covered": 0.96,
+     "width": 3.7,
+     "sd": 0.65
+    },
+    "scattered 200": {
+     "covered": 0.92,
+     "width": 1.88,
+     "sd": 0.34
+    },
+    "one spot 200": {
+     "covered": 0.91,
+     "width": 1.88,
+     "sd": 0.66,
+     "design_effect": 3.74
+    },
+    "five spots 200": {
+     "covered": 0.9,
+     "width": 1.88,
+     "sd": 0.51
+    },
+    "scattered 500": {
+     "covered": 0.96,
+     "width": 1.09,
+     "sd": 0.23
+    },
+    "one spot 500": {
+     "covered": 0.9,
+     "width": 0.76,
+     "sd": 0.64,
+     "design_effect": 8.8
+    },
+    "five spots 500": {
+     "covered": 0.91,
+     "width": 1.09,
+     "sd": 0.36
+    },
+    "scattered 1000": {
+     "covered": 0.98,
+     "width": 0.67,
+     "sd": 0.15
+    },
+    "one spot 1000": {
+     "covered": 0.86,
+     "width": 0.38,
+     "sd": 0.55,
+     "design_effect": 12.92
+    },
+    "five spots 1000": {
+     "covered": 0.87,
+     "width": 0.55,
+     "sd": 0.3
+    },
+    "3 fields of 100, fields as evidence": {
+     "covered": 1.0,
+     "width": 1.26,
+     "sd": 0.51
+    },
+    "3 fields of 100, cells as evidence": {
+     "covered": 0.92,
+     "width": 1.26,
+     "sd": 0.46
+    },
+    "5 fields of 100, fields as evidence": {
+     "covered": 1.0,
+     "width": 0.76,
+     "sd": 0.36
+    },
+    "5 fields of 100, cells as evidence": {
+     "covered": 0.91,
+     "width": 1.09,
+     "sd": 0.37
+    },
+    "10 fields of 100, fields as evidence": {
+     "covered": 1.0,
+     "width": 0.73,
+     "sd": 0.27
+    },
+    "10 fields of 100, cells as evidence": {
+     "covered": 0.88,
+     "width": 0.67,
+     "sd": 0.28
+    }
+   }
+  },
+  {
+   "slide": "bau-30",
+   "tissue_mm2": 38.86,
+   "nuclei": 93600,
+   "counted": 93544,
+   "left_out_as_hazy": 0.0,
+   "nuclear_share": 0.43,
+   "index": 2.44,
+   "index_all_nuclei": 2.44,
+   "fields": 12191,
+   "used": true,
+   "group": 0,
+   "hottest": 8.92,
+   "hottest_cells": 572,
+   "typical_field_cells": 518,
+   "hottest_group": 1,
+   "one_field": {
+    "mean": 2.22,
+    "low": 0.0,
+    "median": 2.18,
+    "high": 5.55,
+    "sd": 1.73,
+    "typical_error": 1.5,
+    "within_5": 1.0,
+    "other_group": 0.06
+   },
+   "reader_hotspot": {
+    "mean": 5.91,
+    "low": 5.19,
+    "median": 5.71,
+    "high": 8.09,
+    "sd": 0.72,
+    "typical_error": 3.27,
+    "within_5": 0.94,
+    "other_group": 1.0
+   },
+   "stratified_4": {
+    "mean": 2.16,
+    "low": 1.69,
+    "median": 2.13,
+    "high": 2.78,
+    "sd": 0.28,
+    "typical_error": 0.33,
+    "within_5": 1.0,
+    "other_group": 0.0
+   },
+   "random_3": {
+    "mean": 2.5,
+    "low": 0.56,
+    "median": 2.49,
+    "high": 4.45,
+    "sd": 0.98,
+    "typical_error": 0.66,
+    "within_5": 1.0,
+    "other_group": 0.01,
+    "crowded": 0.0
+   },
+   "random_4": {
+    "mean": 2.59,
+    "low": 0.93,
+    "median": 2.63,
+    "high": 4.26,
+    "sd": 0.86,
+    "typical_error": 0.6,
+    "within_5": 1.0,
+    "other_group": 0.0,
+    "crowded": 0.0
+   },
+   "random_5": {
+    "mean": 2.54,
+    "low": 1.06,
+    "median": 2.54,
+    "high": 4.02,
+    "sd": 0.78,
+    "typical_error": 0.55,
+    "within_5": 1.0,
+    "other_group": 0.0,
+    "crowded": 0.0
+   },
+   "random_10": {
+    "mean": 2.62,
+    "low": 1.62,
+    "median": 2.63,
+    "high": 3.61,
+    "sd": 0.52,
+    "typical_error": 0.39,
+    "within_5": 1.0,
+    "other_group": 0.0,
+    "crowded": 0.0
+   },
+   "hottest_shifted": [
+    8.61,
+    8.94
+   ],
+   "hottest_by_radius": {
+    "150": 11.72,
+    "250": 8.92,
+    "400": 6.71
+   },
+   "hottest_if_even": {
+    "mean": 7.63,
+    "high": 10.21
+   },
+   "winners_luck": 1.89,
+   "hottest_300_cells": 8.92,
+   "hottest_300_cells_if_even": 5.36,
+   "part_0.5": {
+    "hottest": 7.82,
+    "average_off_by": 0.3
+   },
+   "part_0.25": {
+    "hottest": 7.04,
+    "average_off_by": 0.59
+   },
+   "coverage": {
+    "scattered 100": {
+     "covered": 0.97,
+     "width": 6.45,
+     "sd": 1.53
+    },
+    "one spot 100": {
+     "covered": 0.87,
+     "width": 6.45,
+     "sd": 2.39,
+     "design_effect": 2.4
+    },
+    "five spots 100": {
+     "covered": 0.89,
+     "width": 6.45,
+     "sd": 2.05
+    },
+    "scattered 200": {
+     "covered": 0.96,
+     "width": 4.65,
+     "sd": 1.11
+    },
+    "one spot 200": {
+     "covered": 0.72,
+     "width": 4.65,
+     "sd": 2.01,
+     "design_effect": 3.4
+    },
+    "five spots 200": {
+     "covered": 0.88,
+     "width": 4.65,
+     "sd": 1.52
+    },
+    "scattered 500": {
+     "covered": 0.94,
+     "width": 2.77,
+     "sd": 0.69
+    },
+    "one spot 500": {
+     "covered": 0.53,
+     "width": 2.87,
+     "sd": 1.66,
+     "design_effect": 5.77
+    },
+    "five spots 500": {
+     "covered": 0.77,
+     "width": 2.87,
+     "sd": 1.11
+    },
+    "scattered 1000": {
+     "covered": 0.97,
+     "width": 1.93,
+     "sd": 0.48
+    },
+    "one spot 1000": {
+     "covered": 0.45,
+     "width": 2.0,
+     "sd": 1.51,
+     "design_effect": 9.55
+    },
+    "five spots 1000": {
+     "covered": 0.72,
+     "width": 1.97,
+     "sd": 0.92
+    },
+    "3 fields of 100, fields as evidence": {
+     "covered": 0.93,
+     "width": 7.07,
+     "sd": 1.37
+    },
+    "3 fields of 100, cells as evidence": {
+     "covered": 0.77,
+     "width": 3.6,
+     "sd": 1.4
+    },
+    "5 fields of 100, fields as evidence": {
+     "covered": 0.94,
+     "width": 5.04,
+     "sd": 1.08
+    },
+    "5 fields of 100, cells as evidence": {
+     "covered": 0.76,
+     "width": 2.77,
+     "sd": 1.14
+    },
+    "10 fields of 100, fields as evidence": {
+     "covered": 0.94,
+     "width": 3.27,
+     "sd": 0.75
+    },
+    "10 fields of 100, cells as evidence": {
+     "covered": 0.83,
+     "width": 1.97,
+     "sd": 0.74
+    }
+   }
+  },
+  {
+   "slide": "bau-32",
+   "tissue_mm2": 24.61,
+   "nuclei": 41742,
+   "counted": 41605,
+   "left_out_as_hazy": 0.0,
+   "nuclear_share": 0.05,
+   "index": 1.28,
+   "index_all_nuclei": 1.28,
+   "fields": 7273,
+   "used": false,
+   "reason": "brown mostly outside nuclei"
+  },
+  {
+   "slide": "bau-38",
+   "tissue_mm2": 9.44,
+   "nuclei": 19092,
+   "counted": 19085,
+   "left_out_as_hazy": 0.0,
+   "nuclear_share": 0.6,
+   "index": 11.46,
+   "index_all_nuclei": 11.46,
+   "fields": 3335,
+   "used": true,
+   "group": 1,
+   "hottest": 34.44,
+   "hottest_cells": 662,
+   "typical_field_cells": 229,
+   "hottest_group": 2,
+   "one_field": {
+    "mean": 8.16,
+    "low": 0.47,
+    "median": 5.6,
+    "high": 26.68,
+    "sd": 7.01,
+    "typical_error": 7.04,
+    "within_5": 0.29,
+    "other_group": 0.46
+   },
+   "reader_hotspot": {
+    "mean": 27.3,
+    "low": 23.52,
+    "median": 27.15,
+    "high": 32.15,
+    "sd": 2.56,
+    "typical_error": 15.68,
+    "within_5": 0.0,
+    "other_group": 0.2
+   },
+   "stratified_4": {
+    "mean": 8.08,
+    "low": 5.98,
+    "median": 7.78,
+    "high": 11.23,
+    "sd": 1.46,
+    "typical_error": 3.68,
+    "within_5": 0.89,
+    "other_group": 0.0
+   },
+   "random_3": {
+    "mean": 10.02,
+    "low": 2.18,
+    "median": 8.68,
+    "high": 22.85,
+    "sd": 5.82,
+    "typical_error": 5.09,
+    "within_5": 0.49,
+    "other_group": 0.23,
+    "crowded": 0.0
+   },
+   "random_4": {
+    "mean": 10.11,
+    "low": 2.32,
+    "median": 9.58,
+    "high": 20.19,
+    "sd": 5.04,
+    "typical_error": 4.43,
+    "within_5": 0.58,
+    "other_group": 0.18,
+    "crowded": 0.0
+   },
+   "random_5": {
+    "mean": 10.94,
+    "low": 3.31,
+    "median": 10.72,
+    "high": 19.82,
+    "sd": 4.78,
+    "typical_error": 3.84,
+    "within_5": 0.63,
+    "other_group": 0.13,
+    "crowded": 0.0
+   },
+   "random_10": {
+    "mean": 11.3,
+    "low": 5.04,
+    "median": 11.58,
+    "high": 17.2,
+    "sd": 3.08,
+    "typical_error": 2.09,
+    "within_5": 0.88,
+    "other_group": 0.03,
+    "crowded": 0.0
+   },
+   "hottest_shifted": [
+    32.13,
+    34.44
+   ],
+   "hottest_by_radius": {
+    "150": 41.52,
+    "250": 34.44,
+    "400": 29.69
+   },
+   "hottest_if_even": {
+    "mean": 20.4,
+    "high": 23.58
+   },
+   "winners_luck": 1.44,
+   "hottest_300_cells": 34.44,
+   "hottest_300_cells_if_even": 15.92,
+   "part_0.5": {
+    "hottest": 33.1,
+    "average_off_by": 2.56
+   },
+   "part_0.25": {
+    "hottest": 26.42,
+    "average_off_by": 3.35
+   },
+   "coverage": {
+    "scattered 100": {
+     "covered": 0.94,
+     "width": 12.38,
+     "sd": 3.13
+    },
+    "one spot 100": {
+     "covered": 0.32,
+     "width": 10.32,
+     "sd": 12.17,
+     "design_effect": 14.59
+    },
+    "five spots 100": {
+     "covered": 0.64,
+     "width": 12.38,
+     "sd": 6.88
+    },
+    "scattered 200": {
+     "covered": 0.95,
+     "width": 8.88,
+     "sd": 2.25
+    },
+    "one spot 200": {
+     "covered": 0.27,
+     "width": 8.01,
+     "sd": 10.39,
+     "design_effect": 21.26
+    },
+    "five spots 200": {
+     "covered": 0.5,
+     "width": 8.88,
+     "sd": 6.09
+    },
+    "scattered 500": {
+     "covered": 0.95,
+     "width": 5.58,
+     "sd": 1.36
+    },
+    "one spot 500": {
+     "covered": 0.22,
+     "width": 5.11,
+     "sd": 8.96,
+     "design_effect": 39.59
+    },
+    "five spots 500": {
+     "covered": 0.39,
+     "width": 5.52,
+     "sd": 5.23
+    },
+    "scattered 1000": {
+     "covered": 0.95,
+     "width": 3.94,
+     "sd": 1.01
+    },
+    "one spot 1000": {
+     "covered": 0.17,
+     "width": 3.59,
+     "sd": 7.84,
+     "design_effect": 60.62
+    },
+    "five spots 1000": {
+     "covered": 0.3,
+     "width": 3.96,
+     "sd": 4.93
+    },
+    "3 fields of 100, fields as evidence": {
+     "covered": 0.89,
+     "width": 32.86,
+     "sd": 6.58
+    },
+    "3 fields of 100, cells as evidence": {
+     "covered": 0.39,
+     "width": 7.28,
+     "sd": 6.91
+    },
+    "5 fields of 100, fields as evidence": {
+     "covered": 0.9,
+     "width": 23.47,
+     "sd": 5.12
+    },
+    "5 fields of 100, cells as evidence": {
+     "covered": 0.37,
+     "width": 5.54,
+     "sd": 5.36
+    },
+    "10 fields of 100, fields as evidence": {
+     "covered": 0.91,
+     "width": 15.92,
+     "sd": 3.75
+    },
+    "10 fields of 100, cells as evidence": {
+     "covered": 0.38,
+     "width": 3.98,
+     "sd": 3.71
+    }
+   }
+  },
+  {
+   "slide": "bau-39",
+   "tissue_mm2": 14.8,
+   "nuclei": 29954,
+   "counted": 29954,
+   "left_out_as_hazy": 0.0,
+   "nuclear_share": 0.18,
+   "index": 2.99,
+   "index_all_nuclei": 2.99,
+   "fields": 5789,
+   "used": false,
+   "reason": "brown mostly outside nuclei"
+  },
+  {
+   "slide": "bau-45",
+   "tissue_mm2": 8.06,
+   "nuclei": 29774,
+   "counted": 29774,
+   "left_out_as_hazy": 0.0,
+   "nuclear_share": 0.79,
+   "index": 3.66,
+   "index_all_nuclei": 3.66,
+   "fields": 3897,
+   "used": true,
+   "group": 0,
+   "hottest": 14.96,
+   "hottest_cells": 468,
+   "typical_field_cells": 450,
+   "hottest_group": 1,
+   "one_field": {
+    "mean": 2.49,
+    "low": 0.0,
+    "median": 1.39,
+    "high": 10.19,
+    "sd": 2.93,
+    "typical_error": 2.97,
+    "within_5": 0.95,
+    "other_group": 0.19
+   },
+   "reader_hotspot": {
+    "mean": 10.83,
+    "low": 8.93,
+    "median": 10.39,
+    "high": 14.35,
+    "sd": 1.5,
+    "typical_error": 6.72,
+    "within_5": 0.0,
+    "other_group": 1.0
+   },
+   "stratified_4": {
+    "mean": 2.52,
+    "low": 1.57,
+    "median": 2.46,
+    "high": 4.03,
+    "sd": 0.63,
+    "typical_error": 1.21,
+    "within_5": 1.0,
+    "other_group": 0.0
+   },
+   "random_3": {
+    "mean": 3.29,
+    "low": 0.19,
+    "median": 3.33,
+    "high": 7.06,
+    "sd": 2.02,
+    "typical_error": 1.72,
+    "within_5": 1.0,
+    "other_group": 0.23,
+    "crowded": 0.0
+   },
+   "random_4": {
+    "mean": 3.23,
+    "low": 0.31,
+    "median": 3.35,
+    "high": 6.59,
+    "sd": 1.7,
+    "typical_error": 1.3,
+    "within_5": 1.0,
+    "other_group": 0.15,
+    "crowded": 0.0
+   },
+   "random_5": {
+    "mean": 3.29,
+    "low": 0.72,
+    "median": 3.33,
+    "high": 6.37,
+    "sd": 1.58,
+    "typical_error": 1.12,
+    "within_5": 1.0,
+    "other_group": 0.15,
+    "crowded": 0.0
+   },
+   "random_10": {
+    "mean": 3.65,
+    "low": 1.83,
+    "median": 3.65,
+    "high": 5.51,
+    "sd": 0.93,
+    "typical_error": 0.61,
+    "within_5": 1.0,
+    "other_group": 0.07,
+    "crowded": 0.0
+   },
+   "hottest_shifted": [
+    14.44,
+    15.91
+   ],
+   "hottest_by_radius": {
+    "150": 20.45,
+    "250": 14.96,
+    "400": 11.87
+   },
+   "hottest_if_even": {
+    "mean": 8.14,
+    "high": 9.92
+   },
+   "winners_luck": 1.74,
+   "hottest_300_cells": 14.96,
+   "hottest_300_cells_if_even": 6.83,
+   "part_0.5": {
+    "hottest": 11.34,
+    "average_off_by": 2.61
+   },
+   "part_0.25": {
+    "hottest": 9.22,
+    "average_off_by": 3.22
+   },
+   "coverage": {
+    "scattered 100": {
+     "covered": 0.96,
+     "width": 8.27,
+     "sd": 1.91
+    },
+    "one spot 100": {
+     "covered": 0.85,
+     "width": 6.45,
+     "sd": 4.27,
+     "design_effect": 5.16
+    },
+    "five spots 100": {
+     "covered": 0.91,
+     "width": 7.43,
+     "sd": 2.68
+    },
+    "scattered 200": {
+     "covered": 0.95,
+     "width": 5.34,
+     "sd": 1.26
+    },
+    "one spot 200": {
+     "covered": 0.36,
+     "width": 4.65,
+     "sd": 3.91,
+     "design_effect": 8.67
+    },
+    "five spots 200": {
+     "covered": 0.75,
+     "width": 5.34,
+     "sd": 2.24
+    },
+    "scattered 500": {
+     "covered": 0.94,
+     "width": 3.33,
+     "sd": 0.85
+    },
+    "one spot 500": {
+     "covered": 0.24,
+     "width": 2.77,
+     "sd": 3.41,
+     "design_effect": 16.44
+    },
+    "five spots 500": {
+     "covered": 0.61,
+     "width": 3.24,
+     "sd": 1.83
+    },
+    "scattered 1000": {
+     "covered": 0.95,
+     "width": 2.36,
+     "sd": 0.61
+    },
+    "one spot 1000": {
+     "covered": 0.14,
+     "width": 1.89,
+     "sd": 3.19,
+     "design_effect": 28.79
+    },
+    "five spots 1000": {
+     "covered": 0.51,
+     "width": 2.3,
+     "sd": 1.69
+    },
+    "3 fields of 100, fields as evidence": {
+     "covered": 0.86,
+     "width": 12.06,
+     "sd": 2.44
+    },
+    "3 fields of 100, cells as evidence": {
+     "covered": 0.64,
+     "width": 4.21,
+     "sd": 2.42
+    },
+    "5 fields of 100, fields as evidence": {
+     "covered": 0.87,
+     "width": 7.91,
+     "sd": 1.91
+    },
+    "5 fields of 100, cells as evidence": {
+     "covered": 0.59,
+     "width": 3.24,
+     "sd": 1.89
+    },
+    "10 fields of 100, fields as evidence": {
+     "covered": 0.93,
+     "width": 5.73,
+     "sd": 1.32
+    },
+    "10 fields of 100, cells as evidence": {
+     "covered": 0.65,
+     "width": 2.33,
+     "sd": 1.31
+    }
+   }
+  },
+  {
+   "slide": "bau-46",
+   "tissue_mm2": 22.41,
+   "nuclei": 62052,
+   "counted": 62024,
+   "left_out_as_hazy": 0.0,
+   "nuclear_share": 0.21,
+   "index": 4.12,
+   "index_all_nuclei": 4.12,
+   "fields": 8698,
+   "used": false,
+   "reason": "brown mostly outside nuclei"
+  },
+  {
+   "slide": "bau-47",
+   "tissue_mm2": 11.65,
+   "nuclei": 21371,
+   "counted": 21371,
+   "left_out_as_hazy": 0.0,
+   "nuclear_share": 0.3,
+   "index": 2.73,
+   "index_all_nuclei": 2.73,
+   "fields": 4464,
+   "used": false,
+   "reason": "brown mostly outside nuclei"
+  },
+  {
+   "slide": "bau-53",
+   "tissue_mm2": 21.44,
+   "nuclei": 18463,
+   "counted": 18361,
+   "left_out_as_hazy": 0.01,
+   "nuclear_share": 0.12,
+   "index": 9.41,
+   "index_all_nuclei": 9.41,
+   "fields": 3985,
+   "used": false,
+   "reason": "brown mostly outside nuclei"
+  }
+ ]
+}

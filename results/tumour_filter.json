@@ -1,0 +1,31 @@
+{
+ "data": "NuCLS corrected single-rater set, official fold 1",
+ "train": {
+  "slides": 102,
+  "nuclei": 39004
+ },
+ "test": {
+  "slides": 22,
+  "nuclei": 5543
+ },
+ "auc_test": 0.9,
+ "auc_train": 0.938,
+ "kept_test": {
+  "tumour": {
+   "nuclei": 2356,
+   "kept": 0.902
+  },
+  "lymphocytes and plasma cells": {
+   "nuclei": 2040,
+   "kept": 0.167
+  },
+  "fibroblasts and other stroma": {
+   "nuclei": 1140,
+   "kept": 0.507
+  },
+  "other": {
+   "nuclei": 7,
+   "kept": 0.0
+  }
+ }
+}

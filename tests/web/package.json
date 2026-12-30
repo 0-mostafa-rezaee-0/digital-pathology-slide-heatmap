@@ -1,0 +1,6 @@
+{
+  "name": "slide-heatmap-web-tests",
+  "private": true,
+  "scripts": { "test": "node --test" },
+  "devDependencies": { "@napi-rs/canvas": "^0.1.80", "jsdom": "^26.1.0" }
+}

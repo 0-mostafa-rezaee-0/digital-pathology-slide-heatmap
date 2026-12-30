@@ -1,0 +1,139 @@
+{
+ "threshold_used": 0.25,
+ "tile_limits": {
+  "best_threshold_on_train": 0.375,
+  "colour_call_right_by_threshold": {
+   "0.05": 0.936,
+   "0.075": 0.949,
+   "0.1": 0.956,
+   "0.125": 0.96,
+   "0.15": 0.963,
+   "0.175": 0.967,
+   "0.2": 0.971,
+   "0.225": 0.974,
+   "0.25": 0.976,
+   "0.275": 0.978,
+   "0.3": 0.979,
+   "0.325": 0.979,
+   "0.35": 0.981,
+   "0.375": 0.982,
+   "0.4": 0.98,
+   "0.425": 0.981,
+   "0.45": 0.98,
+   "0.475": 0.98,
+   "0.5": 0.979,
+   "0.525": 0.978,
+   "0.55": 0.978,
+   "0.575": 0.977,
+   "0.6": 0.974,
+   "0.625": 0.972,
+   "0.65": 0.971
+  },
+  "train": {
+   "tiles": 35,
+   "labelled_nuclei": 5291,
+   "found_nuclei": 4514,
+   "precision": 0.797,
+   "recall": 0.68,
+   "f1": 0.734,
+   "recall_brown": 0.896,
+   "recall_blue": 0.59,
+   "colour_call_right": 0.976,
+   "index_error_mean": 14.8,
+   "index_error_typical": 11.5,
+   "index_error_average_size": 15.3,
+   "index_error_worst": 47.0,
+   "shape_filter_keeps": {
+    "positive": 0.989,
+    "negative": 0.979
+   }
+  },
+  "validation": {
+   "tiles": 6,
+   "labelled_nuclei": 881,
+   "found_nuclei": 714,
+   "precision": 0.839,
+   "recall": 0.68,
+   "f1": 0.751,
+   "recall_brown": 0.916,
+   "recall_blue": 0.61,
+   "colour_call_right": 0.993,
+   "index_error_mean": 19.1,
+   "index_error_typical": 12.8,
+   "index_error_average_size": 19.1,
+   "index_error_worst": 46.7,
+   "shape_filter_keeps": {
+    "positive": 0.995,
+    "negative": 0.978
+   }
+  }
+ },
+ "raised_dark_limit": {
+  "best_threshold_on_train": 0.425,
+  "colour_call_right_by_threshold": {
+   "0.05": 0.896,
+   "0.075": 0.915,
+   "0.1": 0.927,
+   "0.125": 0.934,
+   "0.15": 0.941,
+   "0.175": 0.949,
+   "0.2": 0.953,
+   "0.225": 0.959,
+   "0.25": 0.964,
+   "0.275": 0.967,
+   "0.3": 0.97,
+   "0.325": 0.972,
+   "0.35": 0.975,
+   "0.375": 0.975,
+   "0.4": 0.976,
+   "0.425": 0.978,
+   "0.45": 0.977,
+   "0.475": 0.976,
+   "0.5": 0.975,
+   "0.525": 0.975,
+   "0.55": 0.975,
+   "0.575": 0.972,
+   "0.6": 0.971,
+   "0.625": 0.969,
+   "0.65": 0.966
+  },
+  "train": {
+   "tiles": 35,
+   "labelled_nuclei": 5291,
+   "found_nuclei": 5809,
+   "precision": 0.75,
+   "recall": 0.823,
+   "f1": 0.785,
+   "recall_brown": 0.905,
+   "recall_blue": 0.789,
+   "colour_call_right": 0.964,
+   "index_error_mean": 7.5,
+   "index_error_typical": 6.0,
+   "index_error_average_size": 9.0,
+   "index_error_worst": 32.0,
+   "shape_filter_keeps": {
+    "positive": 0.967,
+    "negative": 0.973
+   }
+  },
+  "validation": {
+   "tiles": 6,
+   "labelled_nuclei": 881,
+   "found_nuclei": 913,
+   "precision": 0.788,
+   "recall": 0.816,
+   "f1": 0.802,
+   "recall_brown": 0.921,
+   "recall_blue": 0.785,
+   "colour_call_right": 0.982,
+   "index_error_mean": 8.7,
+   "index_error_typical": 5.7,
+   "index_error_average_size": 8.9,
+   "index_error_worst": 21.9,
+   "shape_filter_keeps": {
+    "positive": 0.978,
+    "negative": 0.992
+   }
+  }
+ }
+}

@@ -1,0 +1,7469 @@
+{
+ "main": {
+  "slides_scored": 20,
+  "slides_used": 11,
+  "left_out": {
+   "bau-01": "too few cells",
+   "bau-03": "brown mostly outside nuclei",
+   "bau-07": "brown mostly outside nuclei",
+   "bau-19": "brown mostly outside nuclei",
+   "bau-32": "brown mostly outside nuclei",
+   "bau-39": "brown mostly outside nuclei",
+   "bau-46": "brown mostly outside nuclei",
+   "bau-47": "brown mostly outside nuclei",
+   "bau-53": "too few cells"
+  },
+  "nuclei_counted": 247180,
+  "nuclei_found": 541414,
+  "groups_by_whole_slide": [
+   4,
+   7,
+   0
+  ],
+  "index": {
+   "n": 11,
+   "median": 13.22,
+   "middle_half": [
+    3.93,
+    19.98
+   ],
+   "range": [
+    0.19,
+    29.89
+   ],
+   "mean": 13.02
+  },
+  "slides_at_5_or_more": 7,
+  "hottest_minus_whole": {
+   "n": 11,
+   "median": 22.78,
+   "middle_half": [
+    15.57,
+    26.22
+   ],
+   "range": [
+    2.62,
+    41.08
+   ],
+   "mean": 21.23
+  },
+  "hottest_over_whole": {
+   "n": 7,
+   "median": 2.65,
+   "middle_half": [
+    2.18,
+    2.85
+   ],
+   "range": [
+    2.03,
+    3.28
+   ],
+   "mean": 2.57
+  },
+  "even_slide_hottest_minus_whole": {
+   "n": 11,
+   "median": 9.16,
+   "middle_half": [
+    5.8,
+    10.58
+   ],
+   "range": [
+    1.95,
+    11.53
+   ],
+   "mean": 8.21
+  },
+  "luck_inside_the_hottest": {
+   "n": 11,
+   "median": 4.27,
+   "middle_half": [
+    2.71,
+    4.84
+   ],
+   "range": [
+    0.52,
+    6.55
+   ],
+   "mean": 3.93
+  },
+  "with_300_cells": {
+   "slides": 11,
+   "hottest_minus_whole": {
+    "n": 11,
+    "median": 19.15,
+    "middle_half": [
+     10.61,
+     22.86
+    ],
+    "range": [
+     1.47,
+     31.57
+    ],
+    "mean": 17.44
+   },
+   "even_slide": {
+    "n": 11,
+    "median": 4.71,
+    "middle_half": [
+     3.39,
+     5.57
+    ],
+    "range": [
+     0.72,
+     8.06
+    ],
+    "mean": 4.57
+   }
+  },
+  "cells_in_hottest": {
+   "n": 11,
+   "median": 178.0,
+   "middle_half": [
+    116.5,
+    312.0
+   ],
+   "range": [
+    107.0,
+    391.0
+   ],
+   "mean": 218.82
+  },
+  "cells_in_typical_field": {
+   "n": 11,
+   "median": 270.0,
+   "middle_half": [
+    232.5,
+    368.5
+   ],
+   "range": [
+    159.0,
+    425.0
+   ],
+   "mean": 292.45
+  },
+  "hottest_above_luck": 9,
+  "hottest_changes_group": 10,
+  "reader_hotspot_minus_whole": {
+   "n": 11,
+   "median": 16.58,
+   "middle_half": [
+    7.16,
+    18.87
+   ],
+   "range": [
+    1.59,
+    27.63
+   ],
+   "mean": 14.18
+  },
+  "hottest_small_minus_large_field": {
+   "n": 11,
+   "median": 8.36,
+   "middle_half": [
+    5.21,
+    11.73
+   ],
+   "range": [
+    0.91,
+    15.03
+   ],
+   "mean": 8.26
+  },
+  "part_of_the_tissue": {
+   "0.5": {
+    "hottest_change": {
+     "n": 11,
+     "median": -2.8,
+     "middle_half": [
+      -6.21,
+      -1.41
+     ],
+     "range": [
+      -7.14,
+      -0.58
+     ],
+     "mean": -3.53
+    },
+    "average_off_by": {
+     "n": 11,
+     "median": 2.49,
+     "middle_half": [
+      0.88,
+      3.24
+     ],
+     "range": [
+      0.06,
+      6.92
+     ],
+     "mean": 2.39
+    }
+   },
+   "0.25": {
+    "hottest_change": {
+     "n": 11,
+     "median": -4.81,
+     "middle_half": [
+      -8.14,
+      -3.55
+     ],
+     "range": [
+      -10.59,
+      -0.93
+     ],
+     "mean": -5.59
+    },
+    "average_off_by": {
+     "n": 11,
+     "median": 3.38,
+     "middle_half": [
+      1.2,
+      5.09
+     ],
+     "range": [
+      0.19,
+      9.62
+     ],
+     "mean": 3.57
+    }
+   }
+  },
+  "random_fields": {
+   "1": {
+    "slides": 11,
+    "typical_error": {
+     "n": 11,
+     "median": 5.36,
+     "middle_half": [
+      2.47,
+      8.03
+     ],
+     "range": [
+      0.19,
+      10.55
+     ],
+     "mean": 5.28
+    },
+    "offset": {
+     "n": 11,
+     "median": -0.12,
+     "middle_half": [
+      -0.36,
+      0.34
+     ],
+     "range": [
+      -1.29,
+      1.96
+     ],
+     "mean": 0.06
+    },
+    "within_5_points": {
+     "n": 11,
+     "median": 0.46,
+     "middle_half": [
+      0.32,
+      0.95
+     ],
+     "range": [
+      0.23,
+      1.0
+     ],
+     "mean": 0.59
+    },
+    "within_5_points_mixed": {
+     "n": 7,
+     "median": 0.37,
+     "middle_half": [
+      0.27,
+      0.43
+     ],
+     "range": [
+      0.23,
+      0.59
+     ],
+     "mean": 0.37
+    },
+    "range_width": {
+     "n": 11,
+     "median": 27.54,
+     "middle_half": [
+      10.0,
+      34.62
+     ],
+     "range": [
+      1.71,
+      48.76
+     ],
+     "mean": 24.37
+    },
+    "other_group": {
+     "n": 11,
+     "median": 0.29,
+     "middle_half": [
+      0.17,
+      0.37
+     ],
+     "range": [
+      0.0,
+      0.5
+     ],
+     "mean": 0.27
+    }
+   },
+   "3": {
+    "slides": 11,
+    "typical_error": {
+     "n": 11,
+     "median": 3.18,
+     "middle_half": [
+      1.33,
+      4.32
+     ],
+     "range": [
+      0.19,
+      5.62
+     ],
+     "mean": 2.99
+    },
+    "offset": {
+     "n": 11,
+     "median": 0.21,
+     "middle_half": [
+      0.0,
+      1.32
+     ],
+     "range": [
+      -0.33,
+      3.94
+     ],
+     "mean": 0.85
+    },
+    "within_5_points": {
+     "n": 11,
+     "median": 0.75,
+     "middle_half": [
+      0.56,
+      1.0
+     ],
+     "range": [
+      0.46,
+      1.0
+     ],
+     "mean": 0.75
+    },
+    "within_5_points_mixed": {
+     "n": 7,
+     "median": 0.58,
+     "middle_half": [
+      0.51,
+      0.71
+     ],
+     "range": [
+      0.46,
+      0.82
+     ],
+     "mean": 0.61
+    },
+    "range_width": {
+     "n": 11,
+     "median": 15.94,
+     "middle_half": [
+      6.68,
+      21.17
+     ],
+     "range": [
+      0.78,
+      29.14
+     ],
+     "mean": 14.76
+    },
+    "other_group": {
+     "n": 11,
+     "median": 0.11,
+     "middle_half": [
+      0.01,
+      0.3
+     ],
+     "range": [
+      0.0,
+      0.45
+     ],
+     "mean": 0.16
+    }
+   },
+   "4": {
+    "slides": 11,
+    "typical_error": {
+     "n": 11,
+     "median": 2.84,
+     "middle_half": [
+      1.1,
+      3.89
+     ],
+     "range": [
+      0.19,
+      5.03
+     ],
+     "mean": 2.58
+    },
+    "offset": {
+     "n": 11,
+     "median": 0.23,
+     "middle_half": [
+      0.02,
+      1.67
+     ],
+     "range": [
+      -0.42,
+      3.88
+     ],
+     "mean": 0.84
+    },
+    "within_5_points": {
+     "n": 11,
+     "median": 0.78,
+     "middle_half": [
+      0.62,
+      1.0
+     ],
+     "range": [
+      0.5,
+      1.0
+     ],
+     "mean": 0.79
+    },
+    "within_5_points_mixed": {
+     "n": 7,
+     "median": 0.64,
+     "middle_half": [
+      0.57,
+      0.74
+     ],
+     "range": [
+      0.5,
+      0.89
+     ],
+     "mean": 0.67
+    },
+    "range_width": {
+     "n": 11,
+     "median": 14.52,
+     "middle_half": [
+      5.64,
+      18.49
+     ],
+     "range": [
+      0.72,
+      23.85
+     ],
+     "mean": 12.64
+    },
+    "other_group": {
+     "n": 11,
+     "median": 0.09,
+     "middle_half": [
+      0.0,
+      0.25
+     ],
+     "range": [
+      0.0,
+      0.44
+     ],
+     "mean": 0.14
+    }
+   },
+   "5": {
+    "slides": 11,
+    "typical_error": {
+     "n": 11,
+     "median": 2.43,
+     "middle_half": [
+      0.84,
+      3.19
+     ],
+     "range": [
+      0.17,
+      4.82
+     ],
+     "mean": 2.24
+    },
+    "offset": {
+     "n": 11,
+     "median": 0.23,
+     "middle_half": [
+      0.01,
+      1.31
+     ],
+     "range": [
+      -0.46,
+      4.32
+     ],
+     "mean": 0.8
+    },
+    "within_5_points": {
+     "n": 11,
+     "median": 0.89,
+     "middle_half": [
+      0.73,
+      1.0
+     ],
+     "range": [
+      0.53,
+      1.0
+     ],
+     "mean": 0.84
+    },
+    "within_5_points_mixed": {
+     "n": 7,
+     "median": 0.76,
+     "middle_half": [
+      0.68,
+      0.82
+     ],
+     "range": [
+      0.53,
+      0.94
+     ],
+     "mean": 0.75
+    },
+    "range_width": {
+     "n": 11,
+     "median": 12.15,
+     "middle_half": [
+      4.89,
+      15.99
+     ],
+     "range": [
+      0.66,
+      20.85
+     ],
+     "mean": 10.98
+    },
+    "other_group": {
+     "n": 11,
+     "median": 0.07,
+     "middle_half": [
+      0.0,
+      0.19
+     ],
+     "range": [
+      0.0,
+      0.41
+     ],
+     "mean": 0.12
+    }
+   },
+   "10": {
+    "slides": 11,
+    "typical_error": {
+     "n": 11,
+     "median": 1.33,
+     "middle_half": [
+      0.55,
+      2.27
+     ],
+     "range": [
+      0.08,
+      4.28
+     ],
+     "mean": 1.58
+    },
+    "offset": {
+     "n": 11,
+     "median": 0.19,
+     "middle_half": [
+      0.01,
+      1.59
+     ],
+     "range": [
+      -0.38,
+      3.85
+     ],
+     "mean": 0.87
+    },
+    "within_5_points": {
+     "n": 11,
+     "median": 0.99,
+     "middle_half": [
+      0.93,
+      1.0
+     ],
+     "range": [
+      0.65,
+      1.0
+     ],
+     "mean": 0.93
+    },
+    "within_5_points_mixed": {
+     "n": 7,
+     "median": 0.94,
+     "middle_half": [
+      0.85,
+      0.96
+     ],
+     "range": [
+      0.65,
+      0.99
+     ],
+     "mean": 0.89
+    },
+    "range_width": {
+     "n": 11,
+     "median": 7.28,
+     "middle_half": [
+      3.15,
+      9.38
+     ],
+     "range": [
+      0.45,
+      12.26
+     ],
+     "mean": 6.7
+    },
+    "other_group": {
+     "n": 11,
+     "median": 0.01,
+     "middle_half": [
+      0.0,
+      0.07
+     ],
+     "range": [
+      0.0,
+      0.41
+     ],
+     "mean": 0.07
+    }
+   }
+  },
+  "stratified_4": {
+   "typical_error": {
+    "n": 11,
+    "median": 1.01,
+    "middle_half": [
+     0.62,
+     1.25
+    ],
+    "range": [
+     0.13,
+     1.93
+    ],
+    "mean": 0.94
+   },
+   "within_5_points": {
+    "n": 11,
+    "median": 1.0,
+    "middle_half": [
+     1.0,
+     1.0
+    ],
+    "range": [
+     0.96,
+     1.0
+    ],
+    "mean": 1.0
+   },
+   "other_group": {
+    "n": 11,
+    "median": 0.0,
+    "middle_half": [
+     0.0,
+     0.01
+    ],
+    "range": [
+     0.0,
+     0.44
+    ],
+    "mean": 0.04
+   }
+  },
+  "coverage": {
+   "scattered 100": {
+    "n": 11,
+    "median": 0.95,
+    "middle_half": [
+     0.95,
+     0.95
+    ],
+    "range": [
+     0.93,
+     0.98
+    ],
+    "mean": 0.95
+   },
+   "one spot 100": {
+    "n": 11,
+    "median": 0.57,
+    "middle_half": [
+     0.4,
+     0.71
+    ],
+    "range": [
+     0.35,
+     0.96
+    ],
+    "mean": 0.58
+   },
+   "five spots 100": {
+    "n": 11,
+    "median": 0.77,
+    "middle_half": [
+     0.71,
+     0.84
+    ],
+    "range": [
+     0.67,
+     0.97
+    ],
+    "mean": 0.79
+   },
+   "scattered 200": {
+    "n": 11,
+    "median": 0.95,
+    "middle_half": [
+     0.95,
+     0.95
+    ],
+    "range": [
+     0.93,
+     0.96
+    ],
+    "mean": 0.95
+   },
+   "one spot 200": {
+    "n": 11,
+    "median": 0.43,
+    "middle_half": [
+     0.28,
+     0.6
+    ],
+    "range": [
+     0.23,
+     0.88
+    ],
+    "mean": 0.47
+   },
+   "five spots 200": {
+    "n": 11,
+    "median": 0.67,
+    "middle_half": [
+     0.57,
+     0.82
+    ],
+    "range": [
+     0.55,
+     0.92
+    ],
+    "mean": 0.7
+   },
+   "scattered 500": {
+    "n": 11,
+    "median": 0.95,
+    "middle_half": [
+     0.94,
+     0.95
+    ],
+    "range": [
+     0.93,
+     0.96
+    ],
+    "mean": 0.95
+   },
+   "one spot 500": {
+    "n": 11,
+    "median": 0.29,
+    "middle_half": [
+     0.21,
+     0.48
+    ],
+    "range": [
+     0.12,
+     0.87
+    ],
+    "mean": 0.36
+   },
+   "five spots 500": {
+    "n": 11,
+    "median": 0.56,
+    "middle_half": [
+     0.43,
+     0.69
+    ],
+    "range": [
+     0.41,
+     0.89
+    ],
+    "mean": 0.59
+   },
+   "scattered 1000": {
+    "n": 11,
+    "median": 0.96,
+    "middle_half": [
+     0.95,
+     0.96
+    ],
+    "range": [
+     0.94,
+     0.96
+    ],
+    "mean": 0.95
+   },
+   "one spot 1000": {
+    "n": 11,
+    "median": 0.24,
+    "middle_half": [
+     0.2,
+     0.41
+    ],
+    "range": [
+     0.09,
+     0.75
+    ],
+    "mean": 0.31
+   },
+   "five spots 1000": {
+    "n": 11,
+    "median": 0.43,
+    "middle_half": [
+     0.34,
+     0.58
+    ],
+    "range": [
+     0.31,
+     0.89
+    ],
+    "mean": 0.5
+   },
+   "3 fields of 100, fields as evidence": {
+    "n": 11,
+    "median": 0.94,
+    "middle_half": [
+     0.93,
+     0.94
+    ],
+    "range": [
+     0.89,
+     1.0
+    ],
+    "mean": 0.94
+   },
+   "3 fields of 100, cells as evidence": {
+    "n": 11,
+    "median": 0.55,
+    "middle_half": [
+     0.43,
+     0.66
+    ],
+    "range": [
+     0.41,
+     0.95
+    ],
+    "mean": 0.59
+   },
+   "5 fields of 100, fields as evidence": {
+    "n": 11,
+    "median": 0.94,
+    "middle_half": [
+     0.93,
+     0.94
+    ],
+    "range": [
+     0.91,
+     1.0
+    ],
+    "mean": 0.94
+   },
+   "5 fields of 100, cells as evidence": {
+    "n": 11,
+    "median": 0.55,
+    "middle_half": [
+     0.43,
+     0.7
+    ],
+    "range": [
+     0.39,
+     0.89
+    ],
+    "mean": 0.58
+   },
+   "10 fields of 100, fields as evidence": {
+    "n": 11,
+    "median": 0.95,
+    "middle_half": [
+     0.94,
+     0.95
+    ],
+    "range": [
+     0.91,
+     1.0
+    ],
+    "mean": 0.95
+   },
+   "10 fields of 100, cells as evidence": {
+    "n": 11,
+    "median": 0.55,
+    "middle_half": [
+     0.45,
+     0.67
+    ],
+    "range": [
+     0.41,
+     0.91
+    ],
+    "mean": 0.59
+   }
+  },
+  "coverage_at_5_or_more": {
+   "scattered 100": {
+    "n": 7,
+    "median": 0.95,
+    "middle_half": [
+     0.95,
+     0.95
+    ],
+    "range": [
+     0.95,
+     0.96
+    ],
+    "mean": 0.95
+   },
+   "one spot 100": {
+    "n": 7,
+    "median": 0.41,
+    "middle_half": [
+     0.37,
+     0.53
+    ],
+    "range": [
+     0.35,
+     0.6
+    ],
+    "mean": 0.45
+   },
+   "five spots 100": {
+    "n": 7,
+    "median": 0.72,
+    "middle_half": [
+     0.7,
+     0.77
+    ],
+    "range": [
+     0.67,
+     0.77
+    ],
+    "mean": 0.73
+   },
+   "scattered 200": {
+    "n": 7,
+    "median": 0.95,
+    "middle_half": [
+     0.95,
+     0.95
+    ],
+    "range": [
+     0.93,
+     0.96
+    ],
+    "mean": 0.95
+   },
+   "one spot 200": {
+    "n": 7,
+    "median": 0.29,
+    "middle_half": [
+     0.26,
+     0.42
+    ],
+    "range": [
+     0.23,
+     0.53
+    ],
+    "mean": 0.34
+   },
+   "five spots 200": {
+    "n": 7,
+    "median": 0.58,
+    "middle_half": [
+     0.57,
+     0.66
+    ],
+    "range": [
+     0.55,
+     0.71
+    ],
+    "mean": 0.61
+   },
+   "scattered 500": {
+    "n": 7,
+    "median": 0.95,
+    "middle_half": [
+     0.94,
+     0.95
+    ],
+    "range": [
+     0.94,
+     0.96
+    ],
+    "mean": 0.95
+   },
+   "one spot 500": {
+    "n": 7,
+    "median": 0.25,
+    "middle_half": [
+     0.15,
+     0.32
+    ],
+    "range": [
+     0.12,
+     0.44
+    ],
+    "mean": 0.25
+   },
+   "five spots 500": {
+    "n": 7,
+    "median": 0.44,
+    "middle_half": [
+     0.41,
+     0.55
+    ],
+    "range": [
+     0.41,
+     0.59
+    ],
+    "mean": 0.48
+   },
+   "scattered 1000": {
+    "n": 7,
+    "median": 0.96,
+    "middle_half": [
+     0.95,
+     0.96
+    ],
+    "range": [
+     0.95,
+     0.96
+    ],
+    "mean": 0.96
+   },
+   "one spot 1000": {
+    "n": 7,
+    "median": 0.23,
+    "middle_half": [
+     0.2,
+     0.27
+    ],
+    "range": [
+     0.09,
+     0.41
+    ],
+    "mean": 0.24
+   },
+   "five spots 1000": {
+    "n": 7,
+    "median": 0.34,
+    "middle_half": [
+     0.33,
+     0.43
+    ],
+    "range": [
+     0.31,
+     0.51
+    ],
+    "mean": 0.38
+   },
+   "3 fields of 100, fields as evidence": {
+    "n": 7,
+    "median": 0.94,
+    "middle_half": [
+     0.93,
+     0.94
+    ],
+    "range": [
+     0.9,
+     0.94
+    ],
+    "mean": 0.93
+   },
+   "3 fields of 100, cells as evidence": {
+    "n": 7,
+    "median": 0.45,
+    "middle_half": [
+     0.42,
+     0.54
+    ],
+    "range": [
+     0.41,
+     0.58
+    ],
+    "mean": 0.48
+   },
+   "5 fields of 100, fields as evidence": {
+    "n": 7,
+    "median": 0.94,
+    "middle_half": [
+     0.93,
+     0.94
+    ],
+    "range": [
+     0.91,
+     0.95
+    ],
+    "mean": 0.93
+   },
+   "5 fields of 100, cells as evidence": {
+    "n": 7,
+    "median": 0.45,
+    "middle_half": [
+     0.41,
+     0.54
+    ],
+    "range": [
+     0.39,
+     0.57
+    ],
+    "mean": 0.47
+   },
+   "10 fields of 100, fields as evidence": {
+    "n": 7,
+    "median": 0.95,
+    "middle_half": [
+     0.94,
+     0.95
+    ],
+    "range": [
+     0.92,
+     0.96
+    ],
+    "mean": 0.94
+   },
+   "10 fields of 100, cells as evidence": {
+    "n": 7,
+    "median": 0.46,
+    "middle_half": [
+     0.42,
+     0.55
+    ],
+    "range": [
+     0.41,
+     0.6
+    ],
+    "mean": 0.49
+   }
+  },
+  "one_spot_sd": {
+   "100": {
+    "n": 11,
+    "median": 8.63,
+    "middle_half": [
+     3.88,
+     12.5
+    ],
+    "range": [
+     0.51,
+     15.32
+    ],
+    "mean": 8.45
+   },
+   "200": {
+    "n": 11,
+    "median": 7.91,
+    "middle_half": [
+     3.31,
+     11.14
+    ],
+    "range": [
+     0.42,
+     14.42
+    ],
+    "mean": 7.63
+   },
+   "500": {
+    "n": 11,
+    "median": 6.79,
+    "middle_half": [
+     2.83,
+     9.87
+    ],
+    "range": [
+     0.32,
+     12.44
+    ],
+    "mean": 6.53
+   },
+   "1000": {
+    "n": 11,
+    "median": 5.61,
+    "middle_half": [
+     2.43,
+     8.68
+    ],
+    "range": [
+     0.3,
+     10.85
+    ],
+    "mean": 5.6
+   }
+  },
+  "interval_width": {
+   "scattered 100": {
+    "n": 11,
+    "median": 13.22,
+    "middle_half": [
+     8.27,
+     15.48
+    ],
+    "range": [
+     3.7,
+     17.69
+    ],
+    "mean": 12.01
+   },
+   "one spot 100": {
+    "n": 11,
+    "median": 12.81,
+    "middle_half": [
+     7.85,
+     15.64
+    ],
+    "range": [
+     3.7,
+     17.52
+    ],
+    "mean": 11.71
+   },
+   "five spots 100": {
+    "n": 11,
+    "median": 13.22,
+    "middle_half": [
+     8.27,
+     15.64
+    ],
+    "range": [
+     3.7,
+     17.52
+    ],
+    "mean": 11.98
+   },
+   "scattered 200": {
+    "n": 11,
+    "median": 9.34,
+    "middle_half": [
+     5.5,
+     11.0
+    ],
+    "range": [
+     1.88,
+     12.6
+    ],
+    "mean": 8.38
+   },
+   "one spot 200": {
+    "n": 11,
+    "median": 9.11,
+    "middle_half": [
+     5.17,
+     11.23
+    ],
+    "range": [
+     1.88,
+     12.42
+    ],
+    "mean": 8.2
+   },
+   "five spots 200": {
+    "n": 11,
+    "median": 9.48,
+    "middle_half": [
+     5.65,
+     11.15
+    ],
+    "range": [
+     1.88,
+     12.6
+    ],
+    "mean": 8.41
+   },
+   "scattered 500": {
+    "n": 11,
+    "median": 5.94,
+    "middle_half": [
+     3.45,
+     6.97
+    ],
+    "range": [
+     1.09,
+     7.99
+    ],
+    "mean": 5.28
+   },
+   "one spot 500": {
+    "n": 11,
+    "median": 5.9,
+    "middle_half": [
+     3.24,
+     7.08
+    ],
+    "range": [
+     0.76,
+     7.99
+    ],
+    "mean": 5.21
+   },
+   "five spots 500": {
+    "n": 11,
+    "median": 5.98,
+    "middle_half": [
+     3.45,
+     7.05
+    ],
+    "range": [
+     1.09,
+     7.99
+    ],
+    "mean": 5.3
+   },
+   "scattered 1000": {
+    "n": 11,
+    "median": 4.2,
+    "middle_half": [
+     2.42,
+     4.93
+    ],
+    "range": [
+     0.67,
+     5.67
+    ],
+    "mean": 3.72
+   },
+   "one spot 1000": {
+    "n": 11,
+    "median": 4.25,
+    "middle_half": [
+     2.33,
+     5.04
+    ],
+    "range": [
+     0.38,
+     5.56
+    ],
+    "mean": 3.7
+   },
+   "five spots 1000": {
+    "n": 11,
+    "median": 4.24,
+    "middle_half": [
+     2.39,
+     5.01
+    ],
+    "range": [
+     0.55,
+     5.65
+    ],
+    "mean": 3.73
+   },
+   "3 fields of 100, fields as evidence": {
+    "n": 11,
+    "median": 30.39,
+    "middle_half": [
+     10.54,
+     48.15
+    ],
+    "range": [
+     1.26,
+     56.38
+    ],
+    "mean": 30.07
+   },
+   "3 fields of 100, cells as evidence": {
+    "n": 11,
+    "median": 7.62,
+    "middle_half": [
+     4.43,
+     9.19
+    ],
+    "range": [
+     1.26,
+     10.25
+    ],
+    "mean": 6.79
+   },
+   "5 fields of 100, fields as evidence": {
+    "n": 11,
+    "median": 19.35,
+    "middle_half": [
+     7.36,
+     28.98
+    ],
+    "range": [
+     1.12,
+     35.81
+    ],
+    "mean": 19.06
+   },
+   "5 fields of 100, cells as evidence": {
+    "n": 11,
+    "median": 5.98,
+    "middle_half": [
+     3.45,
+     7.09
+    ],
+    "range": [
+     1.09,
+     8.02
+    ],
+    "mean": 5.31
+   },
+   "10 fields of 100, fields as evidence": {
+    "n": 11,
+    "median": 12.0,
+    "middle_half": [
+     4.95,
+     17.39
+    ],
+    "range": [
+     0.73,
+     22.0
+    ],
+    "mean": 11.78
+   },
+   "10 fields of 100, cells as evidence": {
+    "n": 11,
+    "median": 4.26,
+    "middle_half": [
+     2.42,
+     5.04
+    ],
+    "range": [
+     0.67,
+     5.67
+    ],
+    "mean": 3.75
+   }
+  },
+  "design_effect": {
+   "100": {
+    "n": 11,
+    "median": 6.48,
+    "middle_half": [
+     4.2,
+     11.2
+    ],
+    "range": [
+     1.4,
+     12.95
+    ],
+    "mean": 7.12
+   },
+   "200": {
+    "n": 11,
+    "median": 10.91,
+    "middle_half": [
+     6.14,
+     19.06
+    ],
+    "range": [
+     1.88,
+     22.95
+    ],
+    "mean": 11.65
+   },
+   "500": {
+    "n": 11,
+    "median": 20.11,
+    "middle_half": [
+     10.79,
+     31.11
+    ],
+    "range": [
+     2.74,
+     42.7
+    ],
+    "mean": 21.08
+   },
+   "1000": {
+    "n": 11,
+    "median": 31.56,
+    "middle_half": [
+     13.87,
+     43.79
+    ],
+    "range": [
+     4.74,
+     66.78
+    ],
+    "mean": 31.08
+   }
+  },
+  "rank_agreement_whole_and_hottest": 0.945,
+  "nuclei_found_on_all_scored_slides": 896347,
+  "index_in_windows_of_used_slides": {
+   "as_used": 11.2,
+   "raised_dark_limit": 8.8
+  }
+ },
+ "every_nucleus": {
+  "slides_scored": 20,
+  "slides_used": 11,
+  "left_out": {
+   "bau-03": "brown mostly outside nuclei",
+   "bau-07": "brown mostly outside nuclei",
+   "bau-19": "brown mostly outside nuclei",
+   "bau-32": "brown mostly outside nuclei",
+   "bau-39": "brown mostly outside nuclei",
+   "bau-46": "brown mostly outside nuclei",
+   "bau-47": "brown mostly outside nuclei",
+   "bau-53": "brown mostly outside nuclei"
+  },
+  "nuclei_counted": 530411,
+  "nuclei_found": 541414,
+  "groups_by_whole_slide": [
+   4,
+   7,
+   0
+  ],
+  "index": {
+   "n": 11,
+   "median": 7.13,
+   "middle_half": [
+    3.1,
+    10.3
+   ],
+   "range": [
+    0.23,
+    24.37
+   ],
+   "mean": 8.0
+  },
+  "slides_at_5_or_more": 7,
+  "hottest_minus_whole": {
+   "n": 11,
+   "median": 19.85,
+   "middle_half": [
+    11.66,
+    23.41
+   ],
+   "range": [
+    4.37,
+    46.46
+   ],
+   "mean": 19.87
+  },
+  "hottest_over_whole": {
+   "n": 7,
+   "median": 3.44,
+   "middle_half": [
+    3.08,
+    4.19
+   ],
+   "range": [
+    2.24,
+    4.98
+   ],
+   "mean": 3.6
+  },
+  "even_slide_hottest_minus_whole": {
+   "n": 11,
+   "median": 6.59,
+   "middle_half": [
+    4.83,
+    7.81
+   ],
+   "range": [
+    2.12,
+    9.23
+   ],
+   "mean": 6.27
+  },
+  "luck_inside_the_hottest": {
+   "n": 11,
+   "median": 1.64,
+   "middle_half": [
+    1.42,
+    1.75
+   ],
+   "range": [
+    0.72,
+    4.32
+   ],
+   "mean": 1.74
+  },
+  "with_300_cells": {
+   "slides": 11,
+   "hottest_minus_whole": {
+    "n": 11,
+    "median": 19.85,
+    "middle_half": [
+     10.33,
+     23.41
+    ],
+    "range": [
+     3.28,
+     46.46
+    ],
+    "mean": 18.99
+   },
+   "even_slide": {
+    "n": 11,
+    "median": 3.93,
+    "middle_half": [
+     3.07,
+     4.89
+    ],
+    "range": [
+     1.13,
+     6.91
+    ],
+    "mean": 4.05
+   }
+  },
+  "cells_in_hottest": {
+   "n": 11,
+   "median": 436.0,
+   "middle_half": [
+    249.5,
+    520.0
+   ],
+   "range": [
+    152.0,
+    882.0
+   ],
+   "mean": 418.91
+  },
+  "cells_in_typical_field": {
+   "n": 11,
+   "median": 449.0,
+   "middle_half": [
+    357.0,
+    531.5
+   ],
+   "range": [
+    229.0,
+    666.0
+   ],
+   "mean": 445.73
+  },
+  "hottest_above_luck": 10,
+  "hottest_changes_group": 8,
+  "reader_hotspot_minus_whole": {
+   "n": 11,
+   "median": 12.5,
+   "middle_half": [
+    6.46,
+    15.64
+   ],
+   "range": [
+    1.49,
+    24.17
+   ],
+   "mean": 11.86
+  },
+  "hottest_small_minus_large_field": {
+   "n": 11,
+   "median": 10.25,
+   "middle_half": [
+    8.21,
+    12.52
+   ],
+   "range": [
+    2.12,
+    25.68
+   ],
+   "mean": 11.44
+  },
+  "part_of_the_tissue": {
+   "0.5": {
+    "hottest_change": {
+     "n": 11,
+     "median": -2.82,
+     "middle_half": [
+      -4.5,
+      -1.16
+     ],
+     "range": [
+      -8.59,
+      -0.59
+     ],
+     "mean": -3.24
+    },
+    "average_off_by": {
+     "n": 11,
+     "median": 1.18,
+     "middle_half": [
+      0.71,
+      2.38
+     ],
+     "range": [
+      0.11,
+      2.71
+     ],
+     "mean": 1.47
+    }
+   },
+   "0.25": {
+    "hottest_change": {
+     "n": 11,
+     "median": -4.8,
+     "middle_half": [
+      -7.43,
+      -2.69
+     ],
+     "range": [
+      -12.88,
+      -1.11
+     ],
+     "mean": -5.41
+    },
+    "average_off_by": {
+     "n": 11,
+     "median": 1.62,
+     "middle_half": [
+      0.82,
+      3.29
+     ],
+     "range": [
+      0.21,
+      4.1
+     ],
+     "mean": 2.03
+    }
+   }
+  },
+  "random_fields": {
+   "1": {
+    "slides": 11,
+    "typical_error": {
+     "n": 11,
+     "median": 3.45,
+     "middle_half": [
+      2.25,
+      6.28
+     ],
+     "range": [
+      0.23,
+      9.43
+     ],
+     "mean": 4.22
+    },
+    "offset": {
+     "n": 11,
+     "median": -0.42,
+     "middle_half": [
+      -1.27,
+      -0.2
+     ],
+     "range": [
+      -3.3,
+      0.1
+     ],
+     "mean": -0.92
+    },
+    "within_5_points": {
+     "n": 11,
+     "median": 0.73,
+     "middle_half": [
+      0.39,
+      0.96
+     ],
+     "range": [
+      0.2,
+      1.0
+     ],
+     "mean": 0.65
+    },
+    "within_5_points_mixed": {
+     "n": 7,
+     "median": 0.39,
+     "middle_half": [
+      0.33,
+      0.63
+     ],
+     "range": [
+      0.2,
+      0.74
+     ],
+     "mean": 0.47
+    },
+    "range_width": {
+     "n": 11,
+     "median": 18.78,
+     "middle_half": [
+      8.96,
+      25.23
+     ],
+     "range": [
+      1.71,
+      37.27
+     ],
+     "mean": 18.48
+    },
+    "other_group": {
+     "n": 11,
+     "median": 0.29,
+     "middle_half": [
+      0.15,
+      0.51
+     ],
+     "range": [
+      0.0,
+      0.6
+     ],
+     "mean": 0.31
+    }
+   },
+   "3": {
+    "slides": 11,
+    "typical_error": {
+     "n": 11,
+     "median": 2.1,
+     "middle_half": [
+      1.27,
+      3.33
+     ],
+     "range": [
+      0.23,
+      5.09
+     ],
+     "mean": 2.42
+    },
+    "offset": {
+     "n": 11,
+     "median": -0.1,
+     "middle_half": [
+      -0.27,
+      0.04
+     ],
+     "range": [
+      -1.44,
+      0.2
+     ],
+     "mean": -0.21
+    },
+    "within_5_points": {
+     "n": 11,
+     "median": 0.92,
+     "middle_half": [
+      0.69,
+      1.0
+     ],
+     "range": [
+      0.49,
+      1.0
+     ],
+     "mean": 0.82
+    },
+    "within_5_points_mixed": {
+     "n": 7,
+     "median": 0.7,
+     "middle_half": [
+      0.59,
+      0.87
+     ],
+     "range": [
+      0.49,
+      0.95
+     ],
+     "mean": 0.72
+    },
+    "range_width": {
+     "n": 11,
+     "median": 12.01,
+     "middle_half": [
+      5.86,
+      17.36
+     ],
+     "range": [
+      1.33,
+      23.69
+     ],
+     "mean": 12.08
+    },
+    "other_group": {
+     "n": 11,
+     "median": 0.13,
+     "middle_half": [
+      0.06,
+      0.23
+     ],
+     "range": [
+      0.0,
+      0.34
+     ],
+     "mean": 0.16
+    }
+   },
+   "4": {
+    "slides": 11,
+    "typical_error": {
+     "n": 11,
+     "median": 1.73,
+     "middle_half": [
+      0.99,
+      3.07
+     ],
+     "range": [
+      0.23,
+      4.59
+     ],
+     "mean": 2.16
+    },
+    "offset": {
+     "n": 11,
+     "median": -0.01,
+     "middle_half": [
+      -0.2,
+      0.12
+     ],
+     "range": [
+      -1.35,
+      0.61
+     ],
+     "mean": -0.08
+    },
+    "within_5_points": {
+     "n": 11,
+     "median": 0.95,
+     "middle_half": [
+      0.74,
+      1.0
+     ],
+     "range": [
+      0.54,
+      1.0
+     ],
+     "mean": 0.85
+    },
+    "within_5_points_mixed": {
+     "n": 7,
+     "median": 0.78,
+     "middle_half": [
+      0.65,
+      0.91
+     ],
+     "range": [
+      0.54,
+      0.97
+     ],
+     "mean": 0.77
+    },
+    "range_width": {
+     "n": 11,
+     "median": 9.79,
+     "middle_half": [
+      5.01,
+      16.13
+     ],
+     "range": [
+      1.13,
+      21.18
+     ],
+     "mean": 10.65
+    },
+    "other_group": {
+     "n": 11,
+     "median": 0.13,
+     "middle_half": [
+      0.04,
+      0.18
+     ],
+     "range": [
+      0.0,
+      0.3
+     ],
+     "mean": 0.13
+    }
+   },
+   "5": {
+    "slides": 11,
+    "typical_error": {
+     "n": 11,
+     "median": 1.6,
+     "middle_half": [
+      0.84,
+      2.83
+     ],
+     "range": [
+      0.22,
+      3.84
+     ],
+     "mean": 1.87
+    },
+    "offset": {
+     "n": 11,
+     "median": 0.0,
+     "middle_half": [
+      -0.19,
+      0.14
+     ],
+     "range": [
+      -0.52,
+      0.67
+     ],
+     "mean": -0.0
+    },
+    "within_5_points": {
+     "n": 11,
+     "median": 0.96,
+     "middle_half": [
+      0.81,
+      1.0
+     ],
+     "range": [
+      0.63,
+      1.0
+     ],
+     "mean": 0.89
+    },
+    "within_5_points_mixed": {
+     "n": 7,
+     "median": 0.84,
+     "middle_half": [
+      0.72,
+      0.94
+     ],
+     "range": [
+      0.63,
+      0.99
+     ],
+     "mean": 0.82
+    },
+    "range_width": {
+     "n": 11,
+     "median": 9.12,
+     "middle_half": [
+      4.48,
+      14.5
+     ],
+     "range": [
+      1.18,
+      19.19
+     ],
+     "mean": 9.73
+    },
+    "other_group": {
+     "n": 11,
+     "median": 0.09,
+     "middle_half": [
+      0.03,
+      0.14
+     ],
+     "range": [
+      0.0,
+      0.26
+     ],
+     "mean": 0.1
+    }
+   },
+   "10": {
+    "slides": 11,
+    "typical_error": {
+     "n": 11,
+     "median": 1.04,
+     "middle_half": [
+      0.5,
+      1.62
+     ],
+     "range": [
+      0.16,
+      2.44
+     ],
+     "mean": 1.14
+    },
+    "offset": {
+     "n": 11,
+     "median": 0.09,
+     "middle_half": [
+      -0.01,
+      0.17
+     ],
+     "range": [
+      -0.16,
+      0.64
+     ],
+     "mean": 0.12
+    },
+    "within_5_points": {
+     "n": 11,
+     "median": 1.0,
+     "middle_half": [
+      0.96,
+      1.0
+     ],
+     "range": [
+      0.86,
+      1.0
+     ],
+     "mean": 0.97
+    },
+    "within_5_points_mixed": {
+     "n": 7,
+     "median": 0.97,
+     "middle_half": [
+      0.92,
+      0.99
+     ],
+     "range": [
+      0.86,
+      1.0
+     ],
+     "mean": 0.95
+    },
+    "range_width": {
+     "n": 11,
+     "median": 5.42,
+     "middle_half": [
+      2.9,
+      9.19
+     ],
+     "range": [
+      0.81,
+      12.99
+     ],
+     "mean": 6.38
+    },
+    "other_group": {
+     "n": 11,
+     "median": 0.01,
+     "middle_half": [
+      0.0,
+      0.05
+     ],
+     "range": [
+      0.0,
+      0.14
+     ],
+     "mean": 0.04
+    }
+   }
+  },
+  "stratified_4": {
+   "typical_error": {
+    "n": 11,
+    "median": 1.18,
+    "middle_half": [
+     0.56,
+     1.3
+    ],
+    "range": [
+     0.15,
+     3.68
+    ],
+    "mean": 1.29
+   },
+   "within_5_points": {
+    "n": 11,
+    "median": 1.0,
+    "middle_half": [
+     1.0,
+     1.0
+    ],
+    "range": [
+     0.89,
+     1.0
+    ],
+    "mean": 0.98
+   },
+   "other_group": {
+    "n": 11,
+    "median": 0.0,
+    "middle_half": [
+     0.0,
+     0.0
+    ],
+    "range": [
+     0.0,
+     0.24
+    ],
+    "mean": 0.04
+   }
+  },
+  "coverage": {
+   "scattered 100": {
+    "n": 11,
+    "median": 0.96,
+    "middle_half": [
+     0.95,
+     0.96
+    ],
+    "range": [
+     0.94,
+     0.97
+    ],
+    "mean": 0.96
+   },
+   "one spot 100": {
+    "n": 11,
+    "median": 0.6,
+    "middle_half": [
+     0.43,
+     0.85
+    ],
+    "range": [
+     0.22,
+     0.96
+    ],
+    "mean": 0.61
+   },
+   "five spots 100": {
+    "n": 11,
+    "median": 0.81,
+    "middle_half": [
+     0.7,
+     0.9
+    ],
+    "range": [
+     0.6,
+     0.96
+    ],
+    "mean": 0.79
+   },
+   "scattered 200": {
+    "n": 11,
+    "median": 0.95,
+    "middle_half": [
+     0.95,
+     0.96
+    ],
+    "range": [
+     0.92,
+     0.97
+    ],
+    "mean": 0.95
+   },
+   "one spot 200": {
+    "n": 11,
+    "median": 0.44,
+    "middle_half": [
+     0.32,
+     0.62
+    ],
+    "range": [
+     0.21,
+     0.91
+    ],
+    "mean": 0.49
+   },
+   "five spots 200": {
+    "n": 11,
+    "median": 0.68,
+    "middle_half": [
+     0.58,
+     0.8
+    ],
+    "range": [
+     0.5,
+     0.9
+    ],
+    "mean": 0.69
+   },
+   "scattered 500": {
+    "n": 11,
+    "median": 0.95,
+    "middle_half": [
+     0.94,
+     0.95
+    ],
+    "range": [
+     0.93,
+     0.96
+    ],
+    "mean": 0.95
+   },
+   "one spot 500": {
+    "n": 11,
+    "median": 0.29,
+    "middle_half": [
+     0.23,
+     0.45
+    ],
+    "range": [
+     0.12,
+     0.9
+    ],
+    "mean": 0.36
+   },
+   "five spots 500": {
+    "n": 11,
+    "median": 0.54,
+    "middle_half": [
+     0.46,
+     0.67
+    ],
+    "range": [
+     0.36,
+     0.91
+    ],
+    "mean": 0.58
+   },
+   "scattered 1000": {
+    "n": 11,
+    "median": 0.95,
+    "middle_half": [
+     0.95,
+     0.96
+    ],
+    "range": [
+     0.94,
+     0.98
+    ],
+    "mean": 0.96
+   },
+   "one spot 1000": {
+    "n": 11,
+    "median": 0.21,
+    "middle_half": [
+     0.17,
+     0.36
+    ],
+    "range": [
+     0.1,
+     0.86
+    ],
+    "mean": 0.29
+   },
+   "five spots 1000": {
+    "n": 11,
+    "median": 0.45,
+    "middle_half": [
+     0.35,
+     0.57
+    ],
+    "range": [
+     0.29,
+     0.87
+    ],
+    "mean": 0.49
+   },
+   "3 fields of 100, fields as evidence": {
+    "n": 11,
+    "median": 0.89,
+    "middle_half": [
+     0.88,
+     0.93
+    ],
+    "range": [
+     0.83,
+     1.0
+    ],
+    "mean": 0.9
+   },
+   "3 fields of 100, cells as evidence": {
+    "n": 11,
+    "median": 0.53,
+    "middle_half": [
+     0.46,
+     0.69
+    ],
+    "range": [
+     0.34,
+     0.92
+    ],
+    "mean": 0.58
+   },
+   "5 fields of 100, fields as evidence": {
+    "n": 11,
+    "median": 0.91,
+    "middle_half": [
+     0.89,
+     0.94
+    ],
+    "range": [
+     0.83,
+     1.0
+    ],
+    "mean": 0.91
+   },
+   "5 fields of 100, cells as evidence": {
+    "n": 11,
+    "median": 0.56,
+    "middle_half": [
+     0.44,
+     0.66
+    ],
+    "range": [
+     0.37,
+     0.91
+    ],
+    "mean": 0.57
+   },
+   "10 fields of 100, fields as evidence": {
+    "n": 11,
+    "median": 0.93,
+    "middle_half": [
+     0.92,
+     0.94
+    ],
+    "range": [
+     0.88,
+     1.0
+    ],
+    "mean": 0.93
+   },
+   "10 fields of 100, cells as evidence": {
+    "n": 11,
+    "median": 0.53,
+    "middle_half": [
+     0.46,
+     0.68
+    ],
+    "range": [
+     0.38,
+     0.88
+    ],
+    "mean": 0.58
+   }
+  },
+  "coverage_at_5_or_more": {
+   "scattered 100": {
+    "n": 7,
+    "median": 0.95,
+    "middle_half": [
+     0.94,
+     0.95
+    ],
+    "range": [
+     0.94,
+     0.96
+    ],
+    "mean": 0.95
+   },
+   "one spot 100": {
+    "n": 7,
+    "median": 0.48,
+    "middle_half": [
+     0.35,
+     0.55
+    ],
+    "range": [
+     0.22,
+     0.66
+    ],
+    "mean": 0.45
+   },
+   "five spots 100": {
+    "n": 7,
+    "median": 0.75,
+    "middle_half": [
+     0.64,
+     0.78
+    ],
+    "range": [
+     0.6,
+     0.83
+    ],
+    "mean": 0.72
+   },
+   "scattered 200": {
+    "n": 7,
+    "median": 0.96,
+    "middle_half": [
+     0.95,
+     0.96
+    ],
+    "range": [
+     0.94,
+     0.97
+    ],
+    "mean": 0.96
+   },
+   "one spot 200": {
+    "n": 7,
+    "median": 0.39,
+    "middle_half": [
+     0.27,
+     0.48
+    ],
+    "range": [
+     0.21,
+     0.56
+    ],
+    "mean": 0.38
+   },
+   "five spots 200": {
+    "n": 7,
+    "median": 0.65,
+    "middle_half": [
+     0.51,
+     0.67
+    ],
+    "range": [
+     0.5,
+     0.74
+    ],
+    "mean": 0.61
+   },
+   "scattered 500": {
+    "n": 7,
+    "median": 0.95,
+    "middle_half": [
+     0.94,
+     0.95
+    ],
+    "range": [
+     0.93,
+     0.96
+    ],
+    "mean": 0.95
+   },
+   "one spot 500": {
+    "n": 7,
+    "median": 0.28,
+    "middle_half": [
+     0.2,
+     0.3
+    ],
+    "range": [
+     0.12,
+     0.37
+    ],
+    "mean": 0.25
+   },
+   "five spots 500": {
+    "n": 7,
+    "median": 0.52,
+    "middle_half": [
+     0.4,
+     0.53
+    ],
+    "range": [
+     0.36,
+     0.61
+    ],
+    "mean": 0.48
+   },
+   "scattered 1000": {
+    "n": 7,
+    "median": 0.95,
+    "middle_half": [
+     0.95,
+     0.95
+    ],
+    "range": [
+     0.94,
+     0.96
+    ],
+    "mean": 0.95
+   },
+   "one spot 1000": {
+    "n": 7,
+    "median": 0.19,
+    "middle_half": [
+     0.17,
+     0.21
+    ],
+    "range": [
+     0.1,
+     0.33
+    ],
+    "mean": 0.2
+   },
+   "five spots 1000": {
+    "n": 7,
+    "median": 0.4,
+    "middle_half": [
+     0.3,
+     0.43
+    ],
+    "range": [
+     0.29,
+     0.54
+    ],
+    "mean": 0.39
+   },
+   "3 fields of 100, fields as evidence": {
+    "n": 7,
+    "median": 0.89,
+    "middle_half": [
+     0.88,
+     0.92
+    ],
+    "range": [
+     0.83,
+     0.95
+    ],
+    "mean": 0.89
+   },
+   "3 fields of 100, cells as evidence": {
+    "n": 7,
+    "median": 0.51,
+    "middle_half": [
+     0.4,
+     0.53
+    ],
+    "range": [
+     0.34,
+     0.6
+    ],
+    "mean": 0.47
+   },
+   "5 fields of 100, fields as evidence": {
+    "n": 7,
+    "median": 0.9,
+    "middle_half": [
+     0.89,
+     0.93
+    ],
+    "range": [
+     0.83,
+     0.95
+    ],
+    "mean": 0.9
+   },
+   "5 fields of 100, cells as evidence": {
+    "n": 7,
+    "median": 0.49,
+    "middle_half": [
+     0.38,
+     0.53
+    ],
+    "range": [
+     0.37,
+     0.59
+    ],
+    "mean": 0.47
+   },
+   "10 fields of 100, fields as evidence": {
+    "n": 7,
+    "median": 0.93,
+    "middle_half": [
+     0.91,
+     0.94
+    ],
+    "range": [
+     0.88,
+     0.95
+    ],
+    "mean": 0.92
+   },
+   "10 fields of 100, cells as evidence": {
+    "n": 7,
+    "median": 0.51,
+    "middle_half": [
+     0.39,
+     0.53
+    ],
+    "range": [
+     0.38,
+     0.61
+    ],
+    "mean": 0.48
+   }
+  },
+  "one_spot_sd": {
+   "100": {
+    "n": 11,
+    "median": 6.73,
+    "middle_half": [
+     3.85,
+     10.32
+    ],
+    "range": [
+     0.75,
+     13.42
+    ],
+    "mean": 7.12
+   },
+   "200": {
+    "n": 11,
+    "median": 6.18,
+    "middle_half": [
+     3.14,
+     9.45
+    ],
+    "range": [
+     0.66,
+     11.74
+    ],
+    "mean": 6.27
+   },
+   "500": {
+    "n": 11,
+    "median": 5.27,
+    "middle_half": [
+     2.65,
+     8.32
+    ],
+    "range": [
+     0.64,
+     11.01
+    ],
+    "mean": 5.57
+   },
+   "1000": {
+    "n": 11,
+    "median": 4.65,
+    "middle_half": [
+     2.49,
+     7.25
+    ],
+    "range": [
+     0.55,
+     9.79
+    ],
+    "mean": 4.97
+   }
+  },
+  "interval_width": {
+   "scattered 100": {
+    "n": 11,
+    "median": 10.32,
+    "middle_half": [
+     7.36,
+     11.9
+    ],
+    "range": [
+     3.7,
+     16.54
+    ],
+    "mean": 10.01
+   },
+   "one spot 100": {
+    "n": 11,
+    "median": 8.27,
+    "middle_half": [
+     6.45,
+     10.61
+    ],
+    "range": [
+     3.7,
+     16.31
+    ],
+    "mean": 8.9
+   },
+   "five spots 100": {
+    "n": 11,
+    "median": 9.7,
+    "middle_half": [
+     6.94,
+     11.9
+    ],
+    "range": [
+     3.7,
+     16.54
+    ],
+    "mean": 9.73
+   },
+   "scattered 200": {
+    "n": 11,
+    "median": 7.19,
+    "middle_half": [
+     5.0,
+     8.45
+    ],
+    "range": [
+     1.88,
+     11.85
+    ],
+    "mean": 6.92
+   },
+   "one spot 200": {
+    "n": 11,
+    "median": 6.22,
+    "middle_half": [
+     4.65,
+     7.56
+    ],
+    "range": [
+     1.88,
+     11.68
+    ],
+    "mean": 6.32
+   },
+   "five spots 200": {
+    "n": 11,
+    "median": 6.96,
+    "middle_half": [
+     5.0,
+     8.27
+    ],
+    "range": [
+     1.88,
+     11.77
+    ],
+    "mean": 6.84
+   },
+   "scattered 500": {
+    "n": 11,
+    "median": 4.56,
+    "middle_half": [
+     3.1,
+     5.33
+    ],
+    "range": [
+     1.09,
+     7.49
+    ],
+    "mean": 4.34
+   },
+   "one spot 500": {
+    "n": 11,
+    "median": 3.94,
+    "middle_half": [
+     2.82,
+     5.03
+    ],
+    "range": [
+     0.76,
+     7.51
+    ],
+    "mean": 4.02
+   },
+   "five spots 500": {
+    "n": 11,
+    "median": 4.45,
+    "middle_half": [
+     3.06,
+     5.3
+    ],
+    "range": [
+     1.09,
+     7.51
+    ],
+    "mean": 4.3
+   },
+   "scattered 1000": {
+    "n": 11,
+    "median": 3.19,
+    "middle_half": [
+     2.18,
+     3.75
+    ],
+    "range": [
+     0.67,
+     5.32
+    ],
+    "mean": 3.05
+   },
+   "one spot 1000": {
+    "n": 11,
+    "median": 2.9,
+    "middle_half": [
+     1.94,
+     3.54
+    ],
+    "range": [
+     0.38,
+     5.3
+    ],
+    "mean": 2.87
+   },
+   "five spots 1000": {
+    "n": 11,
+    "median": 3.23,
+    "middle_half": [
+     2.13,
+     3.76
+    ],
+    "range": [
+     0.55,
+     5.3
+    ],
+    "mean": 3.03
+   },
+   "3 fields of 100, fields as evidence": {
+    "n": 11,
+    "median": 20.82,
+    "middle_half": [
+     9.78,
+     28.18
+    ],
+    "range": [
+     1.26,
+     44.77
+    ],
+    "mean": 20.63
+   },
+   "3 fields of 100, cells as evidence": {
+    "n": 11,
+    "median": 5.59,
+    "middle_half": [
+     3.91,
+     6.8
+    ],
+    "range": [
+     1.26,
+     9.63
+    ],
+    "mean": 5.5
+   },
+   "5 fields of 100, fields as evidence": {
+    "n": 11,
+    "median": 13.42,
+    "middle_half": [
+     6.65,
+     20.15
+    ],
+    "range": [
+     0.76,
+     27.03
+    ],
+    "mean": 13.99
+   },
+   "5 fields of 100, cells as evidence": {
+    "n": 11,
+    "median": 4.45,
+    "middle_half": [
+     3.0,
+     5.29
+    ],
+    "range": [
+     1.09,
+     7.47
+    ],
+    "mean": 4.29
+   },
+   "10 fields of 100, fields as evidence": {
+    "n": 11,
+    "median": 8.6,
+    "middle_half": [
+     4.75,
+     14.09
+    ],
+    "range": [
+     0.73,
+     18.28
+    ],
+    "mean": 9.41
+   },
+   "10 fields of 100, cells as evidence": {
+    "n": 11,
+    "median": 3.17,
+    "middle_half": [
+     2.15,
+     3.79
+    ],
+    "range": [
+     0.67,
+     5.3
+    ],
+    "mean": 3.05
+   }
+  },
+  "design_effect": {
+   "100": {
+    "n": 11,
+    "median": 7.3,
+    "middle_half": [
+     4.96,
+     9.52
+    ],
+    "range": [
+     2.4,
+     17.45
+    ],
+    "mean": 7.84
+   },
+   "200": {
+    "n": 11,
+    "median": 11.91,
+    "middle_half": [
+     6.09,
+     16.88
+    ],
+    "range": [
+     3.4,
+     26.73
+    ],
+    "mean": 12.23
+   },
+   "500": {
+    "n": 11,
+    "median": 22.41,
+    "middle_half": [
+     12.32,
+     32.09
+    ],
+    "range": [
+     5.77,
+     58.79
+    ],
+    "mean": 24.25
+   },
+   "1000": {
+    "n": 11,
+    "median": 34.83,
+    "middle_half": [
+     16.73,
+     51.06
+    ],
+    "range": [
+     9.55,
+     92.85
+    ],
+    "mean": 38.42
+   }
+  },
+  "rank_agreement_whole_and_hottest": 0.964
+ },
+ "stricter_brown": {
+  "slides_scored": 20,
+  "slides_used": 11,
+  "left_out": {
+   "bau-01": "too few cells",
+   "bau-03": "brown mostly outside nuclei",
+   "bau-07": "brown mostly outside nuclei",
+   "bau-19": "brown mostly outside nuclei",
+   "bau-32": "brown mostly outside nuclei",
+   "bau-39": "brown mostly outside nuclei",
+   "bau-46": "brown mostly outside nuclei",
+   "bau-47": "brown mostly outside nuclei",
+   "bau-53": "too few cells"
+  },
+  "nuclei_counted": 247180,
+  "nuclei_found": 541414,
+  "groups_by_whole_slide": [
+   4,
+   7,
+   0
+  ],
+  "index": {
+   "n": 11,
+   "median": 10.16,
+   "middle_half": [
+    3.03,
+    16.39
+   ],
+   "range": [
+    0.13,
+    26.15
+   ],
+   "mean": 10.86
+  },
+  "slides_at_5_or_more": 7,
+  "hottest_minus_whole": {
+   "n": 11,
+   "median": 20.62,
+   "middle_half": [
+    13.84,
+    24.64
+   ],
+   "range": [
+    2.68,
+    35.71
+   ],
+   "mean": 19.15
+  },
+  "hottest_over_whole": {
+   "n": 7,
+   "median": 2.77,
+   "middle_half": [
+    2.26,
+    3.15
+   ],
+   "range": [
+    2.01,
+    3.26
+   ],
+   "mean": 2.7
+  },
+  "even_slide_hottest_minus_whole": {
+   "n": 11,
+   "median": 8.21,
+   "middle_half": [
+    5.14,
+    10.24
+   ],
+   "range": [
+    1.76,
+    11.02
+   ],
+   "mean": 7.64
+  },
+  "luck_inside_the_hottest": {
+   "n": 11,
+   "median": 4.17,
+   "middle_half": [
+    2.13,
+    5.19
+   ],
+   "range": [
+    0.91,
+    6.49
+   ],
+   "mean": 3.74
+  },
+  "with_300_cells": {
+   "slides": 11,
+   "hottest_minus_whole": {
+    "n": 11,
+    "median": 18.2,
+    "middle_half": [
+     10.4,
+     21.39
+    ],
+    "range": [
+     0.83,
+     27.65
+    ],
+    "mean": 16.02
+   },
+   "even_slide": {
+    "n": 11,
+    "median": 4.42,
+    "middle_half": [
+     3.0,
+     5.16
+    ],
+    "range": [
+     0.64,
+     7.57
+    ],
+    "mean": 4.2
+   }
+  },
+  "cells_in_hottest": {
+   "n": 11,
+   "median": 231.0,
+   "middle_half": [
+    131.0,
+    357.5
+   ],
+   "range": [
+    110.0,
+    417.0
+   ],
+   "mean": 241.45
+  },
+  "cells_in_typical_field": {
+   "n": 11,
+   "median": 270.0,
+   "middle_half": [
+    232.5,
+    368.5
+   ],
+   "range": [
+    159.0,
+    425.0
+   ],
+   "mean": 292.45
+  },
+  "hottest_above_luck": 10,
+  "hottest_changes_group": 8,
+  "reader_hotspot_minus_whole": {
+   "n": 11,
+   "median": 14.74,
+   "middle_half": [
+    6.58,
+    18.26
+   ],
+   "range": [
+    1.49,
+    25.57
+   ],
+   "mean": 13.08
+  },
+  "hottest_small_minus_large_field": {
+   "n": 11,
+   "median": 8.13,
+   "middle_half": [
+    5.9,
+    10.12
+   ],
+   "range": [
+    0.98,
+    12.19
+   ],
+   "mean": 7.45
+  },
+  "part_of_the_tissue": {
+   "0.5": {
+    "hottest_change": {
+     "n": 11,
+     "median": -3.28,
+     "middle_half": [
+      -5.53,
+      -1.57
+     ],
+     "range": [
+      -6.56,
+      -0.59
+     ],
+     "mean": -3.41
+    },
+    "average_off_by": {
+     "n": 11,
+     "median": 2.19,
+     "middle_half": [
+      0.87,
+      2.75
+     ],
+     "range": [
+      0.04,
+      6.76
+     ],
+     "mean": 2.2
+    }
+   },
+   "0.25": {
+    "hottest_change": {
+     "n": 11,
+     "median": -5.8,
+     "middle_half": [
+      -7.14,
+      -3.9
+     ],
+     "range": [
+      -7.91,
+      -1.13
+     ],
+     "mean": -5.26
+    },
+    "average_off_by": {
+     "n": 11,
+     "median": 2.66,
+     "middle_half": [
+      1.29,
+      4.13
+     ],
+     "range": [
+      0.13,
+      9.35
+     ],
+     "mean": 3.17
+    }
+   }
+  },
+  "random_fields": {
+   "1": {
+    "slides": 11,
+    "typical_error": {
+     "n": 11,
+     "median": 4.36,
+     "middle_half": [
+      2.04,
+      6.47
+     ],
+     "range": [
+      0.13,
+      9.29
+     ],
+     "mean": 4.51
+    },
+    "offset": {
+     "n": 11,
+     "median": -0.05,
+     "middle_half": [
+      -0.28,
+      0.3
+     ],
+     "range": [
+      -1.0,
+      1.89
+     ],
+     "mean": 0.09
+    },
+    "within_5_points": {
+     "n": 11,
+     "median": 0.57,
+     "middle_half": [
+      0.4,
+      0.97
+     ],
+     "range": [
+      0.26,
+      1.0
+     ],
+     "mean": 0.63
+    },
+    "within_5_points_mixed": {
+     "n": 7,
+     "median": 0.42,
+     "middle_half": [
+      0.34,
+      0.52
+     ],
+     "range": [
+      0.26,
+      0.62
+     ],
+     "mean": 0.43
+    },
+    "range_width": {
+     "n": 11,
+     "median": 22.69,
+     "middle_half": [
+      8.18,
+      30.81
+     ],
+     "range": [
+      1.63,
+      44.14
+     ],
+     "mean": 21.66
+    },
+    "other_group": {
+     "n": 11,
+     "median": 0.25,
+     "middle_half": [
+      0.12,
+      0.33
+     ],
+     "range": [
+      0.0,
+      0.38
+     ],
+     "mean": 0.22
+    }
+   },
+   "3": {
+    "slides": 11,
+    "typical_error": {
+     "n": 11,
+     "median": 2.66,
+     "middle_half": [
+      1.22,
+      3.46
+     ],
+     "range": [
+      0.13,
+      5.3
+     ],
+     "mean": 2.61
+    },
+    "offset": {
+     "n": 11,
+     "median": 0.2,
+     "middle_half": [
+      -0.01,
+      1.03
+     ],
+     "range": [
+      -0.29,
+      3.7
+     ],
+     "mean": 0.74
+    },
+    "within_5_points": {
+     "n": 11,
+     "median": 0.83,
+     "middle_half": [
+      0.66,
+      1.0
+     ],
+     "range": [
+      0.48,
+      1.0
+     ],
+     "mean": 0.79
+    },
+    "within_5_points_mixed": {
+     "n": 7,
+     "median": 0.67,
+     "middle_half": [
+      0.57,
+      0.76
+     ],
+     "range": [
+      0.48,
+      0.84
+     ],
+     "mean": 0.67
+    },
+    "range_width": {
+     "n": 11,
+     "median": 14.5,
+     "middle_half": [
+      5.67,
+      18.94
+     ],
+     "range": [
+      0.69,
+      25.25
+     ],
+     "mean": 13.04
+    },
+    "other_group": {
+     "n": 11,
+     "median": 0.06,
+     "middle_half": [
+      0.04,
+      0.13
+     ],
+     "range": [
+      0.0,
+      0.23
+     ],
+     "mean": 0.09
+    }
+   },
+   "4": {
+    "slides": 11,
+    "typical_error": {
+     "n": 11,
+     "median": 2.35,
+     "middle_half": [
+      1.02,
+      3.21
+     ],
+     "range": [
+      0.13,
+      4.87
+     ],
+     "mean": 2.28
+    },
+    "offset": {
+     "n": 11,
+     "median": 0.22,
+     "middle_half": [
+      0.01,
+      1.29
+     ],
+     "range": [
+      -0.34,
+      3.67
+     ],
+     "mean": 0.73
+    },
+    "within_5_points": {
+     "n": 11,
+     "median": 0.85,
+     "middle_half": [
+      0.73,
+      1.0
+     ],
+     "range": [
+      0.51,
+      1.0
+     ],
+     "mean": 0.83
+    },
+    "within_5_points_mixed": {
+     "n": 7,
+     "median": 0.74,
+     "middle_half": [
+      0.68,
+      0.8
+     ],
+     "range": [
+      0.51,
+      0.91
+     ],
+     "mean": 0.73
+    },
+    "range_width": {
+     "n": 11,
+     "median": 12.41,
+     "middle_half": [
+      4.96,
+      16.18
+     ],
+     "range": [
+      0.57,
+      20.77
+     ],
+     "mean": 11.2
+    },
+    "other_group": {
+     "n": 11,
+     "median": 0.03,
+     "middle_half": [
+      0.01,
+      0.08
+     ],
+     "range": [
+      0.0,
+      0.17
+     ],
+     "mean": 0.05
+    }
+   },
+   "5": {
+    "slides": 11,
+    "typical_error": {
+     "n": 11,
+     "median": 1.97,
+     "middle_half": [
+      0.78,
+      2.79
+     ],
+     "range": [
+      0.13,
+      4.51
+     ],
+     "mean": 1.98
+    },
+    "offset": {
+     "n": 11,
+     "median": 0.2,
+     "middle_half": [
+      0.0,
+      0.96
+     ],
+     "range": [
+      -0.44,
+      4.11
+     ],
+     "mean": 0.68
+    },
+    "within_5_points": {
+     "n": 11,
+     "median": 0.93,
+     "middle_half": [
+      0.8,
+      1.0
+     ],
+     "range": [
+      0.55,
+      1.0
+     ],
+     "mean": 0.87
+    },
+    "within_5_points_mixed": {
+     "n": 7,
+     "median": 0.81,
+     "middle_half": [
+      0.76,
+      0.89
+     ],
+     "range": [
+      0.55,
+      0.94
+     ],
+     "mean": 0.8
+    },
+    "range_width": {
+     "n": 11,
+     "median": 10.5,
+     "middle_half": [
+      4.18,
+      14.18
+     ],
+     "range": [
+      0.49,
+      17.81
+     ],
+     "mean": 9.64
+    },
+    "other_group": {
+     "n": 11,
+     "median": 0.02,
+     "middle_half": [
+      0.01,
+      0.04
+     ],
+     "range": [
+      0.0,
+      0.15
+     ],
+     "mean": 0.04
+    }
+   },
+   "10": {
+    "slides": 11,
+    "typical_error": {
+     "n": 11,
+     "median": 1.25,
+     "middle_half": [
+      0.49,
+      1.86
+     ],
+     "range": [
+      0.07,
+      3.99
+     ],
+     "mean": 1.4
+    },
+    "offset": {
+     "n": 11,
+     "median": 0.16,
+     "middle_half": [
+      0.0,
+      1.24
+     ],
+     "range": [
+      -0.36,
+      3.69
+     ],
+     "mean": 0.75
+    },
+    "within_5_points": {
+     "n": 11,
+     "median": 0.99,
+     "middle_half": [
+      0.96,
+      1.0
+     ],
+     "range": [
+      0.69,
+      1.0
+     ],
+     "mean": 0.95
+    },
+    "within_5_points_mixed": {
+     "n": 7,
+     "median": 0.97,
+     "middle_half": [
+      0.92,
+      0.98
+     ],
+     "range": [
+      0.69,
+      0.99
+     ],
+     "mean": 0.92
+    },
+    "range_width": {
+     "n": 11,
+     "median": 6.99,
+     "middle_half": [
+      2.78,
+      7.97
+     ],
+     "range": [
+      0.34,
+      10.71
+     ],
+     "mean": 5.92
+    },
+    "other_group": {
+     "n": 11,
+     "median": 0.0,
+     "middle_half": [
+      0.0,
+      0.0
+     ],
+     "range": [
+      0.0,
+      0.05
+     ],
+     "mean": 0.0
+    }
+   }
+  },
+  "stratified_4": {
+   "typical_error": {
+    "n": 11,
+    "median": 0.86,
+    "middle_half": [
+     0.62,
+     1.02
+    ],
+    "range": [
+     0.13,
+     1.74
+    ],
+    "mean": 0.84
+   },
+   "within_5_points": {
+    "n": 11,
+    "median": 1.0,
+    "middle_half": [
+     1.0,
+     1.0
+    ],
+    "range": [
+     0.96,
+     1.0
+    ],
+    "mean": 1.0
+   },
+   "other_group": {
+    "n": 11,
+    "median": 0.0,
+    "middle_half": [
+     0.0,
+     0.0
+    ],
+    "range": [
+     0.0,
+     0.01
+    ],
+    "mean": 0.0
+   }
+  },
+  "coverage": {
+   "scattered 100": {
+    "n": 11,
+    "median": 0.96,
+    "middle_half": [
+     0.95,
+     0.97
+    ],
+    "range": [
+     0.89,
+     0.97
+    ],
+    "mean": 0.95
+   },
+   "one spot 100": {
+    "n": 11,
+    "median": 0.61,
+    "middle_half": [
+     0.42,
+     0.86
+    ],
+    "range": [
+     0.37,
+     0.91
+    ],
+    "mean": 0.63
+   },
+   "five spots 100": {
+    "n": 11,
+    "median": 0.79,
+    "middle_half": [
+     0.76,
+     0.91
+    ],
+    "range": [
+     0.7,
+     0.94
+    ],
+    "mean": 0.81
+   },
+   "scattered 200": {
+    "n": 11,
+    "median": 0.95,
+    "middle_half": [
+     0.95,
+     0.95
+    ],
+    "range": [
+     0.94,
+     0.98
+    ],
+    "mean": 0.95
+   },
+   "one spot 200": {
+    "n": 11,
+    "median": 0.47,
+    "middle_half": [
+     0.32,
+     0.58
+    ],
+    "range": [
+     0.27,
+     0.93
+    ],
+    "mean": 0.49
+   },
+   "five spots 200": {
+    "n": 11,
+    "median": 0.71,
+    "middle_half": [
+     0.64,
+     0.8
+    ],
+    "range": [
+     0.56,
+     0.94
+    ],
+    "mean": 0.72
+   },
+   "scattered 500": {
+    "n": 11,
+    "median": 0.95,
+    "middle_half": [
+     0.94,
+     0.96
+    ],
+    "range": [
+     0.94,
+     0.97
+    ],
+    "mean": 0.95
+   },
+   "one spot 500": {
+    "n": 11,
+    "median": 0.3,
+    "middle_half": [
+     0.24,
+     0.47
+    ],
+    "range": [
+     0.1,
+     0.92
+    ],
+    "mean": 0.39
+   },
+   "five spots 500": {
+    "n": 11,
+    "median": 0.58,
+    "middle_half": [
+     0.48,
+     0.71
+    ],
+    "range": [
+     0.43,
+     0.94
+    ],
+    "mean": 0.61
+   },
+   "scattered 1000": {
+    "n": 11,
+    "median": 0.96,
+    "middle_half": [
+     0.95,
+     0.96
+    ],
+    "range": [
+     0.95,
+     0.96
+    ],
+    "mean": 0.96
+   },
+   "one spot 1000": {
+    "n": 11,
+    "median": 0.25,
+    "middle_half": [
+     0.23,
+     0.39
+    ],
+    "range": [
+     0.1,
+     0.79
+    ],
+    "mean": 0.33
+   },
+   "five spots 1000": {
+    "n": 11,
+    "median": 0.45,
+    "middle_half": [
+     0.4,
+     0.56
+    ],
+    "range": [
+     0.32,
+     0.91
+    ],
+    "mean": 0.51
+   },
+   "3 fields of 100, fields as evidence": {
+    "n": 11,
+    "median": 0.94,
+    "middle_half": [
+     0.92,
+     0.95
+    ],
+    "range": [
+     0.89,
+     1.0
+    ],
+    "mean": 0.93
+   },
+   "3 fields of 100, cells as evidence": {
+    "n": 11,
+    "median": 0.56,
+    "middle_half": [
+     0.47,
+     0.7
+    ],
+    "range": [
+     0.4,
+     0.88
+    ],
+    "mean": 0.6
+   },
+   "5 fields of 100, fields as evidence": {
+    "n": 11,
+    "median": 0.92,
+    "middle_half": [
+     0.92,
+     0.94
+    ],
+    "range": [
+     0.9,
+     1.0
+    ],
+    "mean": 0.93
+   },
+   "5 fields of 100, cells as evidence": {
+    "n": 11,
+    "median": 0.57,
+    "middle_half": [
+     0.47,
+     0.71
+    ],
+    "range": [
+     0.4,
+     0.93
+    ],
+    "mean": 0.6
+   },
+   "10 fields of 100, fields as evidence": {
+    "n": 11,
+    "median": 0.94,
+    "middle_half": [
+     0.93,
+     0.94
+    ],
+    "range": [
+     0.9,
+     1.0
+    ],
+    "mean": 0.94
+   },
+   "10 fields of 100, cells as evidence": {
+    "n": 11,
+    "median": 0.59,
+    "middle_half": [
+     0.49,
+     0.68
+    ],
+    "range": [
+     0.41,
+     0.91
+    ],
+    "mean": 0.61
+   }
+  },
+  "coverage_at_5_or_more": {
+   "scattered 100": {
+    "n": 7,
+    "median": 0.96,
+    "middle_half": [
+     0.95,
+     0.96
+    ],
+    "range": [
+     0.94,
+     0.97
+    ],
+    "mean": 0.96
+   },
+   "one spot 100": {
+    "n": 7,
+    "median": 0.43,
+    "middle_half": [
+     0.41,
+     0.55
+    ],
+    "range": [
+     0.37,
+     0.62
+    ],
+    "mean": 0.48
+   },
+   "five spots 100": {
+    "n": 7,
+    "median": 0.76,
+    "middle_half": [
+     0.73,
+     0.78
+    ],
+    "range": [
+     0.7,
+     0.8
+    ],
+    "mean": 0.75
+   },
+   "scattered 200": {
+    "n": 7,
+    "median": 0.95,
+    "middle_half": [
+     0.95,
+     0.95
+    ],
+    "range": [
+     0.95,
+     0.96
+    ],
+    "mean": 0.95
+   },
+   "one spot 200": {
+    "n": 7,
+    "median": 0.33,
+    "middle_half": [
+     0.31,
+     0.45
+    ],
+    "range": [
+     0.27,
+     0.51
+    ],
+    "mean": 0.38
+   },
+   "five spots 200": {
+    "n": 7,
+    "median": 0.66,
+    "middle_half": [
+     0.59,
+     0.69
+    ],
+    "range": [
+     0.56,
+     0.72
+    ],
+    "mean": 0.64
+   },
+   "scattered 500": {
+    "n": 7,
+    "median": 0.95,
+    "middle_half": [
+     0.94,
+     0.96
+    ],
+    "range": [
+     0.94,
+     0.97
+    ],
+    "mean": 0.95
+   },
+   "one spot 500": {
+    "n": 7,
+    "median": 0.28,
+    "middle_half": [
+     0.22,
+     0.35
+    ],
+    "range": [
+     0.1,
+     0.45
+    ],
+    "mean": 0.28
+   },
+   "five spots 500": {
+    "n": 7,
+    "median": 0.5,
+    "middle_half": [
+     0.45,
+     0.57
+    ],
+    "range": [
+     0.43,
+     0.61
+    ],
+    "mean": 0.51
+   },
+   "scattered 1000": {
+    "n": 7,
+    "median": 0.96,
+    "middle_half": [
+     0.95,
+     0.96
+    ],
+    "range": [
+     0.95,
+     0.96
+    ],
+    "mean": 0.96
+   },
+   "one spot 1000": {
+    "n": 7,
+    "median": 0.24,
+    "middle_half": [
+     0.23,
+     0.3
+    ],
+    "range": [
+     0.1,
+     0.41
+    ],
+    "mean": 0.26
+   },
+   "five spots 1000": {
+    "n": 7,
+    "median": 0.4,
+    "middle_half": [
+     0.37,
+     0.43
+    ],
+    "range": [
+     0.32,
+     0.5
+    ],
+    "mean": 0.4
+   },
+   "3 fields of 100, fields as evidence": {
+    "n": 7,
+    "median": 0.94,
+    "middle_half": [
+     0.93,
+     0.94
+    ],
+    "range": [
+     0.91,
+     0.95
+    ],
+    "mean": 0.93
+   },
+   "3 fields of 100, cells as evidence": {
+    "n": 7,
+    "median": 0.48,
+    "middle_half": [
+     0.46,
+     0.55
+    ],
+    "range": [
+     0.4,
+     0.58
+    ],
+    "mean": 0.5
+   },
+   "5 fields of 100, fields as evidence": {
+    "n": 7,
+    "median": 0.92,
+    "middle_half": [
+     0.92,
+     0.94
+    ],
+    "range": [
+     0.91,
+     0.95
+    ],
+    "mean": 0.93
+   },
+   "5 fields of 100, cells as evidence": {
+    "n": 7,
+    "median": 0.49,
+    "middle_half": [
+     0.43,
+     0.56
+    ],
+    "range": [
+     0.4,
+     0.59
+    ],
+    "mean": 0.5
+   },
+   "10 fields of 100, fields as evidence": {
+    "n": 7,
+    "median": 0.94,
+    "middle_half": [
+     0.94,
+     0.94
+    ],
+    "range": [
+     0.92,
+     0.95
+    ],
+    "mean": 0.94
+   },
+   "10 fields of 100, cells as evidence": {
+    "n": 7,
+    "median": 0.5,
+    "middle_half": [
+     0.46,
+     0.56
+    ],
+    "range": [
+     0.41,
+     0.61
+    ],
+    "mean": 0.51
+   }
+  },
+  "one_spot_sd": {
+   "100": {
+    "n": 11,
+    "median": 7.71,
+    "middle_half": [
+     3.35,
+     10.57
+    ],
+    "range": [
+     0.45,
+     13.69
+    ],
+    "mean": 7.43
+   },
+   "200": {
+    "n": 11,
+    "median": 6.93,
+    "middle_half": [
+     2.86,
+     9.48
+    ],
+    "range": [
+     0.32,
+     12.64
+    ],
+    "mean": 6.7
+   },
+   "500": {
+    "n": 11,
+    "median": 5.79,
+    "middle_half": [
+     2.5,
+     8.71
+    ],
+    "range": [
+     0.24,
+     11.03
+    ],
+    "mean": 5.79
+   },
+   "1000": {
+    "n": 11,
+    "median": 4.69,
+    "middle_half": [
+     2.21,
+     7.96
+    ],
+    "range": [
+     0.19,
+     10.33
+    ],
+    "mean": 5.03
+   }
+  },
+  "interval_width": {
+   "scattered 100": {
+    "n": 11,
+    "median": 11.91,
+    "middle_half": [
+     7.43,
+     14.29
+    ],
+    "range": [
+     3.7,
+     16.97
+    ],
+    "mean": 11.11
+   },
+   "one spot 100": {
+    "n": 11,
+    "median": 11.42,
+    "middle_half": [
+     6.94,
+     14.04
+    ],
+    "range": [
+     3.7,
+     16.76
+    ],
+    "mean": 10.67
+   },
+   "five spots 100": {
+    "n": 11,
+    "median": 11.91,
+    "middle_half": [
+     7.43,
+     14.18
+    ],
+    "range": [
+     3.7,
+     16.76
+    ],
+    "mean": 11.1
+   },
+   "scattered 200": {
+    "n": 11,
+    "median": 8.37,
+    "middle_half": [
+     5.01,
+     10.11
+    ],
+    "range": [
+     1.88,
+     12.08
+    ],
+    "mean": 7.73
+   },
+   "one spot 200": {
+    "n": 11,
+    "median": 8.01,
+    "middle_half": [
+     4.63,
+     10.09
+    ],
+    "range": [
+     1.88,
+     11.93
+    ],
+    "mean": 7.48
+   },
+   "five spots 200": {
+    "n": 11,
+    "median": 8.55,
+    "middle_half": [
+     5.01,
+     10.16
+    ],
+    "range": [
+     1.88,
+     12.08
+    ],
+    "mean": 7.78
+   },
+   "scattered 500": {
+    "n": 11,
+    "median": 5.32,
+    "middle_half": [
+     3.06,
+     6.43
+    ],
+    "range": [
+     1.09,
+     7.67
+    ],
+    "mean": 4.87
+   },
+   "one spot 500": {
+    "n": 11,
+    "median": 5.23,
+    "middle_half": [
+     2.75,
+     6.35
+    ],
+    "range": [
+     0.76,
+     7.64
+    ],
+    "mean": 4.74
+   },
+   "five spots 500": {
+    "n": 11,
+    "median": 5.27,
+    "middle_half": [
+     3.02,
+     6.42
+    ],
+    "range": [
+     0.76,
+     7.67
+    ],
+    "mean": 4.84
+   },
+   "scattered 1000": {
+    "n": 11,
+    "median": 3.74,
+    "middle_half": [
+     2.14,
+     4.55
+    ],
+    "range": [
+     0.55,
+     5.44
+    ],
+    "mean": 3.42
+   },
+   "one spot 1000": {
+    "n": 11,
+    "median": 3.84,
+    "middle_half": [
+     1.94,
+     4.53
+    ],
+    "range": [
+     0.38,
+     5.34
+    ],
+    "mean": 3.37
+   },
+   "five spots 1000": {
+    "n": 11,
+    "median": 3.77,
+    "middle_half": [
+     2.1,
+     4.55
+    ],
+    "range": [
+     0.55,
+     5.42
+    ],
+    "mean": 3.43
+   },
+   "3 fields of 100, fields as evidence": {
+    "n": 11,
+    "median": 25.84,
+    "middle_half": [
+     8.54,
+     39.7
+    ],
+    "range": [
+     1.26,
+     52.32
+    ],
+    "mean": 25.73
+   },
+   "3 fields of 100, cells as evidence": {
+    "n": 11,
+    "median": 6.82,
+    "middle_half": [
+     3.92,
+     8.34
+    ],
+    "range": [
+     1.26,
+     9.8
+    ],
+    "mean": 6.26
+   },
+   "5 fields of 100, fields as evidence": {
+    "n": 11,
+    "median": 16.52,
+    "middle_half": [
+     5.92,
+     24.2
+    ],
+    "range": [
+     0.76,
+     31.89
+    ],
+    "mean": 16.46
+   },
+   "5 fields of 100, cells as evidence": {
+    "n": 11,
+    "median": 5.32,
+    "middle_half": [
+     3.02,
+     6.41
+    ],
+    "range": [
+     0.76,
+     7.71
+    ],
+    "mean": 4.86
+   },
+   "10 fields of 100, fields as evidence": {
+    "n": 11,
+    "median": 10.66,
+    "middle_half": [
+     4.08,
+     14.75
+    ],
+    "range": [
+     0.56,
+     19.24
+    ],
+    "mean": 10.27
+   },
+   "10 fields of 100, cells as evidence": {
+    "n": 11,
+    "median": 3.8,
+    "middle_half": [
+     2.14,
+     4.57
+    ],
+    "range": [
+     0.55,
+     5.43
+    ],
+    "mean": 3.45
+   }
+  },
+  "design_effect": {
+   "100": {
+    "n": 11,
+    "median": 6.11,
+    "middle_half": [
+     4.36,
+     8.68
+    ],
+    "range": [
+     1.54,
+     11.44
+    ],
+    "mean": 6.45
+   },
+   "200": {
+    "n": 11,
+    "median": 9.91,
+    "middle_half": [
+     6.33,
+     14.87
+    ],
+    "range": [
+     1.57,
+     19.87
+    ],
+    "mean": 10.43
+   },
+   "500": {
+    "n": 11,
+    "median": 18.39,
+    "middle_half": [
+     11.93,
+     26.34
+    ],
+    "range": [
+     2.14,
+     37.13
+    ],
+    "mean": 19.29
+   },
+   "1000": {
+    "n": 11,
+    "median": 26.47,
+    "middle_half": [
+     16.86,
+     44.13
+    ],
+    "range": [
+     2.72,
+     65.12
+    ],
+    "mean": 29.3
+   }
+  },
+  "rank_agreement_whole_and_hottest": 0.909
+ },
+ "more_slides": {
+  "slides_scored": 20,
+  "slides_used": 18,
+  "left_out": {
+   "bau-01": "too few cells",
+   "bau-53": "too few cells"
+  },
+  "nuclei_counted": 354489,
+  "nuclei_found": 866306,
+  "groups_by_whole_slide": [
+   7,
+   11,
+   0
+  ],
+  "index": {
+   "n": 18,
+   "median": 7.41,
+   "middle_half": [
+    3.85,
+    13.88
+   ],
+   "range": [
+    0.19,
+    29.89
+   ],
+   "mean": 10.3
+  },
+  "slides_at_5_or_more": 11,
+  "hottest_minus_whole": {
+   "n": 18,
+   "median": 22.53,
+   "middle_half": [
+    13.17,
+    25.9
+   ],
+   "range": [
+    2.62,
+    41.08
+   ],
+   "mean": 21.27
+  },
+  "hottest_over_whole": {
+   "n": 11,
+   "median": 2.97,
+   "middle_half": [
+    2.49,
+    3.87
+   ],
+   "range": [
+    2.03,
+    4.54
+   ],
+   "mean": 3.14
+  },
+  "even_slide_hottest_minus_whole": {
+   "n": 18,
+   "median": 8.38,
+   "middle_half": [
+    5.74,
+    9.33
+   ],
+   "range": [
+    1.95,
+    11.53
+   ],
+   "mean": 7.81
+  },
+  "luck_inside_the_hottest": {
+   "n": 18,
+   "median": 3.69,
+   "middle_half": [
+    2.38,
+    4.95
+   ],
+   "range": [
+    0.52,
+    6.66
+   ],
+   "mean": 3.73
+  },
+  "with_300_cells": {
+   "slides": 18,
+   "hottest_minus_whole": {
+    "n": 18,
+    "median": 18.45,
+    "middle_half": [
+     8.05,
+     22.06
+    ],
+    "range": [
+     1.15,
+     31.57
+    ],
+    "mean": 15.53
+   },
+   "even_slide": {
+    "n": 18,
+    "median": 3.91,
+    "middle_half": [
+     3.14,
+     4.92
+    ],
+    "range": [
+     0.72,
+     8.06
+    ],
+    "mean": 4.03
+   }
+  },
+  "cells_in_hottest": {
+   "n": 18,
+   "median": 137.0,
+   "middle_half": [
+    110.25,
+    245.75
+   ],
+   "range": [
+    102.0,
+    391.0
+   ],
+   "mean": 199.5
+  },
+  "cells_in_typical_field": {
+   "n": 18,
+   "median": 243.0,
+   "middle_half": [
+    174.25,
+    293.5
+   ],
+   "range": [
+    140.0,
+    425.0
+   ],
+   "mean": 251.83
+  },
+  "hottest_above_luck": 15,
+  "hottest_changes_group": 15,
+  "reader_hotspot_minus_whole": {
+   "n": 18,
+   "median": 14.15,
+   "middle_half": [
+    7.08,
+    18.25
+   ],
+   "range": [
+    1.59,
+    27.63
+   ],
+   "mean": 12.88
+  },
+  "hottest_small_minus_large_field": {
+   "n": 18,
+   "median": 5.9,
+   "middle_half": [
+    0.22,
+    11.17
+   ],
+   "range": [
+    -30.09,
+    16.81
+   ],
+   "mean": 3.28
+  },
+  "part_of_the_tissue": {
+   "0.5": {
+    "hottest_change": {
+     "n": 18,
+     "median": -2.81,
+     "middle_half": [
+      -6.26,
+      -1.71
+     ],
+     "range": [
+      -14.88,
+      -0.33
+     ],
+     "mean": -4.1
+    },
+    "average_off_by": {
+     "n": 18,
+     "median": 1.54,
+     "middle_half": [
+      0.86,
+      2.62
+     ],
+     "range": [
+      0.06,
+      6.92
+     ],
+     "mean": 1.96
+    }
+   },
+   "0.25": {
+    "hottest_change": {
+     "n": 18,
+     "median": -6.0,
+     "middle_half": [
+      -8.21,
+      -4.26
+     ],
+     "range": [
+      -21.09,
+      -0.93
+     ],
+     "mean": -6.57
+    },
+    "average_off_by": {
+     "n": 18,
+     "median": 2.52,
+     "middle_half": [
+      1.13,
+      3.87
+     ],
+     "range": [
+      0.19,
+      9.62
+     ],
+     "mean": 2.91
+    }
+   }
+  },
+  "random_fields": {
+   "1": {
+    "slides": 18,
+    "typical_error": {
+     "n": 18,
+     "median": 3.51,
+     "middle_half": [
+      2.29,
+      5.98
+     ],
+     "range": [
+      0.19,
+      10.55
+     ],
+     "mean": 4.35
+    },
+    "offset": {
+     "n": 18,
+     "median": 0.02,
+     "middle_half": [
+      -0.41,
+      0.2
+     ],
+     "range": [
+      -2.22,
+      1.96
+     ],
+     "mean": -0.02
+    },
+    "within_5_points": {
+     "n": 18,
+     "median": 0.76,
+     "middle_half": [
+      0.41,
+      0.96
+     ],
+     "range": [
+      0.23,
+      1.0
+     ],
+     "mean": 0.68
+    },
+    "within_5_points_mixed": {
+     "n": 11,
+     "median": 0.46,
+     "middle_half": [
+      0.32,
+      0.62
+     ],
+     "range": [
+      0.23,
+      0.89
+     ],
+     "mean": 0.5
+    },
+    "range_width": {
+     "n": 18,
+     "median": 19.27,
+     "middle_half": [
+      9.7,
+      28.2
+     ],
+     "range": [
+      1.71,
+      48.76
+     ],
+     "mean": 20.94
+    },
+    "other_group": {
+     "n": 18,
+     "median": 0.3,
+     "middle_half": [
+      0.2,
+      0.39
+     ],
+     "range": [
+      0.0,
+      0.5
+     ],
+     "mean": 0.28
+    }
+   },
+   "3": {
+    "slides": 18,
+    "typical_error": {
+     "n": 18,
+     "median": 2.3,
+     "middle_half": [
+      1.31,
+      3.58
+     ],
+     "range": [
+      0.19,
+      5.62
+     ],
+     "mean": 2.56
+    },
+    "offset": {
+     "n": 18,
+     "median": 0.13,
+     "middle_half": [
+      -0.03,
+      0.98
+     ],
+     "range": [
+      -2.04,
+      3.94
+     ],
+     "mean": 0.54
+    },
+    "within_5_points": {
+     "n": 18,
+     "median": 0.89,
+     "middle_half": [
+      0.68,
+      1.0
+     ],
+     "range": [
+      0.46,
+      1.0
+     ],
+     "mean": 0.82
+    },
+    "within_5_points_mixed": {
+     "n": 11,
+     "median": 0.72,
+     "middle_half": [
+      0.56,
+      0.81
+     ],
+     "range": [
+      0.46,
+      1.0
+     ],
+     "mean": 0.71
+    },
+    "range_width": {
+     "n": 18,
+     "median": 11.84,
+     "middle_half": [
+      5.86,
+      18.08
+     ],
+     "range": [
+      0.78,
+      29.14
+     ],
+     "mean": 12.66
+    },
+    "other_group": {
+     "n": 18,
+     "median": 0.19,
+     "middle_half": [
+      0.03,
+      0.25
+     ],
+     "range": [
+      0.0,
+      0.45
+     ],
+     "mean": 0.16
+    }
+   },
+   "4": {
+    "slides": 18,
+    "typical_error": {
+     "n": 18,
+     "median": 1.99,
+     "middle_half": [
+      1.0,
+      3.12
+     ],
+     "range": [
+      0.19,
+      5.03
+     ],
+     "mean": 2.22
+    },
+    "offset": {
+     "n": 18,
+     "median": 0.17,
+     "middle_half": [
+      -0.08,
+      1.31
+     ],
+     "range": [
+      -1.96,
+      3.88
+     ],
+     "mean": 0.51
+    },
+    "within_5_points": {
+     "n": 18,
+     "median": 0.93,
+     "middle_half": [
+      0.72,
+      1.0
+     ],
+     "range": [
+      0.5,
+      1.0
+     ],
+     "mean": 0.85
+    },
+    "within_5_points_mixed": {
+     "n": 11,
+     "median": 0.77,
+     "middle_half": [
+      0.62,
+      0.88
+     ],
+     "range": [
+      0.5,
+      1.0
+     ],
+     "mean": 0.75
+    },
+    "range_width": {
+     "n": 18,
+     "median": 10.14,
+     "middle_half": [
+      5.0,
+      15.88
+     ],
+     "range": [
+      0.72,
+      23.85
+     ],
+     "mean": 10.81
+    },
+    "other_group": {
+     "n": 18,
+     "median": 0.15,
+     "middle_half": [
+      0.01,
+      0.21
+     ],
+     "range": [
+      0.0,
+      0.44
+     ],
+     "mean": 0.14
+    }
+   },
+   "5": {
+    "slides": 18,
+    "typical_error": {
+     "n": 18,
+     "median": 1.9,
+     "middle_half": [
+      0.96,
+      2.78
+     ],
+     "range": [
+      0.17,
+      4.82
+     ],
+     "mean": 1.96
+    },
+    "offset": {
+     "n": 18,
+     "median": 0.19,
+     "middle_half": [
+      -0.05,
+      0.73
+     ],
+     "range": [
+      -1.95,
+      4.32
+     ],
+     "mean": 0.51
+    },
+    "within_5_points": {
+     "n": 18,
+     "median": 0.96,
+     "middle_half": [
+      0.77,
+      1.0
+     ],
+     "range": [
+      0.53,
+      1.0
+     ],
+     "mean": 0.88
+    },
+    "within_5_points_mixed": {
+     "n": 11,
+     "median": 0.8,
+     "middle_half": [
+      0.73,
+      0.92
+     ],
+     "range": [
+      0.53,
+      1.0
+     ],
+     "mean": 0.81
+    },
+    "range_width": {
+     "n": 18,
+     "median": 8.86,
+     "middle_half": [
+      4.33,
+      13.51
+     ],
+     "range": [
+      0.66,
+      20.85
+     ],
+     "mean": 9.37
+    },
+    "other_group": {
+     "n": 18,
+     "median": 0.14,
+     "middle_half": [
+      0.0,
+      0.16
+     ],
+     "range": [
+      0.0,
+      0.41
+     ],
+     "mean": 0.11
+    }
+   },
+   "10": {
+    "slides": 17,
+    "typical_error": {
+     "n": 17,
+     "median": 1.33,
+     "middle_half": [
+      0.6,
+      2.06
+     ],
+     "range": [
+      0.08,
+      4.28
+     ],
+     "mean": 1.41
+    },
+    "offset": {
+     "n": 17,
+     "median": 0.19,
+     "middle_half": [
+      -0.02,
+      1.29
+     ],
+     "range": [
+      -0.38,
+      3.85
+     ],
+     "mean": 0.72
+    },
+    "within_5_points": {
+     "n": 17,
+     "median": 0.99,
+     "middle_half": [
+      0.94,
+      1.0
+     ],
+     "range": [
+      0.65,
+      1.0
+     ],
+     "mean": 0.95
+    },
+    "within_5_points_mixed": {
+     "n": 11,
+     "median": 0.94,
+     "middle_half": [
+      0.92,
+      0.99
+     ],
+     "range": [
+      0.65,
+      1.0
+     ],
+     "mean": 0.92
+    },
+    "range_width": {
+     "n": 17,
+     "median": 7.14,
+     "middle_half": [
+      3.12,
+      8.86
+     ],
+     "range": [
+      0.45,
+      12.26
+     ],
+     "mean": 6.1
+    },
+    "other_group": {
+     "n": 17,
+     "median": 0.04,
+     "middle_half": [
+      0.0,
+      0.06
+     ],
+     "range": [
+      0.0,
+      0.41
+     ],
+     "mean": 0.06
+    }
+   }
+  },
+  "stratified_4": {
+   "typical_error": {
+    "n": 18,
+    "median": 0.94,
+    "middle_half": [
+     0.44,
+     1.44
+    ],
+    "range": [
+     0.13,
+     2.18
+    ],
+    "mean": 0.98
+   },
+   "within_5_points": {
+    "n": 18,
+    "median": 1.0,
+    "middle_half": [
+     1.0,
+     1.0
+    ],
+    "range": [
+     0.96,
+     1.0
+    ],
+    "mean": 1.0
+   },
+   "other_group": {
+    "n": 18,
+    "median": 0.0,
+    "middle_half": [
+     0.0,
+     0.01
+    ],
+    "range": [
+     0.0,
+     0.44
+    ],
+    "mean": 0.03
+   }
+  },
+  "coverage": {
+   "scattered 100": {
+    "n": 18,
+    "median": 0.95,
+    "middle_half": [
+     0.95,
+     0.96
+    ],
+    "range": [
+     0.93,
+     0.98
+    ],
+    "mean": 0.95
+   },
+   "one spot 100": {
+    "n": 18,
+    "median": 0.58,
+    "middle_half": [
+     0.5,
+     0.78
+    ],
+    "range": [
+     0.35,
+     0.96
+    ],
+    "mean": 0.62
+   },
+   "five spots 100": {
+    "n": 18,
+    "median": 0.79,
+    "middle_half": [
+     0.73,
+     0.85
+    ],
+    "range": [
+     0.67,
+     0.97
+    ],
+    "mean": 0.8
+   },
+   "scattered 200": {
+    "n": 18,
+    "median": 0.95,
+    "middle_half": [
+     0.95,
+     0.95
+    ],
+    "range": [
+     0.93,
+     0.96
+    ],
+    "mean": 0.95
+   },
+   "one spot 200": {
+    "n": 18,
+    "median": 0.49,
+    "middle_half": [
+     0.41,
+     0.66
+    ],
+    "range": [
+     0.23,
+     0.88
+    ],
+    "mean": 0.51
+   },
+   "five spots 200": {
+    "n": 18,
+    "median": 0.69,
+    "middle_half": [
+     0.62,
+     0.84
+    ],
+    "range": [
+     0.55,
+     0.92
+    ],
+    "mean": 0.72
+   },
+   "scattered 500": {
+    "n": 18,
+    "median": 0.95,
+    "middle_half": [
+     0.95,
+     0.96
+    ],
+    "range": [
+     0.93,
+     0.97
+    ],
+    "mean": 0.95
+   },
+   "one spot 500": {
+    "n": 18,
+    "median": 0.34,
+    "middle_half": [
+     0.26,
+     0.49
+    ],
+    "range": [
+     0.12,
+     0.87
+    ],
+    "mean": 0.4
+   },
+   "five spots 500": {
+    "n": 18,
+    "median": 0.57,
+    "middle_half": [
+     0.46,
+     0.71
+    ],
+    "range": [
+     0.41,
+     0.89
+    ],
+    "mean": 0.6
+   },
+   "scattered 1000": {
+    "n": 18,
+    "median": 0.96,
+    "middle_half": [
+     0.95,
+     0.96
+    ],
+    "range": [
+     0.94,
+     0.98
+    ],
+    "mean": 0.96
+   },
+   "one spot 1000": {
+    "n": 18,
+    "median": 0.29,
+    "middle_half": [
+     0.22,
+     0.41
+    ],
+    "range": [
+     0.09,
+     0.75
+    ],
+    "mean": 0.33
+   },
+   "five spots 1000": {
+    "n": 18,
+    "median": 0.47,
+    "middle_half": [
+     0.36,
+     0.64
+    ],
+    "range": [
+     0.29,
+     0.89
+    ],
+    "mean": 0.51
+   },
+   "3 fields of 100, fields as evidence": {
+    "n": 18,
+    "median": 0.94,
+    "middle_half": [
+     0.91,
+     0.95
+    ],
+    "range": [
+     0.73,
+     1.0
+    ],
+    "mean": 0.92
+   },
+   "3 fields of 100, cells as evidence": {
+    "n": 18,
+    "median": 0.58,
+    "middle_half": [
+     0.47,
+     0.7
+    ],
+    "range": [
+     0.41,
+     0.95
+    ],
+    "mean": 0.61
+   },
+   "5 fields of 100, fields as evidence": {
+    "n": 18,
+    "median": 0.93,
+    "middle_half": [
+     0.91,
+     0.94
+    ],
+    "range": [
+     0.77,
+     1.0
+    ],
+    "mean": 0.92
+   },
+   "5 fields of 100, cells as evidence": {
+    "n": 18,
+    "median": 0.57,
+    "middle_half": [
+     0.47,
+     0.73
+    ],
+    "range": [
+     0.39,
+     0.89
+    ],
+    "mean": 0.6
+   },
+   "10 fields of 100, fields as evidence": {
+    "n": 18,
+    "median": 0.94,
+    "middle_half": [
+     0.92,
+     0.95
+    ],
+    "range": [
+     0.81,
+     1.0
+    ],
+    "mean": 0.93
+   },
+   "10 fields of 100, cells as evidence": {
+    "n": 18,
+    "median": 0.56,
+    "middle_half": [
+     0.48,
+     0.71
+    ],
+    "range": [
+     0.41,
+     0.91
+    ],
+    "mean": 0.6
+   }
+  },
+  "coverage_at_5_or_more": {
+   "scattered 100": {
+    "n": 11,
+    "median": 0.95,
+    "middle_half": [
+     0.95,
+     0.96
+    ],
+    "range": [
+     0.95,
+     0.97
+    ],
+    "mean": 0.96
+   },
+   "one spot 100": {
+    "n": 11,
+    "median": 0.57,
+    "middle_half": [
+     0.4,
+     0.64
+    ],
+    "range": [
+     0.35,
+     0.81
+    ],
+    "mean": 0.54
+   },
+   "five spots 100": {
+    "n": 11,
+    "median": 0.77,
+    "middle_half": [
+     0.71,
+     0.8
+    ],
+    "range": [
+     0.67,
+     0.9
+    ],
+    "mean": 0.77
+   },
+   "scattered 200": {
+    "n": 11,
+    "median": 0.95,
+    "middle_half": [
+     0.95,
+     0.95
+    ],
+    "range": [
+     0.93,
+     0.96
+    ],
+    "mean": 0.95
+   },
+   "one spot 200": {
+    "n": 11,
+    "median": 0.43,
+    "middle_half": [
+     0.28,
+     0.5
+    ],
+    "range": [
+     0.23,
+     0.72
+    ],
+    "mean": 0.42
+   },
+   "five spots 200": {
+    "n": 11,
+    "median": 0.66,
+    "middle_half": [
+     0.57,
+     0.69
+    ],
+    "range": [
+     0.55,
+     0.85
+    ],
+    "mean": 0.66
+   },
+   "scattered 500": {
+    "n": 11,
+    "median": 0.95,
+    "middle_half": [
+     0.94,
+     0.96
+    ],
+    "range": [
+     0.94,
+     0.97
+    ],
+    "mean": 0.95
+   },
+   "one spot 500": {
+    "n": 11,
+    "median": 0.32,
+    "middle_half": [
+     0.21,
+     0.39
+    ],
+    "range": [
+     0.12,
+     0.47
+    ],
+    "mean": 0.3
+   },
+   "five spots 500": {
+    "n": 11,
+    "median": 0.53,
+    "middle_half": [
+     0.43,
+     0.57
+    ],
+    "range": [
+     0.41,
+     0.79
+    ],
+    "mean": 0.54
+   },
+   "scattered 1000": {
+    "n": 11,
+    "median": 0.96,
+    "middle_half": [
+     0.95,
+     0.96
+    ],
+    "range": [
+     0.94,
+     0.97
+    ],
+    "mean": 0.96
+   },
+   "one spot 1000": {
+    "n": 11,
+    "median": 0.23,
+    "middle_half": [
+     0.22,
+     0.29
+    ],
+    "range": [
+     0.09,
+     0.41
+    ],
+    "mean": 0.25
+   },
+   "five spots 1000": {
+    "n": 11,
+    "median": 0.43,
+    "middle_half": [
+     0.34,
+     0.48
+    ],
+    "range": [
+     0.31,
+     0.67
+    ],
+    "mean": 0.44
+   },
+   "3 fields of 100, fields as evidence": {
+    "n": 11,
+    "median": 0.94,
+    "middle_half": [
+     0.93,
+     0.94
+    ],
+    "range": [
+     0.9,
+     0.95
+    ],
+    "mean": 0.93
+   },
+   "3 fields of 100, cells as evidence": {
+    "n": 11,
+    "median": 0.55,
+    "middle_half": [
+     0.43,
+     0.58
+    ],
+    "range": [
+     0.41,
+     0.78
+    ],
+    "mean": 0.54
+   },
+   "5 fields of 100, fields as evidence": {
+    "n": 11,
+    "median": 0.93,
+    "middle_half": [
+     0.93,
+     0.94
+    ],
+    "range": [
+     0.9,
+     0.95
+    ],
+    "mean": 0.93
+   },
+   "5 fields of 100, cells as evidence": {
+    "n": 11,
+    "median": 0.53,
+    "middle_half": [
+     0.43,
+     0.57
+    ],
+    "range": [
+     0.39,
+     0.78
+    ],
+    "mean": 0.53
+   },
+   "10 fields of 100, fields as evidence": {
+    "n": 11,
+    "median": 0.94,
+    "middle_half": [
+     0.93,
+     0.95
+    ],
+    "range": [
+     0.9,
+     0.96
+    ],
+    "mean": 0.94
+   },
+   "10 fields of 100, cells as evidence": {
+    "n": 11,
+    "median": 0.54,
+    "middle_half": [
+     0.45,
+     0.58
+    ],
+    "range": [
+     0.41,
+     0.73
+    ],
+    "mean": 0.53
+   }
+  },
+  "one_spot_sd": {
+   "100": {
+    "n": 18,
+    "median": 6.48,
+    "middle_half": [
+     4.2,
+     9.99
+    ],
+    "range": [
+     0.51,
+     15.32
+    ],
+    "mean": 7.28
+   },
+   "200": {
+    "n": 18,
+    "median": 5.97,
+    "middle_half": [
+     3.59,
+     9.19
+    ],
+    "range": [
+     0.42,
+     14.42
+    ],
+    "mean": 6.49
+   },
+   "500": {
+    "n": 18,
+    "median": 4.87,
+    "middle_half": [
+     2.9,
+     7.31
+    ],
+    "range": [
+     0.32,
+     12.44
+    ],
+    "mean": 5.51
+   },
+   "1000": {
+    "n": 18,
+    "median": 4.04,
+    "middle_half": [
+     2.46,
+     5.92
+    ],
+    "range": [
+     0.3,
+     10.85
+    ],
+    "mean": 4.77
+   }
+  },
+  "interval_width": {
+   "scattered 100": {
+    "n": 18,
+    "median": 10.29,
+    "middle_half": [
+     8.27,
+     13.51
+    ],
+    "range": [
+     3.7,
+     17.69
+    ],
+    "mean": 11.03
+   },
+   "one spot 100": {
+    "n": 18,
+    "median": 9.7,
+    "middle_half": [
+     7.64,
+     13.12
+    ],
+    "range": [
+     3.7,
+     17.52
+    ],
+    "mean": 10.48
+   },
+   "five spots 100": {
+    "n": 18,
+    "median": 10.29,
+    "middle_half": [
+     8.27,
+     13.51
+    ],
+    "range": [
+     3.7,
+     17.52
+    ],
+    "mean": 10.92
+   },
+   "scattered 200": {
+    "n": 18,
+    "median": 7.28,
+    "middle_half": [
+     5.42,
+     9.55
+    ],
+    "range": [
+     1.88,
+     12.6
+    ],
+    "mean": 7.66
+   },
+   "one spot 200": {
+    "n": 18,
+    "median": 6.85,
+    "middle_half": [
+     5.09,
+     9.17
+    ],
+    "range": [
+     1.88,
+     12.42
+    ],
+    "mean": 7.35
+   },
+   "five spots 200": {
+    "n": 18,
+    "median": 7.17,
+    "middle_half": [
+     5.65,
+     9.48
+    ],
+    "range": [
+     1.88,
+     12.6
+    ],
+    "mean": 7.62
+   },
+   "scattered 500": {
+    "n": 18,
+    "median": 4.57,
+    "middle_half": [
+     3.43,
+     6.04
+    ],
+    "range": [
+     1.09,
+     7.99
+    ],
+    "mean": 4.83
+   },
+   "one spot 500": {
+    "n": 18,
+    "median": 4.29,
+    "middle_half": [
+     3.15,
+     5.93
+    ],
+    "range": [
+     0.76,
+     7.99
+    ],
+    "mean": 4.69
+   },
+   "five spots 500": {
+    "n": 18,
+    "median": 4.55,
+    "middle_half": [
+     3.43,
+     6.03
+    ],
+    "range": [
+     1.09,
+     7.99
+    ],
+    "mean": 4.8
+   },
+   "scattered 1000": {
+    "n": 18,
+    "median": 3.25,
+    "middle_half": [
+     2.41,
+     4.28
+    ],
+    "range": [
+     0.67,
+     5.67
+    ],
+    "mean": 3.41
+   },
+   "one spot 1000": {
+    "n": 18,
+    "median": 3.04,
+    "middle_half": [
+     2.25,
+     4.29
+    ],
+    "range": [
+     0.38,
+     5.56
+    ],
+    "mean": 3.34
+   },
+   "five spots 1000": {
+    "n": 18,
+    "median": 3.2,
+    "middle_half": [
+     2.39,
+     4.29
+    ],
+    "range": [
+     0.55,
+     5.65
+    ],
+    "mean": 3.38
+   },
+   "3 fields of 100, fields as evidence": {
+    "n": 18,
+    "median": 17.83,
+    "middle_half": [
+     9.14,
+     32.56
+    ],
+    "range": [
+     1.26,
+     56.38
+    ],
+    "mean": 23.9
+   },
+   "3 fields of 100, cells as evidence": {
+    "n": 18,
+    "median": 5.77,
+    "middle_half": [
+     4.41,
+     7.68
+    ],
+    "range": [
+     1.26,
+     10.25
+    ],
+    "mean": 6.13
+   },
+   "5 fields of 100, fields as evidence": {
+    "n": 18,
+    "median": 12.14,
+    "middle_half": [
+     6.84,
+     22.32
+    ],
+    "range": [
+     1.12,
+     35.81
+    ],
+    "mean": 15.46
+   },
+   "5 fields of 100, cells as evidence": {
+    "n": 18,
+    "median": 4.52,
+    "middle_half": [
+     3.43,
+     6.03
+    ],
+    "range": [
+     1.09,
+     8.02
+    ],
+    "mean": 4.8
+   },
+   "10 fields of 100, fields as evidence": {
+    "n": 18,
+    "median": 7.82,
+    "middle_half": [
+     4.97,
+     14.07
+    ],
+    "range": [
+     0.73,
+     22.0
+    ],
+    "mean": 9.73
+   },
+   "10 fields of 100, cells as evidence": {
+    "n": 18,
+    "median": 3.24,
+    "middle_half": [
+     2.41,
+     4.26
+    ],
+    "range": [
+     0.67,
+     5.67
+    ],
+    "mean": 3.41
+   }
+  },
+  "design_effect": {
+   "100": {
+    "n": 18,
+    "median": 6.44,
+    "middle_half": [
+     4.01,
+     9.19
+    ],
+    "range": [
+     1.4,
+     12.95
+    ],
+    "mean": 6.58
+   },
+   "200": {
+    "n": 18,
+    "median": 10.26,
+    "middle_half": [
+     5.27,
+     14.63
+    ],
+    "range": [
+     1.88,
+     22.95
+    ],
+    "mean": 10.47
+   },
+   "500": {
+    "n": 18,
+    "median": 17.86,
+    "middle_half": [
+     8.5,
+     23.78
+    ],
+    "range": [
+     2.74,
+     42.7
+    ],
+    "mean": 18.53
+   },
+   "1000": {
+    "n": 18,
+    "median": 27.48,
+    "middle_half": [
+     12.0,
+     38.94
+    ],
+    "range": [
+     4.74,
+     66.78
+    ],
+    "mean": 27.79
+   }
+  },
+  "rank_agreement_whole_and_hottest": 0.798
+ },
+ "without_near_empty": {
+  "slides_scored": 20,
+  "slides_used": 10,
+  "left_out": {
+   "bau-01": "too few cells",
+   "bau-03": "brown mostly outside nuclei",
+   "bau-07": "brown mostly outside nuclei",
+   "bau-19": "brown mostly outside nuclei",
+   "bau-32": "brown mostly outside nuclei",
+   "bau-39": "brown mostly outside nuclei",
+   "bau-46": "brown mostly outside nuclei",
+   "bau-47": "brown mostly outside nuclei",
+   "bau-53": "too few cells"
+  },
+  "nuclei_counted": 234381,
+  "nuclei_found": 488865,
+  "groups_by_whole_slide": [
+   3,
+   7,
+   0
+  ],
+  "index": {
+   "n": 10,
+   "median": 13.66,
+   "middle_half": [
+    5.76,
+    21.42
+   ],
+   "range": [
+    3.38,
+    29.89
+   ],
+   "mean": 14.3
+  },
+  "slides_at_5_or_more": 7,
+  "hottest_minus_whole": {
+   "n": 10,
+   "median": 23.12,
+   "middle_half": [
+    20.75,
+    26.97
+   ],
+   "range": [
+    7.24,
+    41.08
+   ],
+   "mean": 23.09
+  },
+  "hottest_over_whole": {
+   "n": 7,
+   "median": 2.65,
+   "middle_half": [
+    2.18,
+    2.85
+   ],
+   "range": [
+    2.03,
+    3.28
+   ],
+   "mean": 2.57
+  },
+  "even_slide_hottest_minus_whole": {
+   "n": 10,
+   "median": 9.18,
+   "middle_half": [
+    6.74,
+    10.84
+   ],
+   "range": [
+    5.09,
+    11.53
+   ],
+   "mean": 8.83
+  },
+  "luck_inside_the_hottest": {
+   "n": 10,
+   "median": 4.39,
+   "middle_half": [
+    3.11,
+    4.95
+   ],
+   "range": [
+    0.52,
+    6.55
+   ],
+   "mean": 4.15
+  },
+  "with_300_cells": {
+   "slides": 10,
+   "hottest_minus_whole": {
+    "n": 10,
+    "median": 20.33,
+    "middle_half": [
+     12.54,
+     23.16
+    ],
+    "range": [
+     7.24,
+     31.57
+    ],
+    "mean": 19.04
+   },
+   "even_slide": {
+    "n": 10,
+    "median": 4.85,
+    "middle_half": [
+     3.73,
+     5.76
+    ],
+    "range": [
+     3.11,
+     8.06
+    ],
+    "mean": 4.96
+   }
+  },
+  "cells_in_hottest": {
+   "n": 10,
+   "median": 187.0,
+   "middle_half": [
+    113.75,
+    347.0
+   ],
+   "range": [
+    107.0,
+    391.0
+   ],
+   "mean": 222.9
+  },
+  "cells_in_typical_field": {
+   "n": 10,
+   "median": 284.5,
+   "middle_half": [
+    250.0,
+    389.75
+   ],
+   "range": [
+    159.0,
+    425.0
+   ],
+   "mean": 302.7
+  },
+  "hottest_above_luck": 9,
+  "hottest_changes_group": 10,
+  "reader_hotspot_minus_whole": {
+   "n": 10,
+   "median": 17.4,
+   "middle_half": [
+    9.16,
+    19.17
+   ],
+   "range": [
+    4.18,
+    27.63
+   ],
+   "mean": 15.43
+  },
+  "hottest_small_minus_large_field": {
+   "n": 10,
+   "median": 8.61,
+   "middle_half": [
+    5.68,
+    11.88
+   ],
+   "range": [
+    3.64,
+    15.03
+   ],
+   "mean": 9.0
+  },
+  "part_of_the_tissue": {
+   "0.5": {
+    "hottest_change": {
+     "n": 10,
+     "median": -2.81,
+     "middle_half": [
+      -6.26,
+      -1.9
+     ],
+     "range": [
+      -7.14,
+      -0.58
+     ],
+     "mean": -3.82
+    },
+    "average_off_by": {
+     "n": 10,
+     "median": 2.58,
+     "middle_half": [
+      1.3,
+      3.24
+     ],
+     "range": [
+      0.4,
+      6.92
+     ],
+     "mean": 2.62
+    }
+   },
+   "0.25": {
+    "hottest_change": {
+     "n": 10,
+     "median": -5.57,
+     "middle_half": [
+      -8.2,
+      -4.26
+     ],
+     "range": [
+      -10.59,
+      -1.58
+     ],
+     "mean": -6.06
+    },
+    "average_off_by": {
+     "n": 10,
+     "median": 3.71,
+     "middle_half": [
+      1.67,
+      5.27
+     ],
+     "range": [
+      0.74,
+      9.62
+     ],
+     "mean": 3.91
+    }
+   }
+  },
+  "random_fields": {
+   "1": {
+    "slides": 10,
+    "typical_error": {
+     "n": 10,
+     "median": 5.78,
+     "middle_half": [
+      3.4,
+      8.45
+     ],
+     "range": [
+      1.47,
+      10.55
+     ],
+     "mean": 5.79
+    },
+    "offset": {
+     "n": 10,
+     "median": -0.14,
+     "middle_half": [
+      -0.41,
+      0.47
+     ],
+     "range": [
+      -1.29,
+      1.96
+     ],
+     "mean": 0.07
+    },
+    "within_5_points": {
+     "n": 10,
+     "median": 0.43,
+     "middle_half": [
+      0.3,
+      0.86
+     ],
+     "range": [
+      0.23,
+      0.99
+     ],
+     "mean": 0.55
+    },
+    "within_5_points_mixed": {
+     "n": 7,
+     "median": 0.37,
+     "middle_half": [
+      0.27,
+      0.43
+     ],
+     "range": [
+      0.23,
+      0.59
+     ],
+     "mean": 0.37
+    },
+    "range_width": {
+     "n": 10,
+     "median": 27.98,
+     "middle_half": [
+      14.45,
+      35.43
+     ],
+     "range": [
+      7.79,
+      48.76
+     ],
+     "mean": 26.64
+    },
+    "other_group": {
+     "n": 10,
+     "median": 0.31,
+     "middle_half": [
+      0.21,
+      0.39
+     ],
+     "range": [
+      0.09,
+      0.5
+     ],
+     "mean": 0.3
+    }
+   },
+   "3": {
+    "slides": 10,
+    "typical_error": {
+     "n": 10,
+     "median": 3.45,
+     "middle_half": [
+      1.99,
+      4.49
+     ],
+     "range": [
+      0.79,
+      5.62
+     ],
+     "mean": 3.27
+    },
+    "offset": {
+     "n": 10,
+     "median": 0.23,
+     "middle_half": [
+      0.02,
+      1.4
+     ],
+     "range": [
+      -0.33,
+      3.94
+     ],
+     "mean": 0.93
+    },
+    "within_5_points": {
+     "n": 10,
+     "median": 0.71,
+     "middle_half": [
+      0.55,
+      0.95
+     ],
+     "range": [
+      0.46,
+      1.0
+     ],
+     "mean": 0.73
+    },
+    "within_5_points_mixed": {
+     "n": 7,
+     "median": 0.58,
+     "middle_half": [
+      0.51,
+      0.71
+     ],
+     "range": [
+      0.46,
+      0.82
+     ],
+     "mean": 0.61
+    },
+    "range_width": {
+     "n": 10,
+     "median": 17.27,
+     "middle_half": [
+      9.48,
+      21.5
+     ],
+     "range": [
+      4.6,
+      29.14
+     ],
+     "mean": 16.16
+    },
+    "other_group": {
+     "n": 10,
+     "median": 0.15,
+     "middle_half": [
+      0.05,
+      0.3
+     ],
+     "range": [
+      0.0,
+      0.45
+     ],
+     "mean": 0.18
+    }
+   },
+   "4": {
+    "slides": 10,
+    "typical_error": {
+     "n": 10,
+     "median": 3.02,
+     "middle_half": [
+      1.53,
+      4.05
+     ],
+     "range": [
+      0.67,
+      5.03
+     ],
+     "mean": 2.82
+    },
+    "offset": {
+     "n": 10,
+     "median": 0.3,
+     "middle_half": [
+      0.09,
+      1.69
+     ],
+     "range": [
+      -0.42,
+      3.88
+     ],
+     "mean": 0.93
+    },
+    "within_5_points": {
+     "n": 10,
+     "median": 0.74,
+     "middle_half": [
+      0.61,
+      0.97
+     ],
+     "range": [
+      0.5,
+      1.0
+     ],
+     "mean": 0.77
+    },
+    "within_5_points_mixed": {
+     "n": 7,
+     "median": 0.64,
+     "middle_half": [
+      0.57,
+      0.74
+     ],
+     "range": [
+      0.5,
+      0.89
+     ],
+     "mean": 0.67
+    },
+    "range_width": {
+     "n": 10,
+     "median": 15.43,
+     "middle_half": [
+      8.04,
+      18.55
+     ],
+     "range": [
+      3.78,
+      23.85
+     ],
+     "mean": 13.83
+    },
+    "other_group": {
+     "n": 10,
+     "median": 0.12,
+     "middle_half": [
+      0.01,
+      0.25
+     ],
+     "range": [
+      0.0,
+      0.44
+     ],
+     "mean": 0.15
+    }
+   },
+   "5": {
+    "slides": 10,
+    "typical_error": {
+     "n": 10,
+     "median": 2.63,
+     "middle_half": [
+      1.27,
+      3.26
+     ],
+     "range": [
+      0.61,
+      4.82
+     ],
+     "mean": 2.44
+    },
+    "offset": {
+     "n": 10,
+     "median": 0.3,
+     "middle_half": [
+      0.05,
+      1.53
+     ],
+     "range": [
+      -0.46,
+      4.32
+     ],
+     "mean": 0.87
+    },
+    "within_5_points": {
+     "n": 10,
+     "median": 0.82,
+     "middle_half": [
+      0.71,
+      0.98
+     ],
+     "range": [
+      0.53,
+      1.0
+     ],
+     "mean": 0.82
+    },
+    "within_5_points_mixed": {
+     "n": 7,
+     "median": 0.76,
+     "middle_half": [
+      0.68,
+      0.82
+     ],
+     "range": [
+      0.53,
+      0.94
+     ],
+     "mean": 0.75
+    },
+    "range_width": {
+     "n": 10,
+     "median": 13.02,
+     "middle_half": [
+      6.97,
+      16.12
+     ],
+     "range": [
+      3.46,
+      20.85
+     ],
+     "mean": 12.02
+    },
+    "other_group": {
+     "n": 10,
+     "median": 0.1,
+     "middle_half": [
+      0.01,
+      0.19
+     ],
+     "range": [
+      0.0,
+      0.41
+     ],
+     "mean": 0.13
+    }
+   },
+   "10": {
+    "slides": 10,
+    "typical_error": {
+     "n": 10,
+     "median": 1.54,
+     "middle_half": [
+      0.81,
+      2.37
+     ],
+     "range": [
+      0.39,
+      4.28
+     ],
+     "mean": 1.73
+    },
+    "offset": {
+     "n": 10,
+     "median": 0.28,
+     "middle_half": [
+      0.04,
+      1.73
+     ],
+     "range": [
+      -0.38,
+      3.85
+     ],
+     "mean": 0.95
+    },
+    "within_5_points": {
+     "n": 10,
+     "median": 0.96,
+     "middle_half": [
+      0.92,
+      1.0
+     ],
+     "range": [
+      0.65,
+      1.0
+     ],
+     "mean": 0.92
+    },
+    "within_5_points_mixed": {
+     "n": 7,
+     "median": 0.94,
+     "middle_half": [
+      0.85,
+      0.96
+     ],
+     "range": [
+      0.65,
+      0.99
+     ],
+     "mean": 0.89
+    },
+    "range_width": {
+     "n": 10,
+     "median": 8.07,
+     "middle_half": [
+      4.56,
+      9.41
+     ],
+     "range": [
+      2.4,
+      12.26
+     ],
+     "mean": 7.32
+    },
+    "other_group": {
+     "n": 10,
+     "median": 0.03,
+     "middle_half": [
+      0.0,
+      0.08
+     ],
+     "range": [
+      0.0,
+      0.41
+     ],
+     "mean": 0.08
+    }
+   }
+  },
+  "stratified_4": {
+   "typical_error": {
+    "n": 10,
+    "median": 1.02,
+    "middle_half": [
+     0.84,
+     1.3
+    ],
+    "range": [
+     0.22,
+     1.93
+    ],
+    "mean": 1.03
+   },
+   "within_5_points": {
+    "n": 10,
+    "median": 1.0,
+    "middle_half": [
+     1.0,
+     1.0
+    ],
+    "range": [
+     0.96,
+     1.0
+    ],
+    "mean": 0.99
+   },
+   "other_group": {
+    "n": 10,
+    "median": 0.0,
+    "middle_half": [
+     0.0,
+     0.01
+    ],
+    "range": [
+     0.0,
+     0.44
+    ],
+    "mean": 0.05
+   }
+  },
+  "coverage": {
+   "scattered 100": {
+    "n": 10,
+    "median": 0.95,
+    "middle_half": [
+     0.95,
+     0.95
+    ],
+    "range": [
+     0.93,
+     0.96
+    ],
+    "mean": 0.95
+   },
+   "one spot 100": {
+    "n": 10,
+    "median": 0.53,
+    "middle_half": [
+     0.39,
+     0.59
+    ],
+    "range": [
+     0.35,
+     0.84
+    ],
+    "mean": 0.54
+   },
+   "five spots 100": {
+    "n": 10,
+    "median": 0.77,
+    "middle_half": [
+     0.71,
+     0.81
+    ],
+    "range": [
+     0.67,
+     0.92
+    ],
+    "mean": 0.77
+   },
+   "scattered 200": {
+    "n": 10,
+    "median": 0.95,
+    "middle_half": [
+     0.95,
+     0.95
+    ],
+    "range": [
+     0.93,
+     0.96
+    ],
+    "mean": 0.95
+   },
+   "one spot 200": {
+    "n": 10,
+    "median": 0.42,
+    "middle_half": [
+     0.27,
+     0.52
+    ],
+    "range": [
+     0.23,
+     0.75
+    ],
+    "mean": 0.43
+   },
+   "five spots 200": {
+    "n": 10,
+    "median": 0.66,
+    "middle_half": [
+     0.57,
+     0.78
+    ],
+    "range": [
+     0.55,
+     0.86
+    ],
+    "mean": 0.68
+   },
+   "scattered 500": {
+    "n": 10,
+    "median": 0.95,
+    "middle_half": [
+     0.95,
+     0.95
+    ],
+    "range": [
+     0.94,
+     0.96
+    ],
+    "mean": 0.95
+   },
+   "one spot 500": {
+    "n": 10,
+    "median": 0.27,
+    "middle_half": [
+     0.19,
+     0.42
+    ],
+    "range": [
+     0.12,
+     0.62
+    ],
+    "mean": 0.31
+   },
+   "five spots 500": {
+    "n": 10,
+    "median": 0.55,
+    "middle_half": [
+     0.42,
+     0.64
+    ],
+    "range": [
+     0.41,
+     0.82
+    ],
+    "mean": 0.56
+   },
+   "scattered 1000": {
+    "n": 10,
+    "median": 0.96,
+    "middle_half": [
+     0.95,
+     0.96
+    ],
+    "range": [
+     0.94,
+     0.96
+    ],
+    "mean": 0.95
+   },
+   "one spot 1000": {
+    "n": 10,
+    "median": 0.23,
+    "middle_half": [
+     0.18,
+     0.38
+    ],
+    "range": [
+     0.09,
+     0.52
+    ],
+    "mean": 0.27
+   },
+   "five spots 1000": {
+    "n": 10,
+    "median": 0.43,
+    "middle_half": [
+     0.34,
+     0.51
+    ],
+    "range": [
+     0.31,
+     0.74
+    ],
+    "mean": 0.46
+   },
+   "3 fields of 100, fields as evidence": {
+    "n": 10,
+    "median": 0.94,
+    "middle_half": [
+     0.93,
+     0.94
+    ],
+    "range": [
+     0.89,
+     0.96
+    ],
+    "mean": 0.93
+   },
+   "3 fields of 100, cells as evidence": {
+    "n": 10,
+    "median": 0.54,
+    "middle_half": [
+     0.43,
+     0.6
+    ],
+    "range": [
+     0.41,
+     0.82
+    ],
+    "mean": 0.55
+   },
+   "5 fields of 100, fields as evidence": {
+    "n": 10,
+    "median": 0.94,
+    "middle_half": [
+     0.92,
+     0.94
+    ],
+    "range": [
+     0.91,
+     0.95
+    ],
+    "mean": 0.93
+   },
+   "5 fields of 100, cells as evidence": {
+    "n": 10,
+    "median": 0.54,
+    "middle_half": [
+     0.43,
+     0.62
+    ],
+    "range": [
+     0.39,
+     0.84
+    ],
+    "mean": 0.55
+   },
+   "10 fields of 100, fields as evidence": {
+    "n": 10,
+    "median": 0.94,
+    "middle_half": [
+     0.93,
+     0.95
+    ],
+    "range": [
+     0.91,
+     0.96
+    ],
+    "mean": 0.94
+   },
+   "10 fields of 100, cells as evidence": {
+    "n": 10,
+    "median": 0.55,
+    "middle_half": [
+     0.44,
+     0.61
+    ],
+    "range": [
+     0.41,
+     0.78
+    ],
+    "mean": 0.55
+   }
+  },
+  "coverage_at_5_or_more": {
+   "scattered 100": {
+    "n": 7,
+    "median": 0.95,
+    "middle_half": [
+     0.95,
+     0.95
+    ],
+    "range": [
+     0.95,
+     0.96
+    ],
+    "mean": 0.95
+   },
+   "one spot 100": {
+    "n": 7,
+    "median": 0.41,
+    "middle_half": [
+     0.37,
+     0.53
+    ],
+    "range": [
+     0.35,
+     0.6
+    ],
+    "mean": 0.45
+   },
+   "five spots 100": {
+    "n": 7,
+    "median": 0.72,
+    "middle_half": [
+     0.7,
+     0.77
+    ],
+    "range": [
+     0.67,
+     0.77
+    ],
+    "mean": 0.73
+   },
+   "scattered 200": {
+    "n": 7,
+    "median": 0.95,
+    "middle_half": [
+     0.95,
+     0.95
+    ],
+    "range": [
+     0.93,
+     0.96
+    ],
+    "mean": 0.95
+   },
+   "one spot 200": {
+    "n": 7,
+    "median": 0.29,
+    "middle_half": [
+     0.26,
+     0.42
+    ],
+    "range": [
+     0.23,
+     0.53
+    ],
+    "mean": 0.34
+   },
+   "five spots 200": {
+    "n": 7,
+    "median": 0.58,
+    "middle_half": [
+     0.57,
+     0.66
+    ],
+    "range": [
+     0.55,
+     0.71
+    ],
+    "mean": 0.61
+   },
+   "scattered 500": {
+    "n": 7,
+    "median": 0.95,
+    "middle_half": [
+     0.94,
+     0.95
+    ],
+    "range": [
+     0.94,
+     0.96
+    ],
+    "mean": 0.95
+   },
+   "one spot 500": {
+    "n": 7,
+    "median": 0.25,
+    "middle_half": [
+     0.15,
+     0.32
+    ],
+    "range": [
+     0.12,
+     0.44
+    ],
+    "mean": 0.25
+   },
+   "five spots 500": {
+    "n": 7,
+    "median": 0.44,
+    "middle_half": [
+     0.41,
+     0.55
+    ],
+    "range": [
+     0.41,
+     0.59
+    ],
+    "mean": 0.48
+   },
+   "scattered 1000": {
+    "n": 7,
+    "median": 0.96,
+    "middle_half": [
+     0.95,
+     0.96
+    ],
+    "range": [
+     0.95,
+     0.96
+    ],
+    "mean": 0.96
+   },
+   "one spot 1000": {
+    "n": 7,
+    "median": 0.23,
+    "middle_half": [
+     0.2,
+     0.27
+    ],
+    "range": [
+     0.09,
+     0.41
+    ],
+    "mean": 0.24
+   },
+   "five spots 1000": {
+    "n": 7,
+    "median": 0.34,
+    "middle_half": [
+     0.33,
+     0.43
+    ],
+    "range": [
+     0.31,
+     0.51
+    ],
+    "mean": 0.38
+   },
+   "3 fields of 100, fields as evidence": {
+    "n": 7,
+    "median": 0.94,
+    "middle_half": [
+     0.93,
+     0.94
+    ],
+    "range": [
+     0.9,
+     0.94
+    ],
+    "mean": 0.93
+   },
+   "3 fields of 100, cells as evidence": {
+    "n": 7,
+    "median": 0.45,
+    "middle_half": [
+     0.42,
+     0.54
+    ],
+    "range": [
+     0.41,
+     0.58
+    ],
+    "mean": 0.48
+   },
+   "5 fields of 100, fields as evidence": {
+    "n": 7,
+    "median": 0.94,
+    "middle_half": [
+     0.93,
+     0.94
+    ],
+    "range": [
+     0.91,
+     0.95
+    ],
+    "mean": 0.93
+   },
+   "5 fields of 100, cells as evidence": {
+    "n": 7,
+    "median": 0.45,
+    "middle_half": [
+     0.41,
+     0.54
+    ],
+    "range": [
+     0.39,
+     0.57
+    ],
+    "mean": 0.47
+   },
+   "10 fields of 100, fields as evidence": {
+    "n": 7,
+    "median": 0.95,
+    "middle_half": [
+     0.94,
+     0.95
+    ],
+    "range": [
+     0.92,
+     0.96
+    ],
+    "mean": 0.94
+   },
+   "10 fields of 100, cells as evidence": {
+    "n": 7,
+    "median": 0.46,
+    "middle_half": [
+     0.42,
+     0.55
+    ],
+    "range": [
+     0.41,
+     0.6
+    ],
+    "mean": 0.49
+   }
+  },
+  "one_spot_sd": {
+   "100": {
+    "n": 10,
+    "median": 9.54,
+    "middle_half": [
+     5.15,
+     12.51
+    ],
+    "range": [
+     2.67,
+     15.32
+    ],
+    "mean": 9.24
+   },
+   "200": {
+    "n": 10,
+    "median": 8.77,
+    "middle_half": [
+     4.65,
+     11.36
+    ],
+    "range": [
+     2.18,
+     14.42
+    ],
+    "mean": 8.35
+   },
+   "500": {
+    "n": 10,
+    "median": 7.13,
+    "middle_half": [
+     4.09,
+     9.95
+    ],
+    "range": [
+     1.86,
+     12.44
+    ],
+    "mean": 7.15
+   },
+   "1000": {
+    "n": 10,
+    "median": 5.81,
+    "middle_half": [
+     3.48,
+     8.91
+    ],
+    "range": [
+     1.51,
+     10.85
+    ],
+    "mean": 6.13
+   }
+  },
+  "interval_width": {
+   "scattered 100": {
+    "n": 10,
+    "median": 13.41,
+    "middle_half": [
+     9.3,
+     15.89
+    ],
+    "range": [
+     7.43,
+     17.69
+    ],
+    "mean": 12.84
+   },
+   "one spot 100": {
+    "n": 10,
+    "median": 13.02,
+    "middle_half": [
+     8.93,
+     15.97
+    ],
+    "range": [
+     7.43,
+     17.52
+    ],
+    "mean": 12.52
+   },
+   "five spots 100": {
+    "n": 10,
+    "median": 13.41,
+    "middle_half": [
+     9.18,
+     15.97
+    ],
+    "range": [
+     7.43,
+     17.52
+    ],
+    "mean": 12.81
+   },
+   "scattered 200": {
+    "n": 10,
+    "median": 9.48,
+    "middle_half": [
+     6.42,
+     11.3
+    ],
+    "range": [
+     5.34,
+     12.6
+    ],
+    "mean": 9.03
+   },
+   "one spot 200": {
+    "n": 10,
+    "median": 9.15,
+    "middle_half": [
+     6.01,
+     11.32
+    ],
+    "range": [
+     5.01,
+     12.42
+    ],
+    "mean": 8.84
+   },
+   "five spots 200": {
+    "n": 10,
+    "median": 9.48,
+    "middle_half": [
+     6.42,
+     11.41
+    ],
+    "range": [
+     5.01,
+     12.6
+    ],
+    "mean": 9.07
+   },
+   "scattered 500": {
+    "n": 10,
+    "median": 6.01,
+    "middle_half": [
+     3.98,
+     7.17
+    ],
+    "range": [
+     3.24,
+     7.99
+    ],
+    "mean": 5.7
+   },
+   "one spot 500": {
+    "n": 10,
+    "median": 5.92,
+    "middle_half": [
+     3.96,
+     7.15
+    ],
+    "range": [
+     2.97,
+     7.99
+    ],
+    "mean": 5.65
+   },
+   "five spots 500": {
+    "n": 10,
+    "median": 6.02,
+    "middle_half": [
+     3.99,
+     7.24
+    ],
+    "range": [
+     3.16,
+     7.99
+    ],
+    "mean": 5.72
+   },
+   "scattered 1000": {
+    "n": 10,
+    "median": 4.25,
+    "middle_half": [
+     2.8,
+     5.06
+    ],
+    "range": [
+     2.27,
+     5.67
+    ],
+    "mean": 4.03
+   },
+   "one spot 1000": {
+    "n": 10,
+    "median": 4.28,
+    "middle_half": [
+     2.91,
+     5.11
+    ],
+    "range": [
+     2.0,
+     5.56
+    ],
+    "mean": 4.03
+   },
+   "five spots 1000": {
+    "n": 10,
+    "median": 4.27,
+    "middle_half": [
+     2.79,
+     5.14
+    ],
+    "range": [
+     2.21,
+     5.65
+    ],
+    "mean": 4.05
+   },
+   "3 fields of 100, fields as evidence": {
+    "n": 10,
+    "median": 31.84,
+    "middle_half": [
+     16.03,
+     48.89
+    ],
+    "range": [
+     8.61,
+     56.38
+    ],
+    "mean": 32.95
+   },
+   "3 fields of 100, cells as evidence": {
+    "n": 10,
+    "median": 7.66,
+    "middle_half": [
+     5.08,
+     9.41
+    ],
+    "range": [
+     4.02,
+     10.25
+    ],
+    "mean": 7.35
+   },
+   "5 fields of 100, fields as evidence": {
+    "n": 10,
+    "median": 21.33,
+    "middle_half": [
+     10.65,
+     29.44
+    ],
+    "range": [
+     6.11,
+     35.81
+    ],
+    "mean": 20.86
+   },
+   "5 fields of 100, cells as evidence": {
+    "n": 10,
+    "median": 6.02,
+    "middle_half": [
+     4.01,
+     7.27
+    ],
+    "range": [
+     3.16,
+     8.02
+    ],
+    "mean": 5.73
+   },
+   "10 fields of 100, fields as evidence": {
+    "n": 10,
+    "median": 13.38,
+    "middle_half": [
+     7.08,
+     17.58
+    ],
+    "range": [
+     3.86,
+     22.0
+    ],
+    "mean": 12.88
+   },
+   "10 fields of 100, cells as evidence": {
+    "n": 10,
+    "median": 4.26,
+    "middle_half": [
+     2.82,
+     5.15
+    ],
+    "range": [
+     2.24,
+     5.67
+    ],
+    "mean": 4.06
+   }
+  },
+  "design_effect": {
+   "100": {
+    "n": 10,
+    "median": 6.96,
+    "middle_half": [
+     4.7,
+     11.25
+    ],
+    "range": [
+     1.95,
+     12.95
+    ],
+    "mean": 7.69
+   },
+   "200": {
+    "n": 10,
+    "median": 10.93,
+    "middle_half": [
+     7.67,
+     19.13
+    ],
+    "range": [
+     2.6,
+     22.95
+    ],
+    "mean": 12.63
+   },
+   "500": {
+    "n": 10,
+    "median": 22.08,
+    "middle_half": [
+     14.65,
+     32.18
+    ],
+    "range": [
+     4.73,
+     42.7
+    ],
+    "mean": 22.92
+   },
+   "1000": {
+    "n": 10,
+    "median": 32.09,
+    "middle_half": [
+     19.61,
+     45.82
+    ],
+    "range": [
+     6.28,
+     66.78
+    ],
+    "mean": 33.71
+   }
+  },
+  "rank_agreement_whole_and_hottest": 0.927
+ }
+}
